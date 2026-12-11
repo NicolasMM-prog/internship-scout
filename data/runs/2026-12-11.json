@@ -1,48 +1,48 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T11:44:40+01:00",
+ "generated_at": "2026-12-11T11:51:05+01:00",
  "hours_old": 336,
  "counts": {
-  "raw": 881,
-  "kept": 255,
-  "merged": 175,
-  "new": 175
+  "raw": 902,
+  "kept": 274,
+  "merged": 162,
+  "new": 193
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 9,
+   "count": 19,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 14,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 27,
+   "count": 57,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 34,
+   "count": 24,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
@@ -54,43 +54,43 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 30,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 18,
+   "count": 48,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 32,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 9,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 55,
+   "count": 30,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 0,
+   "count": 5,
    "error": ""
   },
   {
@@ -906,6 +906,30 @@
    "key": "38ea73d0673470d6"
   },
   {
+   "source": "Linkedin",
+   "title": "Werkstudent*in VIT-IMC / Computer Vision / 3D-semantische Analyse / Deep Learning",
+   "company": "Fraunhofer Heinrich Hertz Institute HHI",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491135529",
+   "posted": "2026-12-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: computer vision, deep learning",
+    "on your watchlist",
+    "skills asked: computer vision"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6dafbe0192bc8585"
+  },
+  {
    "source": "career page (ML6)",
    "title": "ML6 for good internship",
    "company": "ML6",
@@ -1462,6 +1486,70 @@
     "working student (part-time) role"
    ],
    "key": "8bb45b35e51b042d"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Trainee AI Transformation - Financial Services (w/m/d)",
+   "company": "PricewaterhouseCoopers GmbH WPG",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-989201001-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "ad82c0e57ff1c1d2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Data & AI in Commercial Effectiveness",
+   "company": "Studydrive",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499788547",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6d54063565439d1a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent - Data Science (m/w/d)",
+   "company": "Bundesdruckerei-Gruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4482861629",
+   "posted": "2026-12-05",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: data scien"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "da02e551a8ba3a1c"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -2289,6 +2377,99 @@
   },
   {
    "source": "Linkedin",
+   "title": "Founders Associate Intern - CEO Office (w/m/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4426796504",
+   "posted": "2026-11-29",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, strom, solar"
+   ],
+   "flags": [],
+   "key": "ba148dd8522cbe74"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) im Arbeitsgebiet Digitale Technologien",
+   "company": "Deutsche Energie-Agentur GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.dena.de/karriere/stellenanzeige/stellenangebot/werkstudent-m-w-d-im-arbeitsgebiet-digitale-technologien-48554974",
+   "posted": "2026-12-02",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, flexibilit, klima",
+    "AI/data: ki, datenanaly"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "a7a0b7d196e50f1a"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in / Praktikant:in Energiewirtschaft (m/w/d) – Sektorenkopplung mit Fokus Gas- und Wärmemarkt",
+   "company": "enervis energy advisors GmbH",
+   "location": "Berlin-Kreuzberg, BE, Germany",
+   "url": "https://enervis.de/werkstudentin-energiewirtschaft-m-w-d-sektorenkopplung-mit-fokus-gas-und-waermemarkt/",
+   "posted": "2026-11-30",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft",
+    "skills asked: matlab"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "ee98f1bf404e0479"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent*in Diversity, Equity & Inclusion",
+   "company": "Stromnetz Berlin GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.stromnetz.berlin/job/view/1567",
+   "posted": "2026-11-30",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, stromnetz, strom",
+    "on your watchlist"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "498b3bb624334fa4"
+  },
+  {
+   "source": "Linkedin",
    "title": "Werkstudent Vertragsmanagement (m/w/d)",
    "company": "EEF Erneuerbare Energien Fabrik",
    "location": "Berlin, Berlin, Germany",
@@ -2763,6 +2944,51 @@
    "key": "41fa7b383ea350b0"
   },
   {
+   "source": "Arbeitsagentur",
+   "title": "Pflichtpraktikum in der Politik- und Verbandsarbeit für Wasserstoff, Energiemärkte",
+   "company": "Robert Bosch GmbH",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302457W-883268d-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, wasserstoff"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "83ace6e81966f636"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) im Bereich Anlagen",
+   "company": "ALBA",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.alba.info/detail/werkstudent-m/w/d-im-bereich-anlagen-1/?referrerUrl=https%3A%2F%2Fkarriere.alba.info%2F%23umantis_search_form&cHash=3bc70911135446b2a865d4a3a503ae25",
+   "posted": "2026-11-28",
+   "description": "",
+   "job_type": "parttime, fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "4244517395062248"
+  },
+  {
    "source": "Linkedin",
    "title": "Operations Working Student (m/w/d)",
    "company": "Aira",
@@ -2984,6 +3210,78 @@
     "working student (part-time) role"
    ],
    "key": "a4742237ae8f7fea"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum - Digital Forensic und eDiscovery (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4479355274",
+   "posted": "2026-12-08",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "c46c08825b929782"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Electrical & Controls Site Management Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
+   "company": "Tesla",
+   "location": "Grünheide, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498847299",
+   "posted": "2026-12-05",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "cc8a4106865496be"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Software Engineer Internship for HPI Students",
+   "company": "Taktile",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497680933",
+   "posted": "2026-12-02",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "7ef954afc6c3953c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Raw Material Purchasing Europe",
+   "company": "Prysmian",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4488181255",
+   "posted": "2026-11-27",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "ac26f4db00a60895"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -3787,6 +4085,48 @@
   },
   {
    "source": "Linkedin",
+   "title": "Praktikum Online Marketing ab April 2027",
+   "company": "XLETIX GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495182518",
+   "posted": "2026-12-02",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (marketing)"
+   ],
+   "key": "083e1ad3b913f6e1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Mandatory Internship: Business Strategy & Investor Relations (m/f/d)",
+   "company": "ecopals",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4494859747",
+   "posted": "2026-12-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": -2.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "d334fe97abb5af63"
+  },
+  {
+   "source": "Linkedin",
    "title": "Accounting & Reporting Working Student",
    "company": "Iberdrola",
    "location": "Berlin, Berlin, Germany",
@@ -3899,6 +4239,46 @@
     "working student (part-time) role"
    ],
    "key": "9423e5e24f00a4a0"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Trainee (w/m/d) Technischer Vertrieb – Gebäudeautomation für Smart Buildings",
+   "company": "Siemens AG",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660866-1-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb)"
+   ],
+   "key": "b05462f3f76feac7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Public Affairs & Politische Kommunikation",
+   "company": "Initiative Klimaneutrales Deutschland (IKND)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495153604",
+   "posted": "2026-12-02",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (kommunikation)"
+   ],
+   "key": "2f17a30c8e0a0a80"
   },
   {
    "source": "Linkedin",
