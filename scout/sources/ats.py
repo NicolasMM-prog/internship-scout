@@ -11,7 +11,7 @@ def _local(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
 
 
-def parse_teamtailor_rss(xml_text: str, company: str) -> list[Listing]:
+def parse_teamtailor_rss(xml_text: str | bytes, company: str) -> list[Listing]:
     root = ET.fromstring(xml_text)
     out = []
     for item in root.iter("item"):
@@ -41,10 +41,10 @@ def parse_teamtailor_rss(xml_text: str, company: str) -> list[Listing]:
 
 def teamtailor(cfg: dict) -> list[Listing]:
     base = cfg["url"].rstrip("/")
-    return parse_teamtailor_rss(get(f"{base}/jobs.rss?per_page=200").text, cfg["name"])
+    return parse_teamtailor_rss(get(f"{base}/jobs.rss?per_page=200").content, cfg["name"])
 
 
-def parse_personio_xml(xml_text: str, company: str, slug: str, domain: str = "de") -> list[Listing]:
+def parse_personio_xml(xml_text: str | bytes, company: str, slug: str, domain: str = "de") -> list[Listing]:
     root = ET.fromstring(xml_text)
     out = []
     for pos in root.iter("position"):
@@ -73,8 +73,8 @@ def personio(cfg: dict) -> list[Listing]:
     for domain in ("de", "com"):
         try:
             r = get(f"https://{slug}.jobs.personio.{domain}/xml?language=en")
-            if "<position" in r.text or "workzag-jobs" in r.text:
-                return parse_personio_xml(r.text, cfg["name"], slug, domain)
+            if b"<position" in r.content or b"workzag-jobs" in r.content:
+                return parse_personio_xml(r.content, cfg["name"], slug, domain)
         except Exception as e:  # try the other domain
             last_err = e
     if last_err:

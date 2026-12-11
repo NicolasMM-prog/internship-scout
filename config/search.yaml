@@ -52,24 +52,20 @@ rss:
 
 # Company career pages via their applicant tracking system's public feed.
 # kind: teamtailor (rss), personio (xml), recruitee, greenhouse, lever, ashby, smartrecruiters
-# Entries marked "unverified" are best guesses: the briefing's source-health table shows if they fail.
+# trawa, Zolar, Thermondo and Parloa have no public feed we can read; JobSpy / Arbeitsagentur still cover them.
 companies:
   - {name: "ML6", kind: teamtailor, url: "https://jobs.ml6.eu", tier: priority}
   - {name: "Tibber", kind: teamtailor, url: "https://jobs.tibber.com", tier: priority}
   - {name: "1KOMMA5°", kind: personio, slug: "1komma5grad", tier: priority}
   - {name: "Montel", kind: teamtailor, url: "https://montel.teamtailor.com", tier: watch}
-  - {name: "trawa", kind: personio, slug: "trawa", tier: watch}
   - {name: "Scale Energy", kind: personio, slug: "scale-energy-gmbh", tier: watch}
   - {name: "Merantix", kind: personio, slug: "merantix", tier: watch}
   - {name: "Amperecloud", kind: recruitee, slug: "amperecloud", tier: watch}
   - {name: "Enpal", kind: smartrecruiters, slug: "EnpalBV", tier: watch}
-  - {name: "Zolar", kind: personio, slug: "zolar", tier: watch}               # unverified
-  - {name: "Node Energy", kind: personio, slug: "node-energy", tier: watch}   # unverified
-  - {name: "Entrix", kind: personio, slug: "entrix", tier: watch}            # unverified
-  - {name: "Thermondo", kind: greenhouse, slug: "thermondo", tier: watch}    # unverified
-  - {name: "Parloa", kind: greenhouse, slug: "parloa", tier: watch}          # unverified
-  - {name: "Helsing", kind: greenhouse, slug: "helsing", tier: watch}        # unverified
-  - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      # unverified
+  - {name: "Node Energy", kind: personio, slug: "node-energy", tier: watch}   
+  - {name: "Entrix", kind: personio, slug: "entrix", tier: watch}            
+  - {name: "Helsing", kind: greenhouse, slug: "helsing", tier: watch}        
+  - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      
 
 # ---------------------------------------------------------------------------
 # Filtering and scoring
@@ -117,9 +113,9 @@ ai_data_terms: ['machine learning', '\bml\b', '\bai\b', '\bki\b', 'künstliche i
                 '\brag\b', 'computer vision', 'deep learning', 'nlp', 'forecast', 'prognose', 'optimi',
                 'modelling', 'modeling', 'modellierung', 'simulation', 'analytics', 'python', 'algorithm', 'agentic', 'ai agent']
 
-skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', 'llm', 'rag', 'langchain', 'llamaindex', 'vision',
+skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', '\bllms?\b', '\brag\b', 'langchain', 'llamaindex', 'computer vision',
               'opencv', 'forecast', 'pypsa', 'pyomo', 'optimization', 'optimisation', 'sql', 'docker', 'hpc',
-              'slurm', 'git', 'matlab', 'power system', 'energy market', 'timeseries', 'time series']
+              'slurm', '\bgit\b', 'matlab', 'power system', 'energy market', 'timeseries', 'time series']
 
 # Functions that are rarely what he wants. Penalised, not dropped.
 off_target_title_terms: ['sales', 'vertrieb', 'marketing', 'recruit', 'talent acquisition', '\bhr\b', 'human resources',

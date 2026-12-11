@@ -11,7 +11,7 @@ from .common import get, iso_date, strip_html
 _SPLIT = re.compile(r"\s+(?://|@|\||–| - | at )\s+")
 
 
-def parse(xml_text: str, feed_name: str) -> list[Listing]:
+def parse(xml_text: str | bytes, feed_name: str) -> list[Listing]:
     root = ET.fromstring(xml_text)
     out = []
     for item in root.iter("item"):
@@ -35,4 +35,4 @@ def parse(xml_text: str, feed_name: str) -> list[Listing]:
 
 
 def fetch(cfg: dict) -> list[Listing]:
-    return parse(get(cfg["url"]).text, cfg["name"])
+    return parse(get(cfg["url"]).content, cfg["name"])
