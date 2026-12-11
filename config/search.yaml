@@ -196,7 +196,8 @@ flags:
   voluntary_ok: ['freiwillig', 'voluntary']
   german_c1: ['fließend deutsch', 'fliessend deutsch', 'verhandlungssicher', 'fluent german', 'fluent in german',
               'german \(c1', 'german c1', 'deutsch \(c1', 'deutsch c1', 'muttersprach', 'native german',
-              'sehr gute deutschkenntnisse', 'excellent german', 'business fluent german', 'deutsch auf c1']
+              'sehr gute deutschkenntnisse', 'excellent german', 'business fluent german', 'deutsch auf c1', 'business-level german',
+              'business level german', 'verhandlungssichere deutsch', 'sehr gute deutsch']
   long_duration: ['6 months', 'six months', '6 monate', 'sechs monate', 'mindestens 6', 'at least 6', '6-month',
                   '12 months', '12 monate', 'one year', 'ein jahr']
   start_match: ['march 2027', 'april 2027', 'märz 2027', 'april 2027', 'spring 2027', 'frühjahr 2027',
