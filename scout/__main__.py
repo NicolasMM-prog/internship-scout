@@ -15,7 +15,7 @@ import yaml
 from .briefing import render
 from .models import Listing
 from .scoring import Scorer
-from .sources import arbeitsagentur, ats, jobspy_source, rss
+from .sources import arbeitsagentur, ats, html_links, jobspy_source, rss
 from .store import SeenStore, merge_duplicates
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +43,10 @@ def collect(cfg: dict, hours: int, only: set[str] | None = None) -> tuple[list[L
     if js.get("enabled"):
         for term in js["search_terms"]:
             run(f"JobSpy ({'/'.join(js['sites'])}): {term}", lambda t=term: jobspy_source.fetch_term(js, t, hours))
+    gj = cfg.get("google_jobs", {})
+    if gj.get("enabled"):
+        for term in gj["search_terms"]:
+            run(f"Google Jobs: {term}", lambda t=term: jobspy_source.fetch_google(gj, t))
     ba = cfg.get("arbeitsagentur", {})
     if ba.get("enabled"):
         run("Arbeitsagentur", lambda: arbeitsagentur.fetch(ba, hours))
@@ -50,6 +54,8 @@ def collect(cfg: dict, hours: int, only: set[str] | None = None) -> tuple[list[L
     if rs.get("enabled"):
         for feed in rs["feeds"]:
             run(feed["name"], lambda f=feed: rss.fetch(f))
+    for page in cfg.get("career_pages", []):
+        run(f"{page['name']} (career site)", lambda c=page: html_links.fetch(c))
     for comp in cfg.get("companies", []):
         run(f"{comp['name']} ({comp['kind']})", lambda c=comp: ats.FETCHERS[c["kind"]](c))
     return listings, health

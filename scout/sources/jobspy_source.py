@@ -54,3 +54,23 @@ def fetch_term(cfg: dict, term: str, hours_old: int) -> list[Listing]:
     if df is None or df.empty:
         return []
     return rows_to_listings(df.to_dict("records"))
+
+
+def fetch_google(cfg: dict, term: str) -> list[Listing]:
+    """Google Jobs indexes company career sites too, so this catches roles that never reach LinkedIn."""
+    from jobspy import scrape_jobs
+
+    df = scrape_jobs(
+        site_name=["google"],
+        google_search_term=term,
+        results_wanted=cfg.get("results_per_term", 20),
+        description_format="markdown",
+        verbose=0,
+    )
+    time.sleep(3)
+    if df is None or df.empty:
+        return []
+    out = rows_to_listings(df.to_dict("records"))
+    for l in out:
+        l.source = l.sources[0] = "Google Jobs"
+    return out

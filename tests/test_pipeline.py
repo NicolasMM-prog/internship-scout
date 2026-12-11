@@ -79,3 +79,35 @@ def test_jobspy_rows_handle_nan():
              "job_url": "https://l/1", "job_url_direct": math.nan, "date_posted": None, "description": math.nan}]
     l = jobspy_source.rows_to_listings(rows)[0]
     assert l.url == "https://l/1" and l.description == "" and l.source == "Linkedin"
+
+
+def test_html_links_parse_and_filter():
+    from scout.sources import html_links
+    html = """<html><a href="/about">About Fraunhofer institutes</a>
+    <a href="/job/Berlin-Praktikum-KI-Energiesysteme/123/">Praktikum KI in Energiesystemen (m/w/d)</a>
+    <a href="https://jobs.fraunhofer.de/job/Berlin-Werkstudent/456/">Werkstudent*in Machine Learning</a></html>"""
+    ls = html_links.parse(html, "https://jobs.fraunhofer.de/search/", "Fraunhofer", "career page (Fraunhofer)",
+                          "Berlin", "/job/")
+    assert [l.url for l in ls] == ["https://jobs.fraunhofer.de/job/Berlin-Praktikum-KI-Energiesysteme/123/",
+                                   "https://jobs.fraunhofer.de/job/Berlin-Werkstudent/456/"]
+    s = Scorer(CFG)
+    assert all(s.keep(l)[0] for l in ls)
+
+
+def test_add_web_search_results(tmp_path):
+    import shutil
+    from scout import add
+    (tmp_path / "config").mkdir()
+    shutil.copy(ROOT / "config" / "search.yaml", tmp_path / "config" / "search.yaml")
+    found = [
+        {"title": "AI Engineering Intern (m/w/d)", "company": "Example Energy AI", "url": "https://ex.com/jobs/1",
+         "location": "Berlin", "description": "Build LLM agents for energy trading with Python."},
+        {"title": "Senior Data Scientist", "company": "X", "url": "https://ex.com/jobs/2", "location": "Berlin"},
+        {"title": "Praktikum Data Science", "company": "Y", "url": "https://ex.com/jobs/3", "location": "Munich"},
+    ]
+    f = tmp_path / "found.json"
+    f.write_text(json.dumps(found))
+    assert add.main(str(f), tmp_path) == {"added": 1, "skipped": 2}
+    assert add.main(str(f), tmp_path) == {"added": 0, "skipped": 3}   # second time: already reported
+    md = next((tmp_path / "briefings").glob("*.md")).read_text()
+    assert "AI Engineering Intern" in md and "Web search (Claude)" in md

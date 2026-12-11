@@ -30,6 +30,42 @@ jobspy:
     - "Werkstudent Data Science"
     - "Werkstudent Energie"
 
+# Google Jobs (through JobSpy) indexes company career sites, so it finds roles that are never posted on LinkedIn.
+google_jobs:
+  enabled: true
+  results_per_term: 20
+  search_terms:
+    - "AI internship Berlin since yesterday"
+    - "machine learning internship Berlin since yesterday"
+    - "data science internship Berlin since yesterday"
+    - "energy internship Berlin since yesterday"
+    - "energy trading OR energy markets internship Berlin since yesterday"
+    - "Praktikum KI Berlin since yesterday"
+    - "Praktikum Energiewirtschaft Berlin since yesterday"
+    - "Werkstudent Data Science Berlin since yesterday"
+
+# Career sites without a feed: links are read from the HTML of a search page.
+# link_pattern keeps only links that look like job postings. The briefing's source table shows if one breaks.
+career_pages:
+  - name: "Fraunhofer"
+    urls: ["https://jobs.fraunhofer.de/search/?q=Praktikum&locationsearch=Berlin",
+           "https://jobs.fraunhofer.de/search/?q=intern&locationsearch=Berlin"]
+    link_pattern: '/job/'
+    location: "Berlin"
+  - name: "TU Berlin Stellenticket"
+    urls: ["https://stellenticket.tu-berlin.de/en/job-offers/"]
+    link_pattern: '/job-offers/\d+'
+    location: "Berlin"
+  - name: "50Hertz"
+    urls: ["https://career.50hertz.com/"]
+    link_pattern: '/offer/'
+    location: "Berlin"
+  - name: "Vattenfall"
+    urls: ["https://careers.vattenfall.com/de/de/search-results?keywords=Praktikum%20Berlin",
+           "https://careers.vattenfall.com/de/de/search-results?keywords=Werkstudent%20Berlin"]
+    link_pattern: '/job/'
+    location: "Berlin"
+
 arbeitsagentur:            # Bundesagentur für Arbeit Jobbörse (public, official, very complete for Germany)
   enabled: true
   where: "Berlin"
