@@ -63,12 +63,19 @@ class Scorer:
         a_title, a_desc = _hits(c["ai_data_terms"], title), _hits(c["ai_data_terms"], text)
         a_strong = _hits(c.get("ai_title_strong", []), title)
         research = _hits(c.get("research_title_terms", []), title)
+        energy_context = bool(e_title) or len(e_desc) >= 2
+        biz = _hits(c.get("energy_business_title_terms", []), title) if energy_context else []
+        eng_only = _hits(c.get("engineering_only_title_terms", []), title)
         energy = 3.0 if e_title else min(1.5, 0.5 * len(e_desc))
+        if biz:
+            energy = max(energy, 3.0) + 2.0   # energy markets / trading / policy / finance
         # AI is scored on its own merit: a clear AI/ML title is worth more than an energy title.
         ai = max(5.0 if a_strong else 3.0 if (a_title or research) else 0.0, min(1.5, 0.5 * len(a_desc)))
         s += energy + ai
         if e_title or len(e_desc) >= 2:
             reasons.append("energy: " + ", ".join((e_title or e_desc)[:4]))
+        if biz:
+            reasons.append("energy business role: " + ", ".join(biz[:3]))
         if a_strong or a_title or research or len(a_desc) >= 2:
             reasons.append("AI/data: " + ", ".join((a_strong or a_title or research or a_desc)[:4]))
         if energy >= 1.5 and ai >= 1.5:
@@ -76,7 +83,7 @@ class Scorer:
             reasons.append("energy x AI crossover")
         # One company bonus (the largest that applies), full only when the role itself is on-topic,
         # so a priority company's SEO or design roles don't flood the top of the briefing.
-        on_topic = bool(e_title or a_title or a_strong or research)
+        on_topic = bool(a_title or a_strong or research or biz or (e_title and not eng_only))
         bonus, why = 0.0, ""
         if any(p in company for p in self.priority):
             bonus, why = 3.0, "priority company"
@@ -93,6 +100,9 @@ class Scorer:
             s += min(2.5, 0.5 * len(skills))
             reasons.append("skills asked: " + ", ".join(skills[:6]))
 
+        if eng_only and not (a_strong or a_title):
+            s -= 2.0
+            flags.append("hands-on engineering/coordination role (" + ", ".join(eng_only[:2]) + ")")
         if _hits(c["off_target_title_terms"], title):
             s -= 3.0
             flags.append("off-target function (" + ", ".join(_hits(c["off_target_title_terms"], title)[:2]) + ")")
@@ -123,8 +133,8 @@ class Scorer:
         l.score = round(s, 1)
         l.reasons = reasons
         l.flags = flags
-        # "Strong match" needs an AI, data or research role; pure energy operations/planning roles stay in "worth a look".
-        data_role = bool(a_strong or a_title or research)
+        # "Strong match" needs an AI/data/research role or an energy markets/policy/finance role.
+        data_role = bool(a_strong or a_title or research or biz)
         l.tier = ("top" if s >= self.thresholds["top"] and not off_target and data_role
                   else "worth" if s >= self.thresholds["worth_a_look"] else "other")
         return l
