@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scout.sources.common import get  # noqa: E402
 from scout.sources.html_links import _Links  # noqa: E402
 
-for url in sys.argv[1:]:
+for url in " ".join(sys.argv[1:]).split():
     print(f"===== {url}")
     try:
         r = get(url)
