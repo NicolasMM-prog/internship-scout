@@ -90,10 +90,19 @@ def main(argv: list[str] | None = None) -> int:
             store.add(l, today)
         store.save(now.date())
 
+    # A second run on the same day adds to that day's briefing instead of replacing it.
+    run_path = data_dir / "runs" / f"{today}.json"
+    if run_path.exists() and not a.dry_run:
+        earlier = json.loads(run_path.read_text()).get("new", [])
+        have = {l.key for l in new}
+        for d in earlier:
+            if d.get("key") not in have:
+                d.pop("key", None)
+                new.append(Listing(**d))
+        new.sort(key=lambda l: -l.score)
+
     md = render(today, new, health, len(raw) - len(new), len(store.data))
     bdir = Path(a.briefings)
-    bdir.mkdir(parents=True, exist_ok=True)
-    (bdir / f"{today}.md").write_text(md)
     (data_dir / "runs").mkdir(parents=True, exist_ok=True)
     payload = {
         "date": today,
@@ -103,7 +112,12 @@ def main(argv: list[str] | None = None) -> int:
         "health": health,
         "new": [l.to_dict(max_desc=4000 if l.tier != "other" else 0) for l in new],
     }
-    (data_dir / "runs" / f"{today}.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False))
+    if a.dry_run:
+        print(md)
+        return 0
+    bdir.mkdir(parents=True, exist_ok=True)
+    (bdir / f"{today}.md").write_text(md)
+    run_path.write_text(json.dumps(payload, indent=1, ensure_ascii=False))
     (data_dir / "latest.json").write_text(json.dumps({"date": today, "briefing": f"briefings/{today}.md",
                                                       "run": f"data/runs/{today}.json",
                                                       "counts": payload["counts"]}, indent=1))
