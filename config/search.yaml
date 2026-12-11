@@ -32,7 +32,7 @@ jobspy:
 
 # Google Jobs (through JobSpy) indexes company career sites, so it finds roles that are never posted on LinkedIn.
 google_jobs:
-  enabled: true
+  enabled: false   # 11 Dec 2026: Google returns nothing to GitHub's servers; Claude's morning web search covers this instead
   results_per_term: 20
   search_terms:
     - "AI internship Berlin since yesterday"
