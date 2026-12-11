@@ -4,7 +4,7 @@ Source of truth for the internship scout. Everything below comes from what Nicol
 "Berlin Internship Hunt" project (Dec 2026) and from his CVs. The scorer reads `config/search.yaml`;
 the morning briefing reads this file to write the "why it fits you" notes. Edit freely.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-11 (AI roles reweighted)
 
 ## Snapshot
 
@@ -33,7 +33,7 @@ Last updated: 2026-12-11
 
 ### Education
 - KU Leuven, Master of Engineering: Energy, 2024 to present (started alongside final Bachelor credits; bridging programme in 2025). Remaining after this semester: two TU Berlin courses + thesis.
-- KU Leuven, BSc Electrical Engineering and Computer Science, 2021 to 2026.
+- KU Leuven, BSc Engineering Science, 2021 to 2026: major Electrical Engineering, minor Computer Science.
 - KU Leuven, one year of Business and Information Systems Engineering (2020 to 2021): Markets and Prices, The Global Economy, Accountancy, Business Information Systems. Useful for energy-markets roles.
 - TU Berlin (Erasmus): Power System Analysis; Renewable Energy Technology in Electric Networks; summer 2027: Electrical Drives II and Project Electric Power Systems and Renewable Energy (Chair of Energy Supply Networks and Integration of Renewable Energies).
 - KU Leuven Master courses: Electricity and Gas Markets; Energy Markets and Regulation; Energy Economics; Energy Law; Environmental Economics; Smart Distribution Systems; Statistical Data Analysis.
@@ -61,9 +61,10 @@ Last updated: 2026-12-11
 
 ## What he wants
 
-- **Positioning:** the AI + energy crossover is his strongest angle. Two CV variants exist: AI/data (`cv/main.tex`) and energy markets/policy (`cv/main_energy.tex`).
+- **Positioning:** the AI + energy crossover is his strongest angle. CV variants: AI engineering (`cv/main_ai.tex`, least energy), AI/data (`cv/main.tex`) and energy markets/policy (`cv/main_energy.tex`).
 - **Company type:** startups are great, utilities and grid operators also fine, research institutes OK. Wants something **cutting-edge or reputable**, not a no-name internship (preference, not a dealbreaker). He wants an internship "at all costs", so cast a wide net.
-- **Role types, roughly in order:** applied AI / ML / data science (ideally in energy), energy system modelling and flexibility / market analysis, energy economics and policy with data, AI consulting.
+- **AI roles stand on their own (Nicolas, 11 Dec.):** AI engineering, applied ML, computer vision and AI research internships are top picks even with no energy link (e.g. Helsing, BCG X, Google, Enpal AI). For those, use the AI CV (`cv/main_ai.tex`): lead with the data science internship, the electrical engineering background and the computer science minor, and keep energy in the background.
+- **Role types, roughly in order:** applied AI / ML / data science (energy optional), energy system modelling and flexibility / market analysis, energy economics and policy with data, AI consulting.
 - **Dream company:** **ML6** (AI consultancy). Energy track is full; open internship spots are in **Manufacturing & Supply Chain** and **Emerging** (innovation unit). Contact: friend Merlijn (ML6 Ghent). Talent Lead already approached on LinkedIn.
 
 ## Target companies (from the Dec. 2026 shortlist)

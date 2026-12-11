@@ -113,6 +113,23 @@ ai_data_terms: ['machine learning', '\bml\b', '\bai\b', '\bki\b', 'künstliche i
                 '\brag\b', 'computer vision', 'deep learning', 'nlp', 'forecast', 'prognose', 'optimi',
                 'modelling', 'modeling', 'modellierung', 'simulation', 'analytics', 'python', 'algorithm', 'agentic', 'ai agent']
 
+# Strong AI signals in the title. AI roles rank high on their own; energy is a bonus, not a requirement.
+ai_title_strong: ['\bai\b', '\bki\b', 'machine learning', '\bml\b', 'computer vision', 'deep learning', '\bllms?\b',
+                  'genai', 'generative', 'data scien', '\bnlp\b', 'agentic', 'artificial intelligence',
+                  'künstliche intelligenz', 'applied scientist', 'research scientist']
+# Research roles: medium signal in the title.
+research_title_terms: ['research', 'forschung', 'wissenschaft']
+
+# Reputable / cutting-edge employers (any field). Bonus on top of the role score.
+reputable_companies: ["Google", "DeepMind", "Helsing", "BCG", "Boston Consulting", "McKinsey", "QuantumBlack", "Bain",
+                      "Microsoft", "Amazon", "AWS", "Apple", "Meta", "NVIDIA", "OpenAI", "Anthropic", "Mistral",
+                      "Aleph Alpha", "DeepL", "Black Forest Labs", "ElevenLabs", "Parloa", "Merantix", "Celonis",
+                      "SAP", "Siemens", "Omterra", "Bosch", "Zalando", "Delivery Hero", "N26", "Trade Republic",
+                      "Spotify", "Uber", "Datadog", "n8n", "Langdock", "Perplexity", "Hugging Face", "Fraunhofer",
+                      "Helmholtz", "Max Planck", "DLR", "ML6", "Isar Aerospace", "Quantum Systems", "Tibber",
+                      "Enpal", "1KOMMA5", "50Hertz", "Octopus", "Vattenfall", "E.ON", "Simon-Kucher", "Roland Berger",
+                      "Porsche", "BMW", "Mercedes", "Volkswagen", "Cariad", "Airbus", "Allianz", "Deutsche Bahn"]
+
 skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', '\bllms?\b', '\brag\b', 'langchain', 'llamaindex', 'computer vision',
               'opencv', 'forecast', 'pypsa', 'pyomo', 'optimization', 'optimisation', 'sql', 'docker', 'hpc',
               'slurm', '\bgit\b', 'matlab', 'power system', 'energy market', 'timeseries', 'time series']
@@ -137,5 +154,5 @@ flags:
                 'q2 2027', '03/2027', '04/2027', '01.03.2027', '01.04.2027', 'ab märz', 'from march']
 
 thresholds:
-  top: 6.0
+  top: 6.5
   worth_a_look: 3.0

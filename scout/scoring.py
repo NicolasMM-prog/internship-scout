@@ -61,26 +61,32 @@ class Scorer:
 
         e_title, e_desc = _hits(c["energy_terms"], title), _hits(c["energy_terms"], text)
         a_title, a_desc = _hits(c["ai_data_terms"], title), _hits(c["ai_data_terms"], text)
+        a_strong = _hits(c.get("ai_title_strong", []), title)
+        research = _hits(c.get("research_title_terms", []), title)
         energy = 3.0 if e_title else min(1.5, 0.5 * len(e_desc))
-        ai = 3.0 if a_title else min(1.5, 0.5 * len(a_desc))
+        # AI is scored on its own merit: a clear AI/ML title is worth more than an energy title.
+        ai = max(5.0 if a_strong else 3.0 if (a_title or research) else 0.0, min(1.5, 0.5 * len(a_desc)))
         s += energy + ai
         if e_title or len(e_desc) >= 2:
             reasons.append("energy: " + ", ".join((e_title or e_desc)[:4]))
-        if a_title or len(a_desc) >= 2:
-            reasons.append("AI/data: " + ", ".join((a_title or a_desc)[:4]))
+        if a_strong or a_title or research or len(a_desc) >= 2:
+            reasons.append("AI/data: " + ", ".join((a_strong or a_title or research or a_desc)[:4]))
         if energy >= 1.5 and ai >= 1.5:
-            s += 2.0
+            s += 1.5
             reasons.append("energy x AI crossover")
-
-        # Company bonus is full only when the role itself is on-topic, so a priority company's
-        # SEO or design roles don't flood the top of the briefing.
-        on_topic = bool(e_title or a_title)
+        # One company bonus (the largest that applies), full only when the role itself is on-topic,
+        # so a priority company's SEO or design roles don't flood the top of the briefing.
+        on_topic = bool(e_title or a_title or a_strong or research)
+        bonus, why = 0.0, ""
         if any(p in company for p in self.priority):
-            s += 3.0 if on_topic else 1.0
-            reasons.append("priority company")
+            bonus, why = 3.0, "priority company"
+        elif any(r.lower() in company for r in c.get("reputable_companies", [])):
+            bonus, why = 2.0, "reputable employer"
         elif any(w.lower() in company for w in self.watch):
-            s += 1.5 if on_topic else 0.5
-            reasons.append("on your watchlist")
+            bonus, why = 1.5, "on your watchlist"
+        if bonus:
+            s += bonus if on_topic else bonus / 3
+            reasons.append(why)
 
         skills = _hits(c["skill_terms"], text)
         if skills:
@@ -104,6 +110,10 @@ class Scorer:
         if _hits(f["start_match"], text):
             s += 1.0
             reasons.append("start date matches spring 2027")
+        if re.search(r"\bphd\b|doktorand", title):
+            flags.append("aimed at PhD students: apply anyway, but expect that bar")
+        if re.search(r"\bunpaid\b|unbezahlt", text):
+            flags.append("unpaid")
         if re.search(r"werkstudent|working student|student assistant|studentische|hiwi", title) \
                 and not re.search(r"intern|praktik", title):
             s -= 0.5
@@ -113,6 +123,8 @@ class Scorer:
         l.score = round(s, 1)
         l.reasons = reasons
         l.flags = flags
-        l.tier = ("top" if s >= self.thresholds["top"] and not off_target
+        # "Strong match" needs an AI, data or research role; pure energy operations/planning roles stay in "worth a look".
+        data_role = bool(a_strong or a_title or research)
+        l.tier = ("top" if s >= self.thresholds["top"] and not off_target and data_role
                   else "worth" if s >= self.thresholds["worth_a_look"] else "other")
         return l
