@@ -282,6 +282,32 @@
    "key": "484fb44545d9aa12"
   },
   {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) im Operational Excellence - Computer Vision & Manufacturing Automation",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-im-Operational-Excellence-Computer-Vision-Manufacturing-Automation/308389",
+   "posted": "2026-12-07",
+   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence arbeitest du an innovativen Computer-Vision-Lösungen für reale Herausforderungen in der Fertigung. Dabei kombinierst du praktische Versuche mit Datenanalyse, Softwareentwicklung und der industriellen Umsetzung von Bildverarbeitungslösungen. Du planst und realisierst Versuche mit Kameras und Beleuchtungssystemen, bereitest Bilddaten auf und testest sowohl regelbasierte Verfahren als auch KI-gestützte Modelle. In enger Zusammenarbeit mit den Bereichen Fertigung, Qualität, Engineering, IT sowie externen Partnern trägst du zur Entwicklung und Optimierung moderner Lösungen bei. Gleichzeitig erhältst du die Möglichkeit, eigene Arbeitspakete eigenverantwortlich umzusetzen, Ergebnisse direkt am Shopfloor zu validieren und bei passender Themenstellung eine Abschlussarbeit anzuschließen.\n\n**Wie du etwas bewirken kannst**\n\n* Konkretisierung und Umsetzung von Computer-Vision-Use-Cases in der Fertigung in Zusammenarbeit mit den Fachbereichen\n* Planung, Durchführung und Auswertung von Kamera- und Beleuchtungsversuchen zur Entwicklung robuster Bildverarbeitungslösungen\n* Erfassung, Aufbereitung, Annotation und Analyse von Bilddaten hinsichtlich Qualität und Eignung für den jeweiligen Anwendungsfall\n* Entwicklung, Test und Vergleich regelbasierter Bildverarbeitungsverfahren sowie KI-gestützter Modelle hinsichtlich ihrer Praxistauglichkeit\n* Versionierung, Containerisierung und Erprobung von Modellen und Softwareständen auf Edge-Systemen unter Verwendung moderner Entwicklungstools\n* Dokumentation von Ergebnissen, Testbedingungen und Handlungsempfehlungen sowie Zusammenarbeit mit Fertigung, Qualität, Engineering, IT und Lieferanten bei der Integration und Validierung der Lösungen am Shopfloor\n\n**Was du mitbringst**\n\n* Derzeitiges Studium der Automatisierungstechnik, Mechatronik, Elektrotechnik, Informatik, des Maschinenbaus oder einer vergleichbaren Fachrichtung\n* Sehr gute Kenntnisse in Python sowie sicherer Umgang mit Git und Linux\n* Erste praktische Erfahrungen mit OpenCV sowie idealerweise mit PyTorch oder Ultralytics YOLO\n* Grundkenntnisse in Docker, IT-Infrastrukturen und MLOps sowie Interesse an industrieller Bildverarbeitung, Robotik und Fertigungsprozessen\n* Analytische, strukturierte und selbstständige Arbeitsweise sowie Freude an praktischen Versuchen und experimenteller Entwicklung\n* Ausgeprägte Team- und Kommunikationsfähigkeit sowie vorteilhafte Kenntnisse in Kamerasystemen, Beleuchtungstechnik, MLflow, DVC, CI/CD, Azure DevOps, Jetson, Raspberry Pi, Industrie-PCs, SQL, REST APIs oder IT/OT-Umgebungen\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n  \n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst Du, wie du bei Omterra ",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 10.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: computer vision",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python, pytorch, computer vision, opencv, sql, docker"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a4b190bb7114eea8"
+  },
+  {
    "source": "career page (1KOMMA5°)",
    "title": "Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d)",
    "company": "1KOMMA5°",
@@ -311,28 +337,29 @@
   },
   {
    "source": "Indeed",
-   "title": "Werkstudent (w/m/d) im Operational Excellence - Computer Vision & Manufacturing Automation",
+   "title": "Werkstudent (w/m/d) Data Science",
    "company": "Omterra",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-im-Operational-Excellence-Computer-Vision-Manufacturing-Automation/308389",
-   "posted": "2026-12-07",
-   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence arbeitest du an innovativen Computer-Vision-Lösungen für reale Herausforderungen in der Fertigung. Dabei kombinierst du praktische Versuche mit Datenanalyse, Softwareentwicklung und der industriellen Umsetzung von Bildverarbeitungslösungen. Du planst und realisierst Versuche mit Kameras und Beleuchtungssystemen, bereitest Bilddaten auf und testest sowohl regelbasierte Verfahren als auch KI-gestützte Modelle. In enger Zusammenarbeit mit den Bereichen Fertigung, Qualität, Engineering, IT sowie externen Partnern trägst du zur Entwicklung und Optimierung moderner Lösungen bei. Gleichzeitig erhältst du die Möglichkeit, eigene Arbeitspakete eigenverantwortlich umzusetzen, Ergebnisse direkt am Shopfloor zu validieren und bei passender Themenstellung eine Abschlussarbeit anzuschließen.\n\n**Wie du etwas bewirken kannst**\n\n* Konkretisierung und Umsetzung von Computer-Vision-Use-Cases in der Fertigung in Zusammenarbeit mit den Fachbereichen\n* Planung, Durchführung und Auswertung von Kamera- und Beleuchtungsversuchen zur Entwicklung robuster Bildverarbeitungslösungen\n* Erfassung, Aufbereitung, Annotation und Analyse von Bilddaten hinsichtlich Qualität und Eignung für den jeweiligen Anwendungsfall\n* Entwicklung, Test und Vergleich regelbasierter Bildverarbeitungsverfahren sowie KI-gestützter Modelle hinsichtlich ihrer Praxistauglichkeit\n* Versionierung, Containerisierung und Erprobung von Modellen und Softwareständen auf Edge-Systemen unter Verwendung moderner Entwicklungstools\n* Dokumentation von Ergebnissen, Testbedingungen und Handlungsempfehlungen sowie Zusammenarbeit mit Fertigung, Qualität, Engineering, IT und Lieferanten bei der Integration und Validierung der Lösungen am Shopfloor\n\n**Was du mitbringst**\n\n* Derzeitiges Studium der Automatisierungstechnik, Mechatronik, Elektrotechnik, Informatik, des Maschinenbaus oder einer vergleichbaren Fachrichtung\n* Sehr gute Kenntnisse in Python sowie sicherer Umgang mit Git und Linux\n* Erste praktische Erfahrungen mit OpenCV sowie idealerweise mit PyTorch oder Ultralytics YOLO\n* Grundkenntnisse in Docker, IT-Infrastrukturen und MLOps sowie Interesse an industrieller Bildverarbeitung, Robotik und Fertigungsprozessen\n* Analytische, strukturierte und selbstständige Arbeitsweise sowie Freude an praktischen Versuchen und experimenteller Entwicklung\n* Ausgeprägte Team- und Kommunikationsfähigkeit sowie vorteilhafte Kenntnisse in Kamerasystemen, Beleuchtungstechnik, MLflow, DVC, CI/CD, Azure DevOps, Jetson, Raspberry Pi, Industrie-PCs, SQL, REST APIs oder IT/OT-Umgebungen\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n  \n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst Du, wie du bei Omterra ",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Science/307654",
+   "posted": "2026-12-01",
+   "description": "### **Standort:** BLN H **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent (w/m/d) im Bereich Informatik, Data Science oder einem vergleichbaren Studiengang bringst Du Engagement, Zuverlässigkeit und Begeisterung für innovative Technologien mit. Anwendung und Vertiefung Deines theoretischen Wissens in den Bereichen Künstliche Intelligenz, Datenanalyse und Programmierung in einem praxisnahen Umfeld. Unterstützung bei der Weiterentwicklung innovativer AI-Anwendungen für eine global agierende Marketingorganisation. Mitwirkung an der Aufbereitung, Analyse und Interpretation von Daten sowie Bearbeitung spannender Herausforderungen in einem dynamischen und internationalen Arbeitsumfeld. **Wie du etwas bewirken kannst** * Weiterentwicklung und Implementierung bestehender AI-basierter Anwendungen zur Unterstützung von Marketingaktivitäten (insbesondere mit Python) * Datenaufbereitung, Datenanalyse und Datenvisualisierung zur Optimierung von AI-Algorithmen * Testing, Validierung und kontinuierliche Verbesserung bestehender AI-Modelle und Anwendungen * Zusammenarbeit mit interdisziplinären Teams zur Integration von AI-Lösungen in bestehende Systeme und Marketingprozesse * Dokumentation von Datenstrukturen, Prozessen und bestehenden IT-Systemen * Visualisierung technischer Zusammenhänge sowie Unterstützung bei der Transparenz und Nachvollziehbarkeit von Daten- und Systemlandschaften **Was du mitbringst** * Laufendes Studium der Informatik, Data Science oder eines vergleichbaren technischen Studiengangs, idealerweise mit Schwerpunkt Künstliche Intelligenz und Programmierung * Interesse an Marketing sowie an der technologischen Optimierung von Marketingprozessen * Ausgeprägte Kommunikationsstärke und Teamfähigkeit * Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift * Selbstständige Arbeitsweise, schnelle Auffassungsgabe und Begeisterung für innovative Technologien * Kenntnisse in Python, Data-Science-Frameworks (z. B. Pandas, NumPy, Scikit-learn), SQL, Datenanalyse, Machine-Learning-Konzepten, Problemlösung und technischer Dokumentation **Über das Team** Unser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Erfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen. **Benefits** * Spannende Einblicke in ein internationales Unterneh",
    "job_type": "parttime",
    "sources": [
     "Indeed"
    ],
-   "score": 8.5,
+   "score": 9.0,
    "tier": "top",
    "reasons": [
-    "energy: energie, grid, stromnetz, strom",
-    "AI/data: computer vision",
+    "energy: energie, strom, nachhaltig",
+    "AI/data: data scien",
     "energy x AI crossover",
-    "skills asked: python, pytorch, computer vision, opencv, sql, docker"
+    "on your watchlist",
+    "skills asked: python, pandas, sql"
    ],
    "flags": [
     "working student (part-time) role"
    ],
-   "key": "a4b190bb7114eea8"
+   "key": "90b99967aaff0873"
   },
   {
    "source": "Linkedin",
@@ -360,12 +387,64 @@
   },
   {
    "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Data Science",
+   "title": "Werkstudent (w/m/d) Data Analyst Qualitätsmanagement",
    "company": "Omterra",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Science/307654",
-   "posted": "2026-12-01",
-   "description": "### **Standort:** BLN H **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent (w/m/d) im Bereich Informatik, Data Science oder einem vergleichbaren Studiengang bringst Du Engagement, Zuverlässigkeit und Begeisterung für innovative Technologien mit. Anwendung und Vertiefung Deines theoretischen Wissens in den Bereichen Künstliche Intelligenz, Datenanalyse und Programmierung in einem praxisnahen Umfeld. Unterstützung bei der Weiterentwicklung innovativer AI-Anwendungen für eine global agierende Marketingorganisation. Mitwirkung an der Aufbereitung, Analyse und Interpretation von Daten sowie Bearbeitung spannender Herausforderungen in einem dynamischen und internationalen Arbeitsumfeld. **Wie du etwas bewirken kannst** * Weiterentwicklung und Implementierung bestehender AI-basierter Anwendungen zur Unterstützung von Marketingaktivitäten (insbesondere mit Python) * Datenaufbereitung, Datenanalyse und Datenvisualisierung zur Optimierung von AI-Algorithmen * Testing, Validierung und kontinuierliche Verbesserung bestehender AI-Modelle und Anwendungen * Zusammenarbeit mit interdisziplinären Teams zur Integration von AI-Lösungen in bestehende Systeme und Marketingprozesse * Dokumentation von Datenstrukturen, Prozessen und bestehenden IT-Systemen * Visualisierung technischer Zusammenhänge sowie Unterstützung bei der Transparenz und Nachvollziehbarkeit von Daten- und Systemlandschaften **Was du mitbringst** * Laufendes Studium der Informatik, Data Science oder eines vergleichbaren technischen Studiengangs, idealerweise mit Schwerpunkt Künstliche Intelligenz und Programmierung * Interesse an Marketing sowie an der technologischen Optimierung von Marketingprozessen * Ausgeprägte Kommunikationsstärke und Teamfähigkeit * Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift * Selbstständige Arbeitsweise, schnelle Auffassungsgabe und Begeisterung für innovative Technologien * Kenntnisse in Python, Data-Science-Frameworks (z. B. Pandas, NumPy, Scikit-learn), SQL, Datenanalyse, Machine-Learning-Konzepten, Problemlösung und technischer Dokumentation **Über das Team** Unser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Erfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen. **Benefits** * Spannende Einblicke in ein internationales Unterneh",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analyst-Qualit-tsmanagement/308802",
+   "posted": "2026-12-08",
+   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent (w/m/d) im Qualitätsmanagement unterstützt du die Optimierung von Prozessen in der Gasturbinenproduktion. Dabei koordinierst und realisierst du eigenständig Verbesserungsprojekte, analysierst Daten aus verschiedenen Systemen wie SAP, Snowflake oder SQL-Datenbanken und entwickelst automatisierte Lösungen für die Datenpflege und -auswertung. Zudem treibst du die Weiterentwicklung von Qualitätskennzahlen und Reporting-Prozessen voran, arbeitest technische Zusammenhänge verständlich auf und stimmst dich eng mit unterschiedlichen Fachbereichen ab. In einem internationalen und multikulturellen Umfeld baust du dir ein starkes Netzwerk auf und leistest einen wichtigen Beitrag zur kontinuierlichen Verbesserung der Qualitätssicherung.\n\n**Wie du etwas bewirken kannst**\n\n* Unterstützung bei der Datenaufbereitung und Datenpflege in SAP OPP und Snowflake\n* Unterstützung der Qualitätsmanager:innen im operativen Tagesgeschäft\n* Entwicklung und Weiterentwicklung von Dashboards mit BI-Tools wie Power BI und Tableau\n* Koordination und aktive Mitwirkung bei Automatisierungs- und Optimierungsprojekten im Qualitätsmanagement\n* Weiterentwicklung bestehender Lösungen auf Basis von Excel-VBA, Power Apps und ETL-Tools wie Alteryx\n* Analyse, Auswertung und Visualisierung von Qualitätsdaten zur Unterstützung datenbasierter Entscheidungen\n\n**Was du mitbringst**\n\n* Derzeitiges Studium in einem technischen Studiengang, der (Wirtschafts-)Informatik oder einer vergleichbaren Fachrichtung\n* Verfügbarkeit von mindestens einem weiteren Jahr bis zum Studienabschluss\n* Fortgeschrittene Kenntnisse in Microsoft Excel sowie in Microsoft-365-Anwendungen wie SharePoint, Power Apps und Power Automate\n* Grundlegende Programmierkenntnisse in VBA, Python oder SQL sowie idealerweise Erfahrung mit ETL-Prozessen und BI-Tools wie Power BI\n* Anwenderkenntnisse in ERP-Systemen, vorzugsweise SAP, sowie hohe Lernbereitschaft und Interesse an digitalen Lösungen\n* Strukturierte, sorgfältige und selbstständige Arbeitsweise verbunden mit ausgeprägter Kommunikations- und Teamfähigkeit im Austausch mit Fachbereichen und Stakeholdern\n\n**Über das Team**\n\nUnser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht ",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, strom, nachhaltig",
+    "AI/data: data analy",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0001252a0e8b1175"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) - Digitalisierung & KI in der operativen Planung",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Digitalisierung-KI-in-der-operativen-Planung/308759",
+   "posted": "2026-12-07",
+   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent unterstützt du unser Team dabei, die operative Planung und Disposition der Gasturbinenproduktion digitaler, datenbasierter und effizienter zu gestalten. Dein Fokus liegt auf der Entwicklung und Umsetzung von Digitalisierungs-, Automatisierungs- und KI-Lösungen. Gemeinsam mit Disponent:innen und Planer:innen analysierst du bestehende Prozesse, identifizierst Automatisierungspotenziale und entwickelst datengetriebene Anwendungen mit messbarem Mehrwert. Dabei arbeitest du mit Daten aus ERP- und Planungssystemen, erstellst automatisierte Reports, Dashboards sowie intelligente Auswertungen und setzt KI-gestützte Lösungen um. Von der Identifikation geeigneter Use Cases über die Entwicklung von Prototypen bis zur Einführung neuer Anwendungen im Team begleitest du den gesamten Prozess. So trägst du dazu bei, manuelle Tätigkeiten zu reduzieren und nachhaltige Entscheidungsgrundlagen für Planung und Disposition zu schaffen.\n\n**Wie du etwas bewirken kannst**\n\n* Digitalisierung und Automatisierung von Planungs- und Dispositionsprozessen\n* Identifikation, Entwicklung und Erprobung von KI-Use-Cases für das operative Tagesgeschäft\n* Nutzung von Microsoft Copilot und generativer KI zur Effizienzsteigerung wiederkehrender Aufgaben\n* Analyse, Aufbereitung und Visualisierung von Daten sowie Entwicklung automatisierter Reports, Dashboards und Entscheidungshilfen\n* Automatisierung manueller Prozesse mit Power Automate, Power BI, Excel/Power Query, Python, Alteryx oder UiPath sowie Verbesserung der Datenqualität und Transparenz\n* Umsetzung von Digitalisierungs- und KI-Projekten inklusive Prototyping, Standardisierung, Dokumentation und operativer Einführung neuer Lösungen\n\n**Was du mitbringst**\n\n* Derzeitiges Bachelor- oder Masterstudium der Wirtschaftsinformatik, Informatik, Data Science, des Wirtschaftsingenieurwesens, der Produktionstechnik oder einer vergleichbaren Fachrichtung\n* Ausgeprägtes Interesse an Digitalisierung, Künstlicher Intelligenz, Automatisierung sowie deren Anwendung in Produktion und operativer Planung\n* Gute Kenntnisse in Microsoft 365, insbesondere Excel\n* Erste Erfahrungen mit Power BI, Power Automate, Python, Power Query, Alteryx, UiPath oder vergleichbaren Tools sowie idealerweise mit Microsoft Copilot und generativer KI\n* Wünschenswerte Kenntnisse in ERP-Systemen, z. B. SAP\n* Analytische, strukturierte und selbstständige Arbeitsweise sowie ausgeprägte Kommunikationsfähigkeit und sehr gute Deutsch- und Englischkenntnisse\n\n**Über das Team**\n\nUnser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt m",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 8.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, strom, nachhaltig",
+    "AI/data: ki",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c8ec26490f2489c8"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Operational Excellence - Fabrikplanung & Simulation",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Operational-Excellence-Fabrikplanung-Simulation/308292",
+   "posted": "2026-12-04",
+   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence unterstützt du ein 25-köpfiges Team in den Bereichen Digitalisierung, Automatisierung und Lean Management mit dem Ziel, unsere Organisation und insbesondere die Produktion kontinuierlich weiterzuentwickeln. Deine Neugier und Lernbereitschaft bringst du vor allem im Lean Program Office ein und arbeitest eng mit unseren Expert:innen für Lean Management und Fabrikplanung zusammen. Nach einer umfassenden Einarbeitung übernimmst du eigene Projekte und leistest damit einen wichtigen Beitrag zu effizienten und reibungslosen Produktionsabläufen.\n\nGemeinsam mit uns legst du den Grundstein für deine berufliche Zukunft und erhältst spannende Einblicke in ein internationales Unternehmen, das die Energiewende „Made in Berlin“ aktiv mitgestaltet. Zudem bieten wir dir die Möglichkeit, deine Abschlussarbeit bei uns zu verfassen\n\n**Wie du etwas bewirken kannst**\n\n* Aufnahme und Pflege von Prozessen, Pufferplätzen und Wertströmen auf dem Shopfloor in Zusammenarbeit mit den Linienleitungen\n* Unterstützung bei Layout- und Materialflussanalysen sowie bei der Standardisierung und Dokumentation von Prozessen\n* Vorbereitung, Durchführung und Nachbereitung von Wertstrom-Workshops\n* Erstellung von Kapazitätsplanungen und Engpassanalysen für Montagelinien\n* Mitarbeit in Fabrikplanungsprojekten, einschließlich Aufbau und Weiterentwicklung von Simulationsmodellen\n* Durchführung von Simulationsexperimenten sowie Aufbereitung von Ergebnissen und „Lessons Learned“ zur Entscheidungsunterstützung und kontinuierlichen Verbesserung\n\n**Was du mitbringst**\n\n* Derzeities Studium im Bereich Ingenieurwissenschaften, Wirtschaftsingenieurwesen, Technische Betriebswirtschaftslehre oder einer vergleichbaren Fachrichtung\n* Fundierte Kenntnisse in Fabrikplanung, Logistikplanung, Produktionsmanagement, Produktionsorganisation oder Lean Management\n* Erste Erfahrungen in der Modellierung und Simulation von Materialflussprozessen, idealerweise mit Tecnomatix Plant Simulation\n* Interesse an technischen und betriebswirtschaftlichen Zusammenhängen sowie Affinität zu systemischem Denken\n* Strukturierte und methodische Arbeitsweise mit hoher Selbstständigkeit und Eigeninitiative\n* Sehr gute Deutsch- sowie gute Englischkenntnisse in Wort und Schrift\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nErfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - u",
    "job_type": "parttime",
    "sources": [
     "Indeed"
@@ -373,15 +452,15 @@
    "score": 7.5,
    "tier": "top",
    "reasons": [
-    "energy: energie, strom, nachhaltig",
-    "AI/data: data scien",
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: simulation",
     "energy x AI crossover",
-    "skills asked: python, pandas, sql"
+    "on your watchlist"
    ],
    "flags": [
     "working student (part-time) role"
    ],
-   "key": "90b99967aaff0873"
+   "key": "95ab6d59efb5ef10"
   },
   {
    "source": "career page (Amperecloud)",
@@ -406,31 +485,6 @@
    ],
    "flags": [],
    "key": "1deff0262e27b1f7"
-  },
-  {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Data Analyst Qualitätsmanagement",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analyst-Qualit-tsmanagement/308802",
-   "posted": "2026-12-08",
-   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent (w/m/d) im Qualitätsmanagement unterstützt du die Optimierung von Prozessen in der Gasturbinenproduktion. Dabei koordinierst und realisierst du eigenständig Verbesserungsprojekte, analysierst Daten aus verschiedenen Systemen wie SAP, Snowflake oder SQL-Datenbanken und entwickelst automatisierte Lösungen für die Datenpflege und -auswertung. Zudem treibst du die Weiterentwicklung von Qualitätskennzahlen und Reporting-Prozessen voran, arbeitest technische Zusammenhänge verständlich auf und stimmst dich eng mit unterschiedlichen Fachbereichen ab. In einem internationalen und multikulturellen Umfeld baust du dir ein starkes Netzwerk auf und leistest einen wichtigen Beitrag zur kontinuierlichen Verbesserung der Qualitätssicherung.\n\n**Wie du etwas bewirken kannst**\n\n* Unterstützung bei der Datenaufbereitung und Datenpflege in SAP OPP und Snowflake\n* Unterstützung der Qualitätsmanager:innen im operativen Tagesgeschäft\n* Entwicklung und Weiterentwicklung von Dashboards mit BI-Tools wie Power BI und Tableau\n* Koordination und aktive Mitwirkung bei Automatisierungs- und Optimierungsprojekten im Qualitätsmanagement\n* Weiterentwicklung bestehender Lösungen auf Basis von Excel-VBA, Power Apps und ETL-Tools wie Alteryx\n* Analyse, Auswertung und Visualisierung von Qualitätsdaten zur Unterstützung datenbasierter Entscheidungen\n\n**Was du mitbringst**\n\n* Derzeitiges Studium in einem technischen Studiengang, der (Wirtschafts-)Informatik oder einer vergleichbaren Fachrichtung\n* Verfügbarkeit von mindestens einem weiteren Jahr bis zum Studienabschluss\n* Fortgeschrittene Kenntnisse in Microsoft Excel sowie in Microsoft-365-Anwendungen wie SharePoint, Power Apps und Power Automate\n* Grundlegende Programmierkenntnisse in VBA, Python oder SQL sowie idealerweise Erfahrung mit ETL-Prozessen und BI-Tools wie Power BI\n* Anwenderkenntnisse in ERP-Systemen, vorzugsweise SAP, sowie hohe Lernbereitschaft und Interesse an digitalen Lösungen\n* Strukturierte, sorgfältige und selbstständige Arbeitsweise verbunden mit ausgeprägter Kommunikations- und Teamfähigkeit im Austausch mit Fachbereichen und Stakeholdern\n\n**Über das Team**\n\nUnser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht ",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": 7.0,
-   "tier": "top",
-   "reasons": [
-    "energy: energie, strom, nachhaltig",
-    "AI/data: data analy",
-    "energy x AI crossover",
-    "skills asked: python, sql"
-   ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "0001252a0e8b1175"
   },
   {
    "source": "career page (Merantix)",
@@ -459,31 +513,6 @@
    "key": "30303d80bc0f72ab"
   },
   {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) - Digitalisierung & KI in der operativen Planung",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Digitalisierung-KI-in-der-operativen-Planung/308759",
-   "posted": "2026-12-07",
-   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent unterstützt du unser Team dabei, die operative Planung und Disposition der Gasturbinenproduktion digitaler, datenbasierter und effizienter zu gestalten. Dein Fokus liegt auf der Entwicklung und Umsetzung von Digitalisierungs-, Automatisierungs- und KI-Lösungen. Gemeinsam mit Disponent:innen und Planer:innen analysierst du bestehende Prozesse, identifizierst Automatisierungspotenziale und entwickelst datengetriebene Anwendungen mit messbarem Mehrwert. Dabei arbeitest du mit Daten aus ERP- und Planungssystemen, erstellst automatisierte Reports, Dashboards sowie intelligente Auswertungen und setzt KI-gestützte Lösungen um. Von der Identifikation geeigneter Use Cases über die Entwicklung von Prototypen bis zur Einführung neuer Anwendungen im Team begleitest du den gesamten Prozess. So trägst du dazu bei, manuelle Tätigkeiten zu reduzieren und nachhaltige Entscheidungsgrundlagen für Planung und Disposition zu schaffen.\n\n**Wie du etwas bewirken kannst**\n\n* Digitalisierung und Automatisierung von Planungs- und Dispositionsprozessen\n* Identifikation, Entwicklung und Erprobung von KI-Use-Cases für das operative Tagesgeschäft\n* Nutzung von Microsoft Copilot und generativer KI zur Effizienzsteigerung wiederkehrender Aufgaben\n* Analyse, Aufbereitung und Visualisierung von Daten sowie Entwicklung automatisierter Reports, Dashboards und Entscheidungshilfen\n* Automatisierung manueller Prozesse mit Power Automate, Power BI, Excel/Power Query, Python, Alteryx oder UiPath sowie Verbesserung der Datenqualität und Transparenz\n* Umsetzung von Digitalisierungs- und KI-Projekten inklusive Prototyping, Standardisierung, Dokumentation und operativer Einführung neuer Lösungen\n\n**Was du mitbringst**\n\n* Derzeitiges Bachelor- oder Masterstudium der Wirtschaftsinformatik, Informatik, Data Science, des Wirtschaftsingenieurwesens, der Produktionstechnik oder einer vergleichbaren Fachrichtung\n* Ausgeprägtes Interesse an Digitalisierung, Künstlicher Intelligenz, Automatisierung sowie deren Anwendung in Produktion und operativer Planung\n* Gute Kenntnisse in Microsoft 365, insbesondere Excel\n* Erste Erfahrungen mit Power BI, Power Automate, Python, Power Query, Alteryx, UiPath oder vergleichbaren Tools sowie idealerweise mit Microsoft Copilot und generativer KI\n* Wünschenswerte Kenntnisse in ERP-Systemen, z. B. SAP\n* Analytische, strukturierte und selbstständige Arbeitsweise sowie ausgeprägte Kommunikationsfähigkeit und sehr gute Deutsch- und Englischkenntnisse\n\n**Über das Team**\n\nUnser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt m",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": 6.5,
-   "tier": "top",
-   "reasons": [
-    "energy: energie, strom, nachhaltig",
-    "AI/data: ki",
-    "energy x AI crossover",
-    "skills asked: python"
-   ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "c8ec26490f2489c8"
-  },
-  {
    "source": "Linkedin",
    "title": "Intern Solutions Engineer - DACH (AI x Greentech) (m/f/d)",
    "company": "Reonic",
@@ -504,6 +533,33 @@
    ],
    "flags": [],
    "key": "4f1d9a0b6c102373"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working Student (f/m/d) Procurement Data, Analytics & Digital Solutions",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Working-Student-f-m-d-Procurement-Data-Analytics-Digital-Solutions/305991",
+   "posted": "2026-12-01",
+   "description": "### **Location:** BLN P 26 **Department:** SE GT SG P CVE **A Snapshot of Your Day** Join our dynamic Cost Value Engineering (CVE) procurement team at Omterra Grid Technologies as a part-time working student, where you will play a crucial role in driving digital transformation and enhancing procurement efficiency. You will engage in data landscape analysis, evaluate AI and analytics use cases, and support the optimization of digital tools, particularly within the Microsoft Power Platform. Your contributions will empower the procurement department to make informed, data-driven decisions and streamline workflows, all while gaining valuable experience in a collaborative environment. **How You’ll Make an Impact** * Analysis of existing data sources within Procurement and CVE to identify requirements for current and future business processes * Documentation of data structures, flows, and responsibilities to support the development of a robust data governance framework * Assessment of data quality, identification of improvement opportunities, and preparation of analyses, reports, and management presentations * Exploration of AI and analytics use cases, with a focus on price forecasting and supplier analytics to support data-driven decision-making * Support in the operation and enhancement of Microsoft Power Apps and Power Automate solutions to ensure alignment with evolving business needs **What You Bring** * Enrollment in a Master’s or Bachelor’s degree program in Business Information Systems, Data Analytics, Industrial Engineering, or a related field * Initial experience or strong interest in data analytics, database management, and Power Platform applications gained through university projects or internships * Proficiency in MS Office, particularly Excel and PowerPoint; knowledge of Power BI, SQL, or Python as a significant advantage * Very good professional German and good English language skills for effective communication in a diverse environment **About the Team** Our Grid Technology division enables a reliable, sustainable, and digital grid. The power grid is the backbone of the energy transition. Omterra offers a leading portfolio and solutions in HVDC transmission, grid stabilization and storage, high voltage switchgears and transformers, and digital grid technology. **Who is Omterra?** Omterra is one of the world’s leading energy technology companies. With over 100,000 dedicated employees in more than 90 countries we work with our customers and partners on energy systems for the future. With our portfolio of products, solutions and services, we cover almost the entire energy value chain, and our technologies help generate a significant part of the world’s electricity. We’re looking for people who like rolling up their sleeves and making progress happen. People who are curious, enjoy working with others, and want their work to make a difference. With us, you’ll be part of a team that tackles real energy challenges, learns every day, and moves forward together. Come shape what’s next with us. Find out how you make a difference at Omterra: https://www.omterra.com/employeevideo **Our Commitment to Diversity** Lucky for us, we are not all the same. Through diversity we generate power. We run on inclusion and our combined creative energy is fueled by over 130 nationalities. Omterra celebrates character – no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences. **Rewards/Benefits** * Exciting insights into an international company * Lay the foundation for your career with us We value equal opportunities and welcome applications from people with disabilities. #RPO",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, grid, electricity, storage",
+    "AI/data: analytics",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python, forecast, optimization, sql"
+   ],
+   "flags": [
+    "off-target function (procurement)",
+    "working student (part-time) role"
+   ],
+   "key": "38ea73d0673470d6"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -582,30 +638,6 @@
     "working student (part-time) role"
    ],
    "key": "eb844178b16f9306"
-  },
-  {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Operational Excellence - Fabrikplanung & Simulation",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Operational-Excellence-Fabrikplanung-Simulation/308292",
-   "posted": "2026-12-04",
-   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence unterstützt du ein 25-köpfiges Team in den Bereichen Digitalisierung, Automatisierung und Lean Management mit dem Ziel, unsere Organisation und insbesondere die Produktion kontinuierlich weiterzuentwickeln. Deine Neugier und Lernbereitschaft bringst du vor allem im Lean Program Office ein und arbeitest eng mit unseren Expert:innen für Lean Management und Fabrikplanung zusammen. Nach einer umfassenden Einarbeitung übernimmst du eigene Projekte und leistest damit einen wichtigen Beitrag zu effizienten und reibungslosen Produktionsabläufen.\n\nGemeinsam mit uns legst du den Grundstein für deine berufliche Zukunft und erhältst spannende Einblicke in ein internationales Unternehmen, das die Energiewende „Made in Berlin“ aktiv mitgestaltet. Zudem bieten wir dir die Möglichkeit, deine Abschlussarbeit bei uns zu verfassen\n\n**Wie du etwas bewirken kannst**\n\n* Aufnahme und Pflege von Prozessen, Pufferplätzen und Wertströmen auf dem Shopfloor in Zusammenarbeit mit den Linienleitungen\n* Unterstützung bei Layout- und Materialflussanalysen sowie bei der Standardisierung und Dokumentation von Prozessen\n* Vorbereitung, Durchführung und Nachbereitung von Wertstrom-Workshops\n* Erstellung von Kapazitätsplanungen und Engpassanalysen für Montagelinien\n* Mitarbeit in Fabrikplanungsprojekten, einschließlich Aufbau und Weiterentwicklung von Simulationsmodellen\n* Durchführung von Simulationsexperimenten sowie Aufbereitung von Ergebnissen und „Lessons Learned“ zur Entscheidungsunterstützung und kontinuierlichen Verbesserung\n\n**Was du mitbringst**\n\n* Derzeities Studium im Bereich Ingenieurwissenschaften, Wirtschaftsingenieurwesen, Technische Betriebswirtschaftslehre oder einer vergleichbaren Fachrichtung\n* Fundierte Kenntnisse in Fabrikplanung, Logistikplanung, Produktionsmanagement, Produktionsorganisation oder Lean Management\n* Erste Erfahrungen in der Modellierung und Simulation von Materialflussprozessen, idealerweise mit Tecnomatix Plant Simulation\n* Interesse an technischen und betriebswirtschaftlichen Zusammenhängen sowie Affinität zu systemischem Denken\n* Strukturierte und methodische Arbeitsweise mit hoher Selbstständigkeit und Eigeninitiative\n* Sehr gute Deutsch- sowie gute Englischkenntnisse in Wort und Schrift\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nErfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - u",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": 6.0,
-   "tier": "top",
-   "reasons": [
-    "energy: energie, grid, stromnetz, strom",
-    "AI/data: simulation",
-    "energy x AI crossover"
-   ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "95ab6d59efb5ef10"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -856,29 +888,30 @@
   },
   {
    "source": "Indeed",
-   "title": "Working Student (f/m/d) Procurement Data, Analytics & Digital Solutions",
+   "title": "Werkstudent (w/m/d) Data Analytics & AI im Procurement",
    "company": "Omterra",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Working-Student-f-m-d-Procurement-Data-Analytics-Digital-Solutions/305991",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analytics-AI-im-Procurement/307858",
    "posted": "2026-12-01",
-   "description": "### **Location:** BLN P 26 **Department:** SE GT SG P CVE **A Snapshot of Your Day** Join our dynamic Cost Value Engineering (CVE) procurement team at Omterra Grid Technologies as a part-time working student, where you will play a crucial role in driving digital transformation and enhancing procurement efficiency. You will engage in data landscape analysis, evaluate AI and analytics use cases, and support the optimization of digital tools, particularly within the Microsoft Power Platform. Your contributions will empower the procurement department to make informed, data-driven decisions and streamline workflows, all while gaining valuable experience in a collaborative environment. **How You’ll Make an Impact** * Analysis of existing data sources within Procurement and CVE to identify requirements for current and future business processes * Documentation of data structures, flows, and responsibilities to support the development of a robust data governance framework * Assessment of data quality, identification of improvement opportunities, and preparation of analyses, reports, and management presentations * Exploration of AI and analytics use cases, with a focus on price forecasting and supplier analytics to support data-driven decision-making * Support in the operation and enhancement of Microsoft Power Apps and Power Automate solutions to ensure alignment with evolving business needs **What You Bring** * Enrollment in a Master’s or Bachelor’s degree program in Business Information Systems, Data Analytics, Industrial Engineering, or a related field * Initial experience or strong interest in data analytics, database management, and Power Platform applications gained through university projects or internships * Proficiency in MS Office, particularly Excel and PowerPoint; knowledge of Power BI, SQL, or Python as a significant advantage * Very good professional German and good English language skills for effective communication in a diverse environment **About the Team** Our Grid Technology division enables a reliable, sustainable, and digital grid. The power grid is the backbone of the energy transition. Omterra offers a leading portfolio and solutions in HVDC transmission, grid stabilization and storage, high voltage switchgears and transformers, and digital grid technology. **Who is Omterra?** Omterra is one of the world’s leading energy technology companies. With over 100,000 dedicated employees in more than 90 countries we work with our customers and partners on energy systems for the future. With our portfolio of products, solutions and services, we cover almost the entire energy value chain, and our technologies help generate a significant part of the world’s electricity. We’re looking for people who like rolling up their sleeves and making progress happen. People who are curious, enjoy working with others, and want their work to make a difference. With us, you’ll be part of a team that tackles real energy challenges, learns every day, and moves forward together. Come shape what’s next with us. Find out how you make a difference at Omterra: https://www.omterra.com/employeevideo **Our Commitment to Diversity** Lucky for us, we are not all the same. Through diversity we generate power. We run on inclusion and our combined creative energy is fueled by over 130 nationalities. Omterra celebrates character – no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences. **Rewards/Benefits** * Exciting insights into an international company * Lay the foundation for your career with us We value equal opportunities and welcome applications from people with disabilities. #RPO",
+   "description": "### **Standort:** BLN P 26 **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent (w/m/d) unterstützt du die Weiterentwicklung datengetriebener Einkaufsprozesse durch den Einsatz von Data Analytics und KI. Dabei wirkst du am Ausbau von Dateninfrastrukturen, der Implementierung digitaler Lösungen sowie der Optimierung von Procurement-Prozessen in einem europäischen Umfeld mit. Du trägst aktiv zur digitalen Transformation bei und sammelst praxisnahe Erfahrungen in den Bereichen Data Engineering, Prozessoptimierung und künstliche Intelligenz. **Wie du etwas bewirken kannst** * Entwicklung und Skalierung von Data-Analytics- und KI-Lösungen zur Optimierung von Beschaffungsentscheidungen * Aufbau und Pflege von Datenpipelines sowie Dateninfrastrukturen für Reporting und Prognosemodelle * Analyse und Optimierung europäischer Procurement-Prozesse hinsichtlich Effizienz, Standardisierung und Digitalisierung * Zusammenarbeit mit bereichsübergreifenden Teams zur Implementierung effizienter Einkaufsprozesse * Einführung und Förderung nachhaltiger digitaler Lösungen und Best Practices innerhalb der Einkaufsorganisation * Erstellung von Dashboards und Handlungsempfehlungen sowie Schulung der Fachbereiche im Umgang mit digitalen Tools, Analytics-Plattformen und KI-Anwendungen **Was du mitbringst** * Derzeitiges Studium im Bereich Data Science, Wirtschaftsinformatik, Wirtschaftsingenieurwesen oder einer vergleichbaren quantitativen Fachrichtung * Interesse an Data Analytics, künstlicher Intelligenz und Prozessoptimierung, idealerweise im Einkaufs- oder Supply-Chain-Umfeld * Sehr gute Deutsch- und Englischkenntnisse für die Zusammenarbeit mit internationalen Stakeholdern * Kenntnisse in Machine Learning, KI-Modellierung, Datenpipelines (ETL) sowie Python und SQL * Erfahrung in Datenanalyse, Datenvisualisierung, Dashboard-Entwicklung und Datenbankmanagement (z. B. Snowflake) * Verständnis von Beschaffungsprozessen, Supply-Chain-Analysen und agilem Projektmanagement **Über das Team** Unser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Erfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen. **Benefits** * Spannende Einblicke in ein internationales Unternehmen * Lege mit uns den Grundstein für deine Karriere Wir le",
    "job_type": "parttime",
    "sources": [
     "Indeed"
    ],
-   "score": 5.0,
+   "score": 5.5,
    "tier": "worth",
    "reasons": [
-    "energy: energy, grid, electricity, storage",
-    "AI/data: analytics",
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: ai, data analy, analytics",
     "energy x AI crossover",
-    "skills asked: python, forecast, optimization, sql"
+    "on your watchlist",
+    "skills asked: python, sql"
    ],
    "flags": [
     "off-target function (procurement)",
     "working student (part-time) role"
    ],
-   "key": "38ea73d0673470d6"
+   "key": "cf243b505ec8e504"
   },
   {
    "source": "Linkedin",
@@ -903,6 +936,33 @@
     "asks for C1/fluent German (you have B2)"
    ],
    "key": "723d4e1768303549"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Data Analytics & AI im Einkauf",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analytics-AI-im-Einkauf/305463",
+   "posted": "2026-12-01",
+   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nWerde Teil von #TeamPurple und gestalte die digitale Zukunft unseres Einkaufs mit. Bei Omterra am Standort Berlin arbeitest du mit modernen Tools, automatisierst Prozesse und treibst datengetriebene Entscheidungen voran – ganz nah am Tagesgeschäft unserer Einkaufsteams.\n\nDu bringst dich aktiv ein in die low-code basierte Entwicklung und Administration des Digital Hubs als zentrale Plattform unserer KI-Transformation im Direkten Einkauf ein (Mendix-Applikation). Dort verwaltest du KI Use Cases, Trainings und Tools und bringst Ideen für neue Features des Hubs ein. Du arbeitest an der Schnittstelle zwischen Business und Technology mit dem Ziel meßbaren Mehrwert durch KI für den strategischen Einkauf zu generieren.\n\nDein Ziel: Digitalisierung im Einkauf erlebbar machen und echte Mehrwerte schaffen.\n\n**Wie du etwas bewirken kannst**\n\n* Vorantreiben der KI-Transformation inkl. eigenständiger Umsetzung von KI-Use-Cases\n* Low-code basierte Entwicklung/Administration des Digital Hubs (Mendix)\n* Konzeption & Implementierung neuer Features des Digital Hubs durch regelmäßigen Austausch mit dem Business\n* Smarte Analysen: Analytics Dashboards bis Forecasting – du bringst Ideen in die Praxis\n* KI im Einkauf: Evaluieren, prototypisieren und pilotieren von KI‑Agenten (MS Copilot, Azure Foundry)\n\n**Was du mitbringst**\n\n* Derzeitiges Studium in einem technischen oder kaufmännischen Fachbereich\n* Erste Erfahrungen in Data Analytics, Business Intelligence oder maschinellem Lernen\n* Hohe Bereitschaft sich in Tools wie Mendix, Power-BI, MS Copilot Studio und Azure Foundry einzuarbeiten\n* Sehr gute Englisch- und Deutschkenntnisse\n* Proaktiver und vorrausschauender Teamplayer, sowie gute analytische Fähigkeiten, hohe Auffassungsgabe\n* Abgeschlossene Zertifizierungen im Mendix-Umfeld (z.B. Rapid Developer) vorteilhaft\n\n**Über das Team**\n\nUnsere Zentralfunktionen stellen erstklassige Dienstleistungen und Lösungen unter anderem in den Bereichen IT, Personalwesen, Finanzen, Immobilien, Strategie & Technologie zur Verfügung und unterstützen damit aktiv das Geschäft.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nErfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen.\n\n**Benefits**\n\n* Werde Teil eines globalen Commodity Management Teams\n* Spannende Einblicke in ein internationales Unternehmen\n* Lege mit uns den Grundstein für deine Karriere\n\nWir legen Wert auf Chancengleichheit und freuen uns über Bewerbungen von Menschen mit Behinderung.\n\n#RPO",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom, nachhaltig",
+    "AI/data: ai, data analy, analytics",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "off-target function (einkauf)",
+    "working student (part-time) role"
+   ],
+   "key": "bf4418839180ee2e"
   },
   {
    "source": "Linkedin",
@@ -1063,32 +1123,6 @@
    "key": "7ea1119d016760e8"
   },
   {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Data Analytics & AI im Procurement",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analytics-AI-im-Procurement/307858",
-   "posted": "2026-12-01",
-   "description": "### **Standort:** BLN P 26 **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent (w/m/d) unterstützt du die Weiterentwicklung datengetriebener Einkaufsprozesse durch den Einsatz von Data Analytics und KI. Dabei wirkst du am Ausbau von Dateninfrastrukturen, der Implementierung digitaler Lösungen sowie der Optimierung von Procurement-Prozessen in einem europäischen Umfeld mit. Du trägst aktiv zur digitalen Transformation bei und sammelst praxisnahe Erfahrungen in den Bereichen Data Engineering, Prozessoptimierung und künstliche Intelligenz. **Wie du etwas bewirken kannst** * Entwicklung und Skalierung von Data-Analytics- und KI-Lösungen zur Optimierung von Beschaffungsentscheidungen * Aufbau und Pflege von Datenpipelines sowie Dateninfrastrukturen für Reporting und Prognosemodelle * Analyse und Optimierung europäischer Procurement-Prozesse hinsichtlich Effizienz, Standardisierung und Digitalisierung * Zusammenarbeit mit bereichsübergreifenden Teams zur Implementierung effizienter Einkaufsprozesse * Einführung und Förderung nachhaltiger digitaler Lösungen und Best Practices innerhalb der Einkaufsorganisation * Erstellung von Dashboards und Handlungsempfehlungen sowie Schulung der Fachbereiche im Umgang mit digitalen Tools, Analytics-Plattformen und KI-Anwendungen **Was du mitbringst** * Derzeitiges Studium im Bereich Data Science, Wirtschaftsinformatik, Wirtschaftsingenieurwesen oder einer vergleichbaren quantitativen Fachrichtung * Interesse an Data Analytics, künstlicher Intelligenz und Prozessoptimierung, idealerweise im Einkaufs- oder Supply-Chain-Umfeld * Sehr gute Deutsch- und Englischkenntnisse für die Zusammenarbeit mit internationalen Stakeholdern * Kenntnisse in Machine Learning, KI-Modellierung, Datenpipelines (ETL) sowie Python und SQL * Erfahrung in Datenanalyse, Datenvisualisierung, Dashboard-Entwicklung und Datenbankmanagement (z. B. Snowflake) * Verständnis von Beschaffungsprozessen, Supply-Chain-Analysen und agilem Projektmanagement **Über das Team** Unser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Erfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen. **Benefits** * Spannende Einblicke in ein internationales Unternehmen * Lege mit uns den Grundstein für deine Karriere Wir le",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": 4.0,
-   "tier": "worth",
-   "reasons": [
-    "energy: energie, grid, stromnetz, strom",
-    "AI/data: ai, data analy, analytics",
-    "energy x AI crossover",
-    "skills asked: python, sql"
-   ],
-   "flags": [
-    "off-target function (procurement)",
-    "working student (part-time) role"
-   ],
-   "key": "cf243b505ec8e504"
-  },
-  {
    "source": "Linkedin",
    "title": "Visiting Forward Deployed AI Engineer, Internship, Germany & Austria - BCG X",
    "company": "BCG X",
@@ -1199,12 +1233,12 @@
   },
   {
    "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Data Analytics & AI im Einkauf",
+   "title": "Werkstudent (w/m/d) in Operational Excellence - Industrial IoT & OT Data Acquisition",
    "company": "Omterra",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Data-Analytics-AI-im-Einkauf/305463",
-   "posted": "2026-12-01",
-   "description": "**Standort:** BLN H\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nWerde Teil von #TeamPurple und gestalte die digitale Zukunft unseres Einkaufs mit. Bei Omterra am Standort Berlin arbeitest du mit modernen Tools, automatisierst Prozesse und treibst datengetriebene Entscheidungen voran – ganz nah am Tagesgeschäft unserer Einkaufsteams.\n\nDu bringst dich aktiv ein in die low-code basierte Entwicklung und Administration des Digital Hubs als zentrale Plattform unserer KI-Transformation im Direkten Einkauf ein (Mendix-Applikation). Dort verwaltest du KI Use Cases, Trainings und Tools und bringst Ideen für neue Features des Hubs ein. Du arbeitest an der Schnittstelle zwischen Business und Technology mit dem Ziel meßbaren Mehrwert durch KI für den strategischen Einkauf zu generieren.\n\nDein Ziel: Digitalisierung im Einkauf erlebbar machen und echte Mehrwerte schaffen.\n\n**Wie du etwas bewirken kannst**\n\n* Vorantreiben der KI-Transformation inkl. eigenständiger Umsetzung von KI-Use-Cases\n* Low-code basierte Entwicklung/Administration des Digital Hubs (Mendix)\n* Konzeption & Implementierung neuer Features des Digital Hubs durch regelmäßigen Austausch mit dem Business\n* Smarte Analysen: Analytics Dashboards bis Forecasting – du bringst Ideen in die Praxis\n* KI im Einkauf: Evaluieren, prototypisieren und pilotieren von KI‑Agenten (MS Copilot, Azure Foundry)\n\n**Was du mitbringst**\n\n* Derzeitiges Studium in einem technischen oder kaufmännischen Fachbereich\n* Erste Erfahrungen in Data Analytics, Business Intelligence oder maschinellem Lernen\n* Hohe Bereitschaft sich in Tools wie Mendix, Power-BI, MS Copilot Studio und Azure Foundry einzuarbeiten\n* Sehr gute Englisch- und Deutschkenntnisse\n* Proaktiver und vorrausschauender Teamplayer, sowie gute analytische Fähigkeiten, hohe Auffassungsgabe\n* Abgeschlossene Zertifizierungen im Mendix-Umfeld (z.B. Rapid Developer) vorteilhaft\n\n**Über das Team**\n\nUnsere Zentralfunktionen stellen erstklassige Dienstleistungen und Lösungen unter anderem in den Bereichen IT, Personalwesen, Finanzen, Immobilien, Strategie & Technologie zur Verfügung und unterstützen damit aktiv das Geschäft.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nErfahre mehr darüber, wie du bei Omterra etwas bewegen kannst: https://www.omterra.com/employeevideo\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen.\n\n**Benefits**\n\n* Werde Teil eines globalen Commodity Management Teams\n* Spannende Einblicke in ein internationales Unternehmen\n* Lege mit uns den Grundstein für deine Karriere\n\nWir legen Wert auf Chancengleichheit und freuen uns über Bewerbungen von Menschen mit Behinderung.\n\n#RPO",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-in-Operational-Excellence-Industrial-IoT-OT-Data-Acquisition/308388",
+   "posted": "2026-12-07",
+   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence wirst du Teil eines Teams, das Digitalisierung, Automatisierung und Lean Management miteinander verbindet, um Produktionsprozesse kontinuierlich zu optimieren. Dabei unterstützt du das Werk bei klar definierten operativen Aufgaben rund um Maschinenschnittstellen, OT-Assets, KPI-Berechnungen und Dashboards. Nach deiner Einarbeitung übernimmst du eigenständig festgelegte Arbeitspakete nach vorgegebenen Standards, dokumentierst Ergebnisse sorgfältig und meldest Abweichungen frühzeitig. Gleichzeitig erhältst du praxisnahe Einblicke in industrielle IoT- und OT-Systeme am Standort Berlin. Themen wie Systemarchitektur, OT-Security, Netzwerkkonfigurationen, produktive Freigaben sowie produktionskritische Änderungen liegen dabei in der Verantwortung der jeweiligen Fachbereiche und Stakeholder.\n\n**Wie du etwas bewirken kannst**\n\n* Prüfung von Maschinenschnittstellen auf Vollständigkeit und Korrektheit anhand vorgegebener Spezifikationen, Checklisten und Standards\n* Durchführung von Tests, Dokumentation von Prüfergebnissen sowie Abstimmung von Abweichungen und offenen Punkten mit den Fachabteilungen\n* Vorbereitung und Test von IoT-Integrationen in AWS IoT SiteWise, EasyEdge und HighByte auf Basis freigegebener Vorlagen\n* Anlage und Pflege von OT-Assets, Maschinenkomponenten sowie Datenpunktzuordnungen in den vorgesehenen Systemen\n* Umsetzung, Validierung und Visualisierung fachlich definierter KPI-Formeln in Grafana oder vergleichbaren Dashboard-Lösungen\n* Dokumentation von Schnittstellen, Komponenten, KPI-Formeln, Datenquellen und Prüfergebnissen sowie Überprüfung von Erreichbarkeit, Verbindungsstatus und Datenübertragung mit freigegebenen Werkzeugen\n\n**Was du mitbringst**\n\n* Derzeitiges Studium der Automatisierungstechnik, Elektrotechnik, Informatik, Mechatronik, des Wirtschaftsingenieurwesens oder einer vergleichbaren Fachrichtung\n* Grundverständnis technischer Systeme, Netzwerke und Daten sowie Interesse an industrieller Anlagenintegration\n* Sorgfältige, strukturierte und prozessorientierte Arbeitsweise sowie Bereitschaft zur Arbeit nach definierten Vorgaben\n* Fähigkeit zur verständlichen Dokumentation und Kommunikation technischer Sachverhalte und Prüfergebnisse\n* Grundkenntnisse in Python, SQL, Datenbanken oder der Umsetzung einfacher Berechnungen von Vorteil\n* Erste Erfahrungen mit Grafana, Zeitreihendaten, OPC UA, MQTT, BACnet, SPS-Grundlagen, Netzwerkdiagnosen oder OT-Plattformen wie AWS IoT SiteWise, EasyEdge und HighByte wünschenswert bzw. lernbereit im Rahmen der Einarbeitung\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n  \n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfahren Sie, wie Sie bei Omterra etwas bewirken könn",
    "job_type": "parttime",
    "sources": [
     "Indeed"
@@ -1212,16 +1246,15 @@
    "score": 3.5,
    "tier": "worth",
    "reasons": [
-    "energy: energie, strom, nachhaltig",
-    "AI/data: ai, data analy, analytics",
-    "energy x AI crossover",
-    "skills asked: forecast"
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: optimi, python",
+    "on your watchlist",
+    "skills asked: python, sql"
    ],
    "flags": [
-    "off-target function (einkauf)",
     "working student (part-time) role"
    ],
-   "key": "bf4418839180ee2e"
+   "key": "8bb45b35e51b042d"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -1247,28 +1280,6 @@
     "working student (part-time) role"
    ],
    "key": "718b2b72bc924374"
-  },
-  {
-   "source": "career page (ML6)",
-   "title": "ML6 for good internship",
-   "company": "ML6",
-   "location": "Ghent, Gand, Belgium",
-   "url": "https://jobs.ml6.eu/jobs/8858216-ml6-for-good-internship",
-   "posted": "2026-12-09",
-   "description": "At ML6, we believe it's important to give the space to learn, grow, and thrive alongside top-tier AI experts in a dynamic environment. We are looking for diverse talent who shares our values and want to make a positive impact.‍\n ABOUT THE ROLE \n This internship offers the opportunity to develop an AI agent that supports an NGO with repetitive tasks and daily operations. It builds on the ML6 for Good Xmas projects, an initiative where ML6 engineers work on pro bono projects for NGOs during the Christmas period to explore how AI could address their challenges and build initial prototypes. You will further develop and evaluate one selected prototype into a practical solution, working closely with the partner organisation and receiving technical guidance from ML6 engineers. \n Depending on the Xmas project results, the internship will focus on one of three options all revolving around GenAI and Agentic use cases:\n Outreach agent to find people to adopt a dog in collaboration with an animal shelter in Ghent.\n Agentic conversion from PDF to Audio books in collaboration with VlaamsOogPunt\n Agentic planning agent for matching employees of sheltered workplace with tasks based on their preferences\n Note: Internships at ML6 are part of your education, as we support you in developing your skills and future career, and are therefore unpaid. If you want to follow an internship at ML6, a contract via school is always required. \nWHAT WE LOOK FOR\n Currently pursuing a Bachelor’s (preferably 3rd year) or Master’s degree in Computer Science, AI, Software Engineering, or a related field.\n Proficiency in Python (your primary programming language)\n Solid analytical skills and mathematical foundations\n Curiosity about AI-native engineering and exploring AI tools\n Strong written and spoken communication in English",
-   "job_type": "",
-   "sources": [
-    "career page (ML6)"
-   ],
-   "score": 3.0,
-   "tier": "worth",
-   "reasons": [
-    "AI/data: ai, genai, python, agentic",
-    "priority company",
-    "skills asked: python"
-   ],
-   "flags": [],
-   "key": "133cc6ee1319d2fc"
   },
   {
    "source": "Linkedin",
@@ -1363,30 +1374,6 @@
     "working student (part-time) role"
    ],
    "key": "90e10709420e90ab"
-  },
-  {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) in Operational Excellence - Industrial IoT & OT Data Acquisition",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-in-Operational-Excellence-Industrial-IoT-OT-Data-Acquisition/308388",
-   "posted": "2026-12-07",
-   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Momentaufnahme von deinem Tag**\n\nAls Werkstudent im Bereich Operational Excellence wirst du Teil eines Teams, das Digitalisierung, Automatisierung und Lean Management miteinander verbindet, um Produktionsprozesse kontinuierlich zu optimieren. Dabei unterstützt du das Werk bei klar definierten operativen Aufgaben rund um Maschinenschnittstellen, OT-Assets, KPI-Berechnungen und Dashboards. Nach deiner Einarbeitung übernimmst du eigenständig festgelegte Arbeitspakete nach vorgegebenen Standards, dokumentierst Ergebnisse sorgfältig und meldest Abweichungen frühzeitig. Gleichzeitig erhältst du praxisnahe Einblicke in industrielle IoT- und OT-Systeme am Standort Berlin. Themen wie Systemarchitektur, OT-Security, Netzwerkkonfigurationen, produktive Freigaben sowie produktionskritische Änderungen liegen dabei in der Verantwortung der jeweiligen Fachbereiche und Stakeholder.\n\n**Wie du etwas bewirken kannst**\n\n* Prüfung von Maschinenschnittstellen auf Vollständigkeit und Korrektheit anhand vorgegebener Spezifikationen, Checklisten und Standards\n* Durchführung von Tests, Dokumentation von Prüfergebnissen sowie Abstimmung von Abweichungen und offenen Punkten mit den Fachabteilungen\n* Vorbereitung und Test von IoT-Integrationen in AWS IoT SiteWise, EasyEdge und HighByte auf Basis freigegebener Vorlagen\n* Anlage und Pflege von OT-Assets, Maschinenkomponenten sowie Datenpunktzuordnungen in den vorgesehenen Systemen\n* Umsetzung, Validierung und Visualisierung fachlich definierter KPI-Formeln in Grafana oder vergleichbaren Dashboard-Lösungen\n* Dokumentation von Schnittstellen, Komponenten, KPI-Formeln, Datenquellen und Prüfergebnissen sowie Überprüfung von Erreichbarkeit, Verbindungsstatus und Datenübertragung mit freigegebenen Werkzeugen\n\n**Was du mitbringst**\n\n* Derzeitiges Studium der Automatisierungstechnik, Elektrotechnik, Informatik, Mechatronik, des Wirtschaftsingenieurwesens oder einer vergleichbaren Fachrichtung\n* Grundverständnis technischer Systeme, Netzwerke und Daten sowie Interesse an industrieller Anlagenintegration\n* Sorgfältige, strukturierte und prozessorientierte Arbeitsweise sowie Bereitschaft zur Arbeit nach definierten Vorgaben\n* Fähigkeit zur verständlichen Dokumentation und Kommunikation technischer Sachverhalte und Prüfergebnisse\n* Grundkenntnisse in Python, SQL, Datenbanken oder der Umsetzung einfacher Berechnungen von Vorteil\n* Erste Erfahrungen mit Grafana, Zeitreihendaten, OPC UA, MQTT, BACnet, SPS-Grundlagen, Netzwerkdiagnosen oder OT-Plattformen wie AWS IoT SiteWise, EasyEdge und HighByte wünschenswert bzw. lernbereit im Rahmen der Einarbeitung\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n  \n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfahren Sie, wie Sie bei Omterra etwas bewirken könn",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": 3.0,
-   "tier": "worth",
-   "reasons": [
-    "energy: energie, grid, stromnetz, strom",
-    "AI/data: optimi, python",
-    "skills asked: python, sql"
-   ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "8bb45b35e51b042d"
   },
   {
    "source": "Arbeitsagentur",
@@ -1773,6 +1760,32 @@
    "key": "b87ddbe777517258"
   },
   {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) für die Fertigung in der Verbrennungstechnik",
+   "company": "Omterra",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497137246",
+   "posted": "2026-12-03",
+   "description": "### **Standort:** BLN H **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Zur Unterstützung der laufenden Aktivitäten in den Bereichen Lean Management, Digitalisierung und Fertigungsoptimierung innerhalb der Einheit Combustion, Special Fabrication & Bearings am Gasturbinenwerk Berlin suchen wir eine Werkstudentin bzw. einen Werkstudenten zur Unterstützung unserer Shopfloor-Aktivitäten. Im Mittelpunkt deiner Tätigkeit stehen die Durchführung von REFA-Zeit- und Prozessstudien zur Analyse und Optimierung bestehender Fertigungsabläufe, die Unterstützung der Shopfloor-Digitalisierung durch die Erstellung und Weiterentwicklung von Power-BI-Reports und Dashboards sowie die Mitwirkung bei allgemeinen Fertigungs-, Lean- und 5S-Aktivitäten. Damit leistest du einen wichtigen Beitrag zur kontinuierlichen Verbesserung unserer Fertigungsprozesse, erhöhst die Transparenz auf dem Shopfloor und unterstützt eine fundierte, datenbasierte Entscheidungsfindung. **Wie du etwas bewirken kannst** * Vorbereitung, Koordination und Durchführung von REFA-Zeit- und Prozessstudien sowie Multimomentaufnahmen und Prozessanalysen an ausgewählten Arbeitsplätzen * Unterstützung bei der Erfassung, Validierung und Analyse von Ist-, Rüst- und Nebenzeiten sowie Abgleich der Ergebnisse mit den SAP-Sollzeiten * Systematische Dokumentation und Auswertung der Studienergebnisse sowie Pflege einer nachvollziehbaren Datenbasis für die Arbeitsplanung * Extraktion und Aufbereitung von Fertigungs- und Qualitätsdaten aus SAP, MES und Excel sowie Erstellung, Pflege und kontinuierliche Weiterentwicklung von Power-BI-Reports und Dashboards * Unterstützung der Shopfloor-Digitalisierung und Prozessautomatisierung, einschließlich der Ablösung manueller Excel-Auswertungen und Entwicklung einfacher Automatisierungslösungen mit Power Automate oder Python * Unterstützung im operativen Fertigungs- und 5S-Umfeld, einschließlich Nachverfolgung von Fertigungsaufträgen, Fehlteilen und Engpassmaterialien, Pflege technischer Dokumentationen und Stammdaten sowie Mitwirkung bei Shopfloor-Rundgängen, 5S-Audits und Maßnahmenverfolgung **Was du mitbringst** * Aktuelles Studium im Bereich Wirtschaftsingenieurwesen, Maschinenbau, Wirtschaftsinformatik, Betriebswirtschaftslehre oder einer vergleichbaren technischen/kaufmännischen Fachrichtung * REFA-Grundausbildung bzw. entsprechender Schulungsnachweis mindestens auf Basic-Niveau * Grundverständnis von Fertigungsumgebungen, Lean-Production-Prinzipien, 5S-Methodik und Shopfloor-Prozessen * REFA-Zertifikat und Kenntnisse in der REFA-Methodik, Zeitstudien, Prozessaufnahme und strukturierten Datenerfassung * Sicherer Umgang mit Power BI sowie Kenntnisse in der Datenextraktion und -analyse aus SAP, MES und Excel; idealerweise Grundkenntnisse in Python oder Power Automate * Ausgeprägte Kommunikations- und Koordinationsfähigkeit sowie strukturierte, analytische und detailorientierte Arbeitsweise und Freude an der Zusammenarbeit im dynamischen Fertigungsumfeld **Über das Team** Unser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglich",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom, nachhaltig",
+    "AI/data: optimi, python",
+    "on your watchlist",
+    "skills asked: python"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "13da7ece8a694db4"
+  },
+  {
    "source": "career page (1KOMMA5°)",
    "title": "Internship Global Product Management (m/f/d)",
    "company": "1KOMMA5°",
@@ -2065,31 +2078,6 @@
   },
   {
    "source": "Linkedin",
-   "title": "Werkstudent (w/m/d) für die Fertigung in der Verbrennungstechnik",
-   "company": "Omterra",
-   "location": "Berlin, Berlin, Germany",
-   "url": "https://www.linkedin.com/jobs/view/4497137246",
-   "posted": "2026-12-03",
-   "description": "### **Standort:** BLN H **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Zur Unterstützung der laufenden Aktivitäten in den Bereichen Lean Management, Digitalisierung und Fertigungsoptimierung innerhalb der Einheit Combustion, Special Fabrication & Bearings am Gasturbinenwerk Berlin suchen wir eine Werkstudentin bzw. einen Werkstudenten zur Unterstützung unserer Shopfloor-Aktivitäten. Im Mittelpunkt deiner Tätigkeit stehen die Durchführung von REFA-Zeit- und Prozessstudien zur Analyse und Optimierung bestehender Fertigungsabläufe, die Unterstützung der Shopfloor-Digitalisierung durch die Erstellung und Weiterentwicklung von Power-BI-Reports und Dashboards sowie die Mitwirkung bei allgemeinen Fertigungs-, Lean- und 5S-Aktivitäten. Damit leistest du einen wichtigen Beitrag zur kontinuierlichen Verbesserung unserer Fertigungsprozesse, erhöhst die Transparenz auf dem Shopfloor und unterstützt eine fundierte, datenbasierte Entscheidungsfindung. **Wie du etwas bewirken kannst** * Vorbereitung, Koordination und Durchführung von REFA-Zeit- und Prozessstudien sowie Multimomentaufnahmen und Prozessanalysen an ausgewählten Arbeitsplätzen * Unterstützung bei der Erfassung, Validierung und Analyse von Ist-, Rüst- und Nebenzeiten sowie Abgleich der Ergebnisse mit den SAP-Sollzeiten * Systematische Dokumentation und Auswertung der Studienergebnisse sowie Pflege einer nachvollziehbaren Datenbasis für die Arbeitsplanung * Extraktion und Aufbereitung von Fertigungs- und Qualitätsdaten aus SAP, MES und Excel sowie Erstellung, Pflege und kontinuierliche Weiterentwicklung von Power-BI-Reports und Dashboards * Unterstützung der Shopfloor-Digitalisierung und Prozessautomatisierung, einschließlich der Ablösung manueller Excel-Auswertungen und Entwicklung einfacher Automatisierungslösungen mit Power Automate oder Python * Unterstützung im operativen Fertigungs- und 5S-Umfeld, einschließlich Nachverfolgung von Fertigungsaufträgen, Fehlteilen und Engpassmaterialien, Pflege technischer Dokumentationen und Stammdaten sowie Mitwirkung bei Shopfloor-Rundgängen, 5S-Audits und Maßnahmenverfolgung **Was du mitbringst** * Aktuelles Studium im Bereich Wirtschaftsingenieurwesen, Maschinenbau, Wirtschaftsinformatik, Betriebswirtschaftslehre oder einer vergleichbaren technischen/kaufmännischen Fachrichtung * REFA-Grundausbildung bzw. entsprechender Schulungsnachweis mindestens auf Basic-Niveau * Grundverständnis von Fertigungsumgebungen, Lean-Production-Prinzipien, 5S-Methodik und Shopfloor-Prozessen * REFA-Zertifikat und Kenntnisse in der REFA-Methodik, Zeitstudien, Prozessaufnahme und strukturierten Datenerfassung * Sicherer Umgang mit Power BI sowie Kenntnisse in der Datenextraktion und -analyse aus SAP, MES und Excel; idealerweise Grundkenntnisse in Python oder Power Automate * Ausgeprägte Kommunikations- und Koordinationsfähigkeit sowie strukturierte, analytische und detailorientierte Arbeitsweise und Freude an der Zusammenarbeit im dynamischen Fertigungsumfeld **Über das Team** Unser Geschäftsbereich Gas Services bietet emissionsarme Stromerzeugung durch Service und Dekarbonisierung. Emissionsfreie oder emissionsarme Stromerzeugung und alle Gasturbinen unter einem Dach, Dampfturbinen und Generatoren. Dekarbonisierungschancen durch Serviceangebote, Modernisierung und Digitalisierung der Flotte. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglich",
-   "job_type": "",
-   "sources": [
-    "Linkedin",
-    "Indeed"
-   ],
-   "score": 2.5,
-   "tier": "other",
-   "reasons": [
-    "energy: energie, strom, nachhaltig",
-    "AI/data: optimi, python",
-    "skills asked: python"
-   ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "13da7ece8a694db4"
-  },
-  {
-   "source": "Linkedin",
    "title": "Operations Erneuerbare Energien Working Student (m/w/d)",
    "company": "Aira",
    "location": "Berlin, Berlin, Germany",
@@ -2245,6 +2233,30 @@
     "working student (part-time) role"
    ],
    "key": "79cc38c42a203928"
+  },
+  {
+   "source": "career page (ML6)",
+   "title": "ML6 for good internship",
+   "company": "ML6",
+   "location": "Ghent, Gand, Belgium",
+   "url": "https://jobs.ml6.eu/jobs/8858216-ml6-for-good-internship",
+   "posted": "2026-12-09",
+   "description": "At ML6, we believe it's important to give the space to learn, grow, and thrive alongside top-tier AI experts in a dynamic environment. We are looking for diverse talent who shares our values and want to make a positive impact.‍\n ABOUT THE ROLE \n This internship offers the opportunity to develop an AI agent that supports an NGO with repetitive tasks and daily operations. It builds on the ML6 for Good Xmas projects, an initiative where ML6 engineers work on pro bono projects for NGOs during the Christmas period to explore how AI could address their challenges and build initial prototypes. You will further develop and evaluate one selected prototype into a practical solution, working closely with the partner organisation and receiving technical guidance from ML6 engineers. \n Depending on the Xmas project results, the internship will focus on one of three options all revolving around GenAI and Agentic use cases:\n Outreach agent to find people to adopt a dog in collaboration with an animal shelter in Ghent.\n Agentic conversion from PDF to Audio books in collaboration with VlaamsOogPunt\n Agentic planning agent for matching employees of sheltered workplace with tasks based on their preferences\n Note: Internships at ML6 are part of your education, as we support you in developing your skills and future career, and are therefore unpaid. If you want to follow an internship at ML6, a contract via school is always required. \nWHAT WE LOOK FOR\n Currently pursuing a Bachelor’s (preferably 3rd year) or Master’s degree in Computer Science, AI, Software Engineering, or a related field.\n Proficiency in Python (your primary programming language)\n Solid analytical skills and mathematical foundations\n Curiosity about AI-native engineering and exploring AI tools\n Strong written and spoken communication in English",
+   "job_type": "",
+   "sources": [
+    "career page (ML6)"
+   ],
+   "score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, genai, python, agentic",
+    "priority company",
+    "skills asked: python"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "133cc6ee1319d2fc"
   },
   {
    "source": "career page (1KOMMA5°)",
@@ -3197,6 +3209,50 @@
   },
   {
    "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Real Estate Projektmanagement",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Real-Estate-Projektmanagement/308433",
+   "posted": "2026-12-04",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "362e59a8f413aa20"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working student (f/m/d) Transformation Project and Rebranding",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Working-student-f-m-d-Transformation-Project-and-Rebranding/308606",
+   "posted": "2026-12-04",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0b6c941dd9a115fd"
+  },
+  {
+   "source": "Indeed",
    "title": "Werkstudent (m/w/d) im Arbeitsgebiet Digitale Technologien",
    "company": "Deutsche Energie-Agentur GmbH",
    "location": "Berlin, BE, Germany",
@@ -3294,26 +3350,6 @@
     "working student (part-time) role"
    ],
    "key": "5f76750c78771ca4"
-  },
-  {
-   "source": "Indeed",
-   "title": "Werkstudent (w/m/d) Real Estate Projektmanagement",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Real-Estate-Projektmanagement/308433",
-   "posted": "2026-12-04",
-   "description": "",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": -0.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "362e59a8f413aa20"
   },
   {
    "source": "Linkedin",
@@ -3476,26 +3512,6 @@
     "working student (part-time) role"
    ],
    "key": "0600791628a0346a"
-  },
-  {
-   "source": "Indeed",
-   "title": "Working student (f/m/d) Transformation Project and Rebranding",
-   "company": "Omterra",
-   "location": "Berlin, BE, Germany",
-   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Working-student-f-m-d-Transformation-Project-and-Rebranding/308606",
-   "posted": "2026-12-04",
-   "description": "",
-   "job_type": "parttime",
-   "sources": [
-    "Indeed"
-   ],
-   "score": -0.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "0b6c941dd9a115fd"
   },
   {
    "source": "Indeed",

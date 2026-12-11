@@ -96,7 +96,7 @@ location_exceptions:
   "ML6": ['ghent', 'gent', 'amsterdam', 'berlin', 'remote']
 
 priority_companies: ["ML6", "50Hertz", "Tibber", "1KOMMA5"]
-watch_companies: ["trawa", "Enpal", "Agora", "Montel", "Vattenfall", "Helmholtz", "Fraunhofer", "Reiner Lemoine",
+watch_companies: ["Omterra", "trawa", "Enpal", "Agora", "Montel", "Vattenfall", "Helmholtz", "Fraunhofer", "Reiner Lemoine",
                   "terralayr", "Octopus Energy", "Zolar", "Thermondo", "Node Energy", "Amperecloud", "Scale Energy",
                   "Merantix", "E.ON", "Siemens Energy", "Stromnetz Berlin", "Entrix", "Enspired", "Aleph Alpha",
                   "Parloa", "EnBW", "RWE", "Uniper", "Elia", "Sunfire", "Kraftwerk", "Statkraft", "Next Kraftwerke",
@@ -125,7 +125,8 @@ off_target_title_terms: ['sales', 'vertrieb', 'marketing', 'recruit', 'talent ac
 
 flags:
   mandatory_only: ['pflichtpraktikum', 'mandatory internship', 'compulsory internship', 'curricular internship',
-                   'im rahmen ihres studiums vorgeschrieben', 'required by your university', 'required internship']
+                   'im rahmen ihres studiums vorgeschrieben', 'required by your university', 'required internship',
+                   'contract via school', 'via your school', 'internship agreement with your university']
   voluntary_ok: ['freiwillig', 'voluntary']
   german_c1: ['fließend deutsch', 'fliessend deutsch', 'verhandlungssicher', 'fluent german', 'fluent in german',
               'german \(c1', 'german c1', 'deutsch \(c1', 'deutsch c1', 'muttersprach', 'native german',

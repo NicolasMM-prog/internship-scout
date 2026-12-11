@@ -70,7 +70,7 @@ Last updated: 2026-12-11
 
 Priority: ML6, 50Hertz, Tibber, 1KOMMA5°.
 Watchlist: trawa, Enpal, Agora Energiewende / Agora Think Tanks, Montel, Vattenfall, Helmholtz-Zentrum Berlin, Fraunhofer (Berlin institutes), Reiner Lemoine Institut, terralayr.
-Also relevant in Berlin: Octopus Energy Germany, Zolar, Thermondo, Node Energy, Amperecloud, Scale Energy, Merantix (AI ventures), E.ON / Vattenfall digital units, Siemens Energy (Berlin), Stromnetz Berlin, Entrix, Enspired, Aleph Alpha, Parloa.
+Also relevant in Berlin: Octopus Energy Germany, Zolar, Thermondo, Node Energy, Amperecloud, Scale Energy, Merantix (AI ventures), E.ON / Vattenfall digital units, Omterra (Siemens Energy's new name since late 2026; gas turbines and grid tech in Berlin), Stromnetz Berlin, Entrix, Enspired, Aleph Alpha, Parloa.
 Excluded: Siemens "Data Science and Deep Learning for Energy Systems" (Erlangen/Munich, mandatory internship only).
 
 ## Briefing preferences
