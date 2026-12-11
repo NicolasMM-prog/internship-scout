@@ -1,4 +1,8 @@
-"""Bundesagentur für Arbeit Jobbörse (https://github.com/bundesAPI/jobsuche-api)."""
+"""Bundesagentur für Arbeit Jobbörse (https://github.com/bundesAPI/jobsuche-api).
+
+The API answers on /pc/v6/jobs ("ergebnisliste") and, for some clients, /pc/v4/app/jobs ("stellenangebote").
+Field names differ between versions, so the parser looks for each value under several names.
+"""
 from __future__ import annotations
 
 import math
@@ -7,25 +11,45 @@ from ..models import Listing
 from .common import get, iso_date
 
 ENDPOINTS = [
-    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/app/jobs",
     "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs",
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/app/jobs",
 ]
 HEADERS = {"X-API-Key": "jobboerse-jobsuche"}
 
 
+def _first(d: dict, *names, default=""):
+    for n in names:
+        v = d.get(n)
+        if v:
+            return v
+    return default
+
+
+def _place(j: dict) -> str:
+    ort = _first(j, "arbeitsort", "arbeitsorte", "ort", default={})
+    if isinstance(ort, list):
+        ort = ort[0] if ort else {}
+    if isinstance(ort, str):
+        return ort
+    return ", ".join(filter(None, [_first(ort, "ort", "stadt", "name"), _first(ort, "region", "land")]))
+
+
 def parse(data: dict) -> list[Listing]:
     out = []
-    for j in data.get("stellenangebote", []) or []:
-        ort = j.get("arbeitsort") or {}
-        refnr = j.get("refnr") or j.get("referenznummer", "")
+    for j in _first(data, "stellenangebote", "ergebnisliste", default=[]) or []:
+        refnr = _first(j, "refnr", "referenznummer")
+        company = _first(j, "arbeitgeber", "arbeitgeberName", "firma")
+        if isinstance(company, dict):
+            company = _first(company, "name", "bezeichnung")
         out.append(Listing(
             source="Arbeitsagentur",
-            title=j.get("titel") or j.get("stellenangebotsTitel") or j.get("beruf", ""),
-            company=j.get("arbeitgeber", ""),
-            location=", ".join(filter(None, [ort.get("ort"), ort.get("region")])),
-            url=j.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}",
-            posted=iso_date(j.get("aktuelleVeroeffentlichungsdatum") or j.get("eintrittsdatum")),
-            description=j.get("beruf", ""),
+            title=_first(j, "titel", "stellenangebotsTitel", "stellenbezeichnung", "beruf"),
+            company=str(company),
+            location=_place(j),
+            url=_first(j, "externeUrl") or (f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}" if refnr else ""),
+            posted=iso_date(_first(j, "aktuelleVeroeffentlichungsdatum", "veroeffentlichungsdatum",
+                                   "ersteVeroeffentlichungsdatum", "modifikationsTimestamp")),
+            description=str(_first(j, "beruf", "stellenbeschreibung")),
         ))
     return out
 
@@ -41,6 +65,9 @@ def fetch(cfg: dict, hours_old: int) -> list[Listing]:
         }
         data = _search(params)
         got = parse(data)
+        items = _first(data, "stellenangebote", "ergebnisliste", default=[])
+        if items and not any(l.title for l in got):
+            raise ValueError(f"unexpected item shape, keys={sorted(items[0])[:15]}")
         if not got and data.get("maxErgebnisse", 0):
             raise ValueError(f"unexpected response shape, keys={sorted(data)[:8]}")
         out += got
