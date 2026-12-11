@@ -71,7 +71,7 @@ class Scorer:
         if biz:
             energy = max(energy, 3.0) + 2.0   # energy markets / trading / policy / finance
         # AI is scored on its own merit: a clear AI/ML title is worth more than an energy title.
-        ai = max(5.0 if a_strong else 3.0 if (a_title or research) else 0.0, min(1.5, 0.5 * len(a_desc)))
+        ai = max(6.5 if a_strong else 3.0 if (a_title or research) else 0.0, min(1.5, 0.5 * len(a_desc)))
         s += energy + ai
         if e_title or len(e_desc) >= 2:
             reasons.append("energy: " + ", ".join((e_title or e_desc)[:4]))
@@ -109,7 +109,7 @@ class Scorer:
         if eng_only and not (a_strong or a_title):
             s -= 2.0
             flags.append("hands-on engineering/coordination role (" + ", ".join(eng_only[:2]) + ")")
-        if _hits(c["off_target_title_terms"], title):
+        if _hits(c["off_target_title_terms"], title) and not a_strong:
             s -= 3.0
             flags.append("off-target function (" + ", ".join(_hits(c["off_target_title_terms"], title)[:2]) + ")")
 

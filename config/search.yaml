@@ -151,7 +151,7 @@ ai_title_strong: ['\bai\b', '\bki\b', 'machine learning', '\bml\b', 'computer vi
 research_title_terms: ['research', 'forschung', 'wissenschaft']
 
 # Reputable / cutting-edge employers (any field). Bonus on top of the role score.
-reputable_companies: ["Google", "DeepMind", "Helsing", "BCG", "Boston Consulting", "McKinsey", "QuantumBlack", "Bain",
+reputable_companies: ["Google", "Tesla", "EY", "PwC", "PricewaterhouseCoopers", "Deloitte", "KPMG", "Accenture", "Agora", "dena", "Engelhart", "DeepMind", "Helsing", "BCG", "Boston Consulting", "McKinsey", "QuantumBlack", "Bain",
                       "Microsoft", "Amazon", "AWS", "Apple", "Meta", "NVIDIA", "OpenAI", "Anthropic", "Mistral",
                       "Aleph Alpha", "DeepL", "Black Forest Labs", "ElevenLabs", "Parloa", "Merantix", "Celonis",
                       "SAP", "Siemens", "Omterra", "Bosch", "Zalando", "Delivery Hero", "N26", "Trade Republic",
