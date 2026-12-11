@@ -31,7 +31,8 @@ class Listing:
     job_type: str = ""
     sources: list[str] = field(default_factory=list)
     # filled by scoring
-    score: float = 0.0
+    score: float = 0.0        # 0-10, shown in the briefing
+    raw_score: float = 0.0    # unbounded sum of the scoring rules
     tier: str = ""
     reasons: list[str] = field(default_factory=list)
     flags: list[str] = field(default_factory=list)

@@ -133,8 +133,8 @@ reputable_companies: ["Google", "DeepMind", "Helsing", "BCG", "Boston Consulting
 # Energy business roles (markets, trading, policy, finance) rank as high as AI roles when the context is energy.
 energy_business_title_terms: ['market', 'markt', 'trading', 'trader', 'handel', 'policy', 'politik', 'regulat', 'regulierung',
                               'finance', 'financ', 'finanz', 'economics', 'ökonom', 'energiewirtschaft', '\bppa\b',
-                              'pricing', 'tarif', 'commodit', 'origination', 'investment', 'portfolio', 'analyst',
-                              'strategy', 'strategie', 'business development', 'venture', 'research']
+                              'pricing', 'tarif', 'commodit', 'origination', 'investment', 'energy analyst',
+                              'market analyst', 'energieanalyst']
 # Hands-on energy engineering, installation and project coordination: not what he is after.
 engineering_only_title_terms: ['planung', 'planer', 'projektkoordination', 'project coordinat', 'installation', 'montage',
                                'wärmepumpe', 'heat pump', 'elektrik', 'elektro', 'electrician', 'service', 'field',
@@ -172,6 +172,7 @@ flags:
   start_match: ['march 2027', 'april 2027', 'märz 2027', 'april 2027', 'spring 2027', 'frühjahr 2027',
                 'q2 2027', '03/2027', '04/2027', '01.03.2027', '01.04.2027', 'ab märz', 'from march']
 
+# Scores are on a 0-10 scale (10 * (1 - exp(-raw / 7))).
 thresholds:
-  top: 6.5
-  worth_a_look: 3.0
+  top: 6.0
+  worth_a_look: 3.4

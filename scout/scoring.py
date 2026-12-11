@@ -1,6 +1,7 @@
 """Decide whether a listing is relevant and how well it fits the profile."""
 from __future__ import annotations
 
+import math
 import re
 
 from .models import Listing
@@ -131,11 +132,16 @@ class Scorer:
             flags.append("unpaid")
         if re.search(r"werkstudent|working student|student assistant|studentische|hiwi", title) \
                 and not re.search(r"intern|praktik", title):
-            s -= 0.5
+            s -= 1.0   # full-time internships preferred
             flags.append("working student (part-time) role")
         off_target = any(f.startswith("off-target") for f in flags)
 
-        l.score = round(s, 1)
+        # Map the open-ended sum onto 0-10: rises fast at first, then flattens, never exceeds 10.
+        l.raw_score = round(s, 1)
+        l.score = round(10 * (1 - math.exp(-max(s, 0) / 7)), 1)
+        if off_target:   # sales, design, HR...: never shown above a real match
+            l.score = min(l.score, 5.5)
+        s = l.score
         l.reasons = reasons
         l.flags = flags
         # "Strong match" needs an AI/data/research role or an energy markets/policy/finance role.

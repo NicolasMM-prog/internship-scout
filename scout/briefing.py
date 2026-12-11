@@ -10,7 +10,7 @@ def _line(l: Listing) -> list[str]:
         l.location or None,
         f"posted {l.posted}" if l.posted else None,
         "via " + ", ".join(l.sources),
-        f"score {l.score}",
+        f"score {l.score}/10",
     ]))
     out = [head, meta]
     if l.reasons:
@@ -41,7 +41,7 @@ def render(day: str, new: list[Listing], health: list[dict], filtered_count: int
             lines += _line(l)
     if other:
         lines += ["## Weak matches (titles only)", ""]
-        lines += [f"- [{l.title}]({l.url}) · {l.company} · score {l.score}" for l in other]
+        lines += [f"- [{l.title}]({l.url}) · {l.company} · score {l.score}/10" for l in other]
         lines.append("")
     lines += ["## Sources", "", "| Source | Status | Raw listings |", "|---|---|---|"]
     for h in health:
