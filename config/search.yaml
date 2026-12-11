@@ -49,22 +49,15 @@ google_jobs:
 career_pages:
   - name: "Fraunhofer"
     urls: ["https://jobs.fraunhofer.de/search/?q=Praktikum&locationsearch=Berlin",
-           "https://jobs.fraunhofer.de/search/?q=intern&locationsearch=Berlin"]
+           "https://jobs.fraunhofer.de/search/?q=intern&locationsearch=Berlin",
+           "https://jobs.fraunhofer.de/search/?q=Student&locationsearch=Berlin"]
     link_pattern: '/job/'
-    location: "Berlin"
-  - name: "TU Berlin Stellenticket"
-    urls: ["https://stellenticket.tu-berlin.de/en/job-offers/"]
-    link_pattern: '/job-offers/\d+'
     location: "Berlin"
   - name: "50Hertz"
-    urls: ["https://career.50hertz.com/"]
-    link_pattern: '/offer/'
+    urls: ["https://career.50hertz.com/search", "https://career.50hertz.com/students"]
+    link_pattern: 'offer-redirect|/offer/'
     location: "Berlin"
-  - name: "Vattenfall"
-    urls: ["https://careers.vattenfall.com/de/de/search-results?keywords=Praktikum%20Berlin",
-           "https://careers.vattenfall.com/de/de/search-results?keywords=Werkstudent%20Berlin"]
-    link_pattern: '/job/'
-    location: "Berlin"
+  # Vattenfall: careers.vattenfall.com timed out from GitHub (Dec 2026). Covered by LinkedIn and the web search.
 
 arbeitsagentur:            # Bundesagentur für Arbeit Jobbörse (public, official, very complete for Germany)
   enabled: true
@@ -85,6 +78,7 @@ rss:
   feeds:
     - {name: "Berlin Startup Jobs", url: "https://berlinstartupjobs.com/feed/"}
     - {name: "Berlin Startup Jobs (engineering)", url: "https://berlinstartupjobs.com/engineering/feed/"}
+    - {name: "TU Berlin Stellenticket", url: "https://stellenticket.tu-berlin.de/en/job-offers.atom"}
 
 # Company career pages via their applicant tracking system's public feed.
 # kind: teamtailor (rss), personio (xml), recruitee, greenhouse, lever, ashby, smartrecruiters

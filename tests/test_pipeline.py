@@ -111,3 +111,13 @@ def test_add_web_search_results(tmp_path):
     assert add.main(str(f), tmp_path) == {"added": 0, "skipped": 3}   # second time: already reported
     md = next((tmp_path / "briefings").glob("*.md")).read_text()
     assert "AI Engineering Intern" in md and "Web search (Claude)" in md
+
+
+def test_atom_feed():
+    xml = """<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <link rel="alternate" href="https://stellenticket.tu-berlin.de/en/job-offers/209302"/>
+    <title>Werkstudent:in (m/w/d) – Strategie &amp; Politik</title><published>2026-12-11T10:00:00+01:00</published>
+    <summary type="html">&lt;p&gt;Energiepolitik&lt;/p&gt;</summary><author><name></name></author></entry></feed>"""
+    l = rss.parse_atom(xml.encode(), "TU Berlin Stellenticket")[0]
+    assert l.url.endswith("209302") and l.posted == "2026-12-11" and "Strategie" in l.title
+    assert Scorer(CFG).keep(l)[0]

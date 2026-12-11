@@ -34,5 +34,29 @@ def parse(xml_text: str | bytes, feed_name: str) -> list[Listing]:
     return out
 
 
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def parse_atom(xml_text: str | bytes, feed_name: str, location: str = "Berlin") -> list[Listing]:
+    """Atom feeds (e.g. the TU Berlin Stellenticket)."""
+    root = ET.fromstring(xml_text)
+    out = []
+    for e in root.iter(f"{ATOM}entry"):
+        link = e.find(f"{ATOM}link")
+        out.append(Listing(
+            source=feed_name,
+            title=re.sub(r"\s+", " ", e.findtext(f"{ATOM}title") or "").strip(),
+            company=(e.findtext(f"{ATOM}author/{ATOM}name") or "").strip(),
+            location=location,
+            url=link.get("href", "") if link is not None else "",
+            posted=iso_date(e.findtext(f"{ATOM}published")),
+            description=strip_html(e.findtext(f"{ATOM}summary") or e.findtext(f"{ATOM}content")),
+        ))
+    return out
+
+
 def fetch(cfg: dict) -> list[Listing]:
-    return parse(get(cfg["url"]).content, cfg["name"])
+    body = get(cfg["url"]).content
+    if b"<feed" in body[:500]:
+        return parse_atom(body, cfg["name"], cfg.get("location", "Berlin"))
+    return parse(body, cfg["name"])
