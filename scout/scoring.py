@@ -72,11 +72,14 @@ class Scorer:
             s += 2.0
             reasons.append("energy x AI crossover")
 
+        # Company bonus is full only when the role itself is on-topic, so a priority company's
+        # SEO or design roles don't flood the top of the briefing.
+        on_topic = bool(e_title or a_title)
         if any(p in company for p in self.priority):
-            s += 3.0
+            s += 3.0 if on_topic else 1.0
             reasons.append("priority company")
         elif any(w.lower() in company for w in self.watch):
-            s += 1.5
+            s += 1.5 if on_topic else 0.5
             reasons.append("on your watchlist")
 
         skills = _hits(c["skill_terms"], text)
@@ -101,12 +104,15 @@ class Scorer:
         if _hits(f["start_match"], text):
             s += 1.0
             reasons.append("start date matches spring 2027")
-        if re.search(r"werkstudent|working student|student assistant|studentische|hiwi", title):
+        if re.search(r"werkstudent|working student|student assistant|studentische|hiwi", title) \
+                and not re.search(r"intern|praktik", title):
+            s -= 0.5
             flags.append("working student (part-time) role")
+        off_target = any(f.startswith("off-target") for f in flags)
 
         l.score = round(s, 1)
         l.reasons = reasons
         l.flags = flags
-        l.tier = ("top" if s >= self.thresholds["top"]
+        l.tier = ("top" if s >= self.thresholds["top"] and not off_target
                   else "worth" if s >= self.thresholds["worth_a_look"] else "other")
         return l

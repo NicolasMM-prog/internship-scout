@@ -119,7 +119,7 @@ skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', '\bllms?\b', '\brag\b
 
 # Functions that are rarely what he wants. Penalised, not dropped.
 off_target_title_terms: ['sales', 'vertrieb', 'marketing', 'recruit', 'talent acquisition', '\bhr\b', 'human resources',
-                         'personal', 'accounting', 'buchhaltung', 'controlling', 'legal', 'jurist', 'design',
+                         'personal', 'accounting', '\bseo\b', 'search engine', 'designer', 'buchhaltung', 'controlling', 'legal', 'jurist', 'design',
                          'customer', 'kundenservice', 'social media', 'content', 'event', 'office management',
                          'community', 'communications', 'kommunikation', 'procurement', 'einkauf', 'logistik']
 
