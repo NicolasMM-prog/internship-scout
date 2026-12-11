@@ -108,6 +108,9 @@ def main(argv: list[str] | None = None) -> int:
                                                       "run": f"data/runs/{today}.json",
                                                       "counts": payload["counts"]}, indent=1))
     log.info("raw=%d kept=%d merged=%d new=%d", len(raw), len(kept), len(merged), len(new))
+    for h in health:
+        if not h["ok"]:
+            log.info("FAILED %s: %s", h["source"], h["error"])
     failed = [h for h in health if not h["ok"]]
     return 1 if health and len(failed) == len(health) else 0
 

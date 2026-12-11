@@ -9,6 +9,10 @@ on:
         description: "Look-back window in hours for job boards (e.g. 336 = two weeks)"
         required: false
         default: "72"
+      args:
+        description: "Extra arguments for debugging, e.g. --only Arbeitsagentur --dry-run -v (nothing is committed when set)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -36,9 +40,10 @@ jobs:
         run: python -m pytest -q
 
       - name: Scout
-        run: python -m scout --hours "${{ github.event.inputs.hours || '72' }}"
+        run: python -m scout --hours "${{ github.event.inputs.hours || '72' }}" ${{ github.event.inputs.args }}
 
       - name: Commit briefing
+        if: ${{ !github.event.inputs.args }}
         run: |
           git config user.name "internship-scout[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

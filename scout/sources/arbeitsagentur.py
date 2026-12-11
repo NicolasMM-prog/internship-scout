@@ -39,7 +39,11 @@ def fetch(cfg: dict, hours_old: int) -> list[Listing]:
             "angebotsart": s.get("angebotsart", 34), "veroeffentlichtseit": days,
             "page": 1, "size": 100, "pav": "false",
         }
-        out += parse(_search(params))
+        data = _search(params)
+        got = parse(data)
+        if not got and data.get("maxErgebnisse", 0):
+            raise ValueError(f"unexpected response shape, keys={sorted(data)[:8]}")
+        out += got
     return out
 
 
