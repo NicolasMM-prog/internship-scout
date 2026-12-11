@@ -17,6 +17,9 @@ for url in " ".join(sys.argv[1:]).split():
         print("ERROR", e)
         continue
     print("status", r.status_code, "final url", r.url, "bytes", len(r.text))
+    if "<html" not in r.text[:2000].lower():
+        print(r.text[:2500])
+        continue
     p = _Links()
     p.feed(r.text)
     for href, text in p.links[:300]:
