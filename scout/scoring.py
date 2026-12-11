@@ -1,0 +1,112 @@
+"""Decide whether a listing is relevant and how well it fits the profile."""
+from __future__ import annotations
+
+import re
+
+from .models import Listing
+
+
+def _rx(patterns: list[str]) -> re.Pattern:
+    return re.compile("|".join(f"(?:{p})" for p in patterns), re.I)
+
+
+def _hits(patterns: list[str], text: str) -> list[str]:
+    found = []
+    for p in patterns:
+        m = re.search(p, text, re.I)
+        if m:
+            found.append(m.group(0).strip().lower())
+    return list(dict.fromkeys(found))
+
+
+class Scorer:
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        self.is_internship = _rx(cfg["internship_title_patterns"])
+        self.excluded = _rx(cfg["exclude_title_patterns"])
+        self.accepted_loc = [s.lower() for s in cfg["accepted_locations"]]
+        self.loc_exceptions = {k.lower(): [s.lower() for s in v] for k, v in cfg.get("location_exceptions", {}).items()}
+        self.priority = [c.lower() for c in cfg["priority_companies"]]
+        self.watch = [c.lower() for c in cfg["watch_companies"]]
+        self.thresholds = cfg["thresholds"]
+
+    # -- filters -----------------------------------------------------------
+    def keep(self, l: Listing) -> tuple[bool, str]:
+        title = l.title.lower()
+        if not title:
+            return False, "no title"
+        if not self.is_internship.search(title) and not re.search(r"intern|praktik|werkstud", l.job_type or "", re.I):
+            return False, "not an internship/student role"
+        if self.excluded.search(title):
+            return False, "excluded title (thesis/senior/apprenticeship)"
+        loc = (l.location or "").lower()
+        if loc:
+            allowed = self.accepted_loc
+            for comp, locs in self.loc_exceptions.items():
+                if comp in l.company.lower():
+                    allowed = allowed + locs
+            if not any(a in loc for a in allowed):
+                return False, f"location: {l.location}"
+        return True, ""
+
+    # -- scoring -----------------------------------------------------------
+    def score(self, l: Listing) -> Listing:
+        c = self.cfg
+        title = l.title.lower()
+        text = f"{l.title}\n{l.description}".lower()
+        company = l.company.lower()
+        s = 0.0
+        reasons: list[str] = []
+        flags: list[str] = []
+
+        e_title, e_desc = _hits(c["energy_terms"], title), _hits(c["energy_terms"], text)
+        a_title, a_desc = _hits(c["ai_data_terms"], title), _hits(c["ai_data_terms"], text)
+        energy = 3.0 if e_title else min(1.5, 0.5 * len(e_desc))
+        ai = 3.0 if a_title else min(1.5, 0.5 * len(a_desc))
+        s += energy + ai
+        if e_title or len(e_desc) >= 2:
+            reasons.append("energy: " + ", ".join((e_title or e_desc)[:4]))
+        if a_title or len(a_desc) >= 2:
+            reasons.append("AI/data: " + ", ".join((a_title or a_desc)[:4]))
+        if energy >= 1.5 and ai >= 1.5:
+            s += 2.0
+            reasons.append("energy x AI crossover")
+
+        if any(p in company for p in self.priority):
+            s += 3.0
+            reasons.append("priority company")
+        elif any(w.lower() in company for w in self.watch):
+            s += 1.5
+            reasons.append("on your watchlist")
+
+        skills = _hits(c["skill_terms"], text)
+        if skills:
+            s += min(2.5, 0.5 * len(skills))
+            reasons.append("skills asked: " + ", ".join(skills[:6]))
+
+        if _hits(c["off_target_title_terms"], title):
+            s -= 3.0
+            flags.append("off-target function (" + ", ".join(_hits(c["off_target_title_terms"], title)[:2]) + ")")
+
+        f = c["flags"]
+        if _hits(f["mandatory_only"], text) and not _hits(f["voluntary_ok"], text):
+            s -= 2.0
+            flags.append("mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK")
+        if _hits(f["german_c1"], text):
+            s -= 0.5
+            flags.append("asks for C1/fluent German (you have B2)")
+        if _hits(f["long_duration"], text):
+            s -= 1.0
+            flags.append("may require 6+ months")
+        if _hits(f["start_match"], text):
+            s += 1.0
+            reasons.append("start date matches spring 2027")
+        if re.search(r"werkstudent|working student|student assistant|studentische|hiwi", title):
+            flags.append("working student (part-time) role")
+
+        l.score = round(s, 1)
+        l.reasons = reasons
+        l.flags = flags
+        l.tier = ("top" if s >= self.thresholds["top"]
+                  else "worth" if s >= self.thresholds["worth_a_look"] else "other")
+        return l

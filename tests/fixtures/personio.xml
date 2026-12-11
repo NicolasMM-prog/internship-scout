@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+ <position>
+  <id>2247969</id><office>Berlin</office><additionalOffices><office>Hamburg</office></additionalOffices>
+  <name>Energy Modeling &amp; Optimization Intern (m/w/d)</name>
+  <employmentType>intern</employmentType><createdAt>2026-11-20T10:00:00+00:00</createdAt>
+  <jobDescriptions><jobDescription><name>Your tasks</name><value><![CDATA[<p>Flexibility models in Python with Pyomo for energy market participation. Pflichtpraktikum preferred.</p>]]></value></jobDescription></jobDescriptions>
+ </position>
+ <position>
+  <id>1</id><office>Munich</office><name>Praktikum Marketing (m/w/d)</name>
+  <employmentType>intern</employmentType><createdAt>2026-11-20T10:00:00+00:00</createdAt>
+ </position>
+</workzag-jobs>

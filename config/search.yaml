@@ -1,0 +1,144 @@
+# Internship scout configuration. Edit this to tune what gets found and how it is ranked.
+# The human-readable profile lives in profile.md.
+
+# How far back to look on a normal daily run (hours). The workflow overrides this on manual runs.
+default_hours_old: 72
+
+# ---------------------------------------------------------------------------
+# Sources
+# ---------------------------------------------------------------------------
+jobspy:
+  enabled: true
+  sites: [linkedin, indeed]          # glassdoor/google are flaky for Germany; add them here to try
+  location: "Berlin, Germany"
+  country_indeed: "germany"
+  distance_km: 40
+  results_per_term: 30
+  linkedin_fetch_description: true
+  search_terms:
+    - "energy internship"
+    - "data science internship"
+    - "machine learning internship"
+    - "AI internship"
+    - "LLM intern"
+    - "energy data analyst intern"
+    - "energy trading intern"
+    - "energy system modelling intern"
+    - "Praktikum Energie"
+    - "Praktikum Data Science"
+    - "Praktikum Künstliche Intelligenz"
+    - "Werkstudent Data Science"
+    - "Werkstudent Energie"
+
+arbeitsagentur:            # Bundesagentur für Arbeit Jobbörse (public, official, very complete for Germany)
+  enabled: true
+  where: "Berlin"
+  radius_km: 30
+  searches:
+    - {was: "Energie", angebotsart: 34}             # 34 = Praktikum/Trainee
+    - {was: "Data Science", angebotsart: 34}
+    - {was: "Machine Learning", angebotsart: 34}
+    - {was: "Künstliche Intelligenz", angebotsart: 34}
+    - {was: "Energiewirtschaft", angebotsart: 34}
+    - {was: "Python", angebotsart: 34}
+    - {was: "Werkstudent Energie", angebotsart: 1}
+    - {was: "Werkstudent Data Science", angebotsart: 1}
+
+rss:
+  enabled: true
+  feeds:
+    - {name: "Berlin Startup Jobs", url: "https://berlinstartupjobs.com/feed/"}
+    - {name: "Berlin Startup Jobs (engineering)", url: "https://berlinstartupjobs.com/engineering/feed/"}
+
+# Company career pages via their applicant tracking system's public feed.
+# kind: teamtailor (rss), personio (xml), recruitee, greenhouse, lever, ashby, smartrecruiters
+# Entries marked "unverified" are best guesses: the briefing's source-health table shows if they fail.
+companies:
+  - {name: "ML6", kind: teamtailor, url: "https://jobs.ml6.eu", tier: priority}
+  - {name: "Tibber", kind: teamtailor, url: "https://jobs.tibber.com", tier: priority}
+  - {name: "1KOMMA5°", kind: personio, slug: "1komma5grad", tier: priority}
+  - {name: "Montel", kind: teamtailor, url: "https://montel.teamtailor.com", tier: watch}
+  - {name: "trawa", kind: personio, slug: "trawa", tier: watch}
+  - {name: "Scale Energy", kind: personio, slug: "scale-energy-gmbh", tier: watch}
+  - {name: "Merantix", kind: personio, slug: "merantix", tier: watch}
+  - {name: "Amperecloud", kind: recruitee, slug: "amperecloud", tier: watch}
+  - {name: "Enpal", kind: smartrecruiters, slug: "EnpalBV", tier: watch}
+  - {name: "Zolar", kind: personio, slug: "zolar", tier: watch}               # unverified
+  - {name: "Node Energy", kind: personio, slug: "node-energy", tier: watch}   # unverified
+  - {name: "Entrix", kind: personio, slug: "entrix", tier: watch}            # unverified
+  - {name: "Thermondo", kind: greenhouse, slug: "thermondo", tier: watch}    # unverified
+  - {name: "Parloa", kind: greenhouse, slug: "parloa", tier: watch}          # unverified
+  - {name: "Helsing", kind: greenhouse, slug: "helsing", tier: watch}        # unverified
+  - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      # unverified
+
+# ---------------------------------------------------------------------------
+# Filtering and scoring
+# ---------------------------------------------------------------------------
+# A listing must look like an internship / student role (title) to be kept at all.
+internship_title_patterns:
+  - '\binterns?\b'
+  - '\binternship'
+  - 'praktik'                 # Praktikum, Praktikant, Praktikantin
+  - 'werkstudent'
+  - 'working student'
+  - 'student assistant'
+  - 'studentische'
+  - '\bhiwi\b'
+  - 'student job'
+  - '\btrainee\b'
+
+# Dropped even if they match the above.
+exclude_title_patterns:
+  - 'masterarbeit|bachelorarbeit|abschlussarbeit|\bthesis\b'
+  - 'ausbildung|duales studium|dual stud'
+  - '\bsenior\b|\bhead of\b|\bprincipal\b'
+  - 'schülerpraktikum|schulpraktikum|pupil'
+
+# Locations that count as reachable. Anything else is dropped unless the company is listed under location_exceptions.
+accepted_locations: ['berlin', 'potsdam', 'remote', 'germany', 'deutschland', 'homeoffice', 'home office']
+location_exceptions:
+  "ML6": ['ghent', 'gent', 'amsterdam', 'berlin', 'remote']
+
+priority_companies: ["ML6", "50Hertz", "Tibber", "1KOMMA5"]
+watch_companies: ["trawa", "Enpal", "Agora", "Montel", "Vattenfall", "Helmholtz", "Fraunhofer", "Reiner Lemoine",
+                  "terralayr", "Octopus Energy", "Zolar", "Thermondo", "Node Energy", "Amperecloud", "Scale Energy",
+                  "Merantix", "E.ON", "Siemens Energy", "Stromnetz Berlin", "Entrix", "Enspired", "Aleph Alpha",
+                  "Parloa", "EnBW", "RWE", "Uniper", "Elia", "Sunfire", "Kraftwerk", "Statkraft", "Next Kraftwerke",
+                  "BloombergNEF", "Aurora Energy Research", "Ember", "Agora Energiewende", "DIW", "PIK", "Hertie"]
+
+energy_terms: ['energy', 'energie', 'energiewirtschaft', 'renewable', 'erneuerbar', 'grid', 'stromnetz', 'netzbetreib', 'verteilnetz', 'übertragungsnetz', 'power system',
+               'strom', 'electricity', 'photovolta', '\bpv\b', 'solar', 'battery', 'batterie', 'storage', 'speicher',
+               'flexibilit', 'heat pump', 'wärmepumpe', 'hydrogen', 'wasserstoff', 'climate', 'klima', 'e-mobility',
+               'charging', 'ladeinfrastruktur', 'trading', 'energy market', 'strommarkt', '\btso\b', 'utility',
+               'decarboni', 'sustainab', 'nachhaltig', '\bwind', 'ppa', 'redispatch', 'ancillary', 'demand response']
+
+ai_data_terms: ['machine learning', '\bml\b', '\bai\b', '\bki\b', 'künstliche intelligenz', 'artificial intelligence',
+                'data scien', 'data analy', 'data engineer', 'datenanaly', '\bllm', 'genai', 'generative',
+                '\brag\b', 'computer vision', 'deep learning', 'nlp', 'forecast', 'prognose', 'optimi',
+                'modelling', 'modeling', 'modellierung', 'simulation', 'analytics', 'python', 'algorithm', 'agentic', 'ai agent']
+
+skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', 'llm', 'rag', 'langchain', 'llamaindex', 'vision',
+              'opencv', 'forecast', 'pypsa', 'pyomo', 'optimization', 'optimisation', 'sql', 'docker', 'hpc',
+              'slurm', 'git', 'matlab', 'power system', 'energy market', 'timeseries', 'time series']
+
+# Functions that are rarely what he wants. Penalised, not dropped.
+off_target_title_terms: ['sales', 'vertrieb', 'marketing', 'recruit', 'talent acquisition', '\bhr\b', 'human resources',
+                         'personal', 'accounting', 'buchhaltung', 'controlling', 'legal', 'jurist', 'design',
+                         'customer', 'kundenservice', 'social media', 'content', 'event', 'office management',
+                         'community', 'communications', 'kommunikation', 'procurement', 'einkauf', 'logistik']
+
+flags:
+  mandatory_only: ['pflichtpraktikum', 'mandatory internship', 'compulsory internship', 'curricular internship',
+                   'im rahmen ihres studiums vorgeschrieben', 'required by your university', 'required internship']
+  voluntary_ok: ['freiwillig', 'voluntary']
+  german_c1: ['fließend deutsch', 'fliessend deutsch', 'verhandlungssicher', 'fluent german', 'fluent in german',
+              'german \(c1', 'german c1', 'deutsch \(c1', 'deutsch c1', 'muttersprach', 'native german',
+              'sehr gute deutschkenntnisse', 'excellent german', 'business fluent german', 'deutsch auf c1']
+  long_duration: ['6 months', 'six months', '6 monate', 'sechs monate', 'mindestens 6', 'at least 6', '6-month',
+                  '12 months', '12 monate', 'one year', 'ein jahr']
+  start_match: ['march 2027', 'april 2027', 'märz 2027', 'april 2027', 'spring 2027', 'frühjahr 2027',
+                'q2 2027', '03/2027', '04/2027', '01.03.2027', '01.04.2027', 'ab märz', 'from march']
+
+thresholds:
+  top: 6.0
+  worth_a_look: 3.0
