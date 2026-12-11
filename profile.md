@@ -64,6 +64,8 @@ Last updated: 2026-12-11 (AI roles reweighted)
 - **Positioning:** the AI + energy crossover is his strongest angle. CV variants: AI engineering (`cv/main_ai.tex`, least energy), AI/data (`cv/main.tex`) and energy markets/policy (`cv/main_energy.tex`).
 - **Company type:** startups are great, utilities and grid operators also fine, research institutes OK. Wants something **cutting-edge or reputable**, not a no-name internship (preference, not a dealbreaker). He wants an internship "at all costs", so cast a wide net.
 - **AI roles stand on their own (Nicolas, 11 Dec.):** AI engineering, applied ML, computer vision and AI research internships are top picks even with no energy link (e.g. Helsing, BCG X, Google, Enpal AI). For those, use the AI CV (`cv/main_ai.tex`): lead with the data science internship, the electrical engineering background and the computer science minor, and keep energy in the background.
+- **Differentiator (Nicolas, 11 Dec.):** energy roles at AI startups or AI companies rank highest, since knowing both AI and energy sets him apart from peers.
+- **Energy business roles** (markets, trading, policy, finance, economics) rank high. **Pure energy engineering** (heat pump/PV planning, installation, project coordination, lab/hardware) does not interest him unless it is AI, CV or ML work.
 - **Role types, roughly in order:** applied AI / ML / data science (energy optional), energy system modelling and flexibility / market analysis, energy economics and policy with data, AI consulting.
 - **Dream company:** **ML6** (AI consultancy). Energy track is full; open internship spots are in **Manufacturing & Supply Chain** and **Emerging** (innovation unit). Contact: friend Merlijn (ML6 Ghent). Talent Lead already approached on LinkedIn.
 

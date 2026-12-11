@@ -141,6 +141,14 @@ engineering_only_title_terms: ['planung', 'planer', 'projektkoordination', 'proj
                                'lab engineer', 'hardware', 'construction', 'bau', 'netzanmeldung', 'technician',
                                'techniker', 'mechanical', 'maschinenbau', 'inbetriebnahme', 'commissioning']
 
+# Energy roles at AI companies are his differentiator (AI x energy). Detected by company name or by how the company describes itself.
+ai_companies: ["Helsing", "Aleph Alpha", "Mistral", "DeepL", "Merantix", "Parloa", "ML6", "OpenAI", "Anthropic", "Google",
+               "DeepMind", "NVIDIA", "Hugging Face", "Black Forest Labs", "ElevenLabs", "Langdock", "n8n", "BCG X",
+               "QuantumBlack", "Celonis", "Palantir", "appliedAI", "Cognigy", "Amperecloud"]
+ai_company_description_terms: ['ai startup', 'ai company', 'ai-native', 'ai native', 'ai-first', 'ai first', 'ki-startup',
+                               'ki-unternehmen', 'ai-powered platform', 'ai platform', 'machine learning platform',
+                               'stealth ai', 'ai venture']
+
 skill_terms: ['python', 'pandas', 'pytorch', 'tensorflow', '\bllms?\b', '\brag\b', 'langchain', 'llamaindex', 'computer vision',
               'opencv', 'forecast', 'pypsa', 'pyomo', 'optimization', 'optimisation', 'sql', 'docker', 'hpc',
               'slurm', '\bgit\b', 'matlab', 'power system', 'energy market', 'timeseries', 'time series']

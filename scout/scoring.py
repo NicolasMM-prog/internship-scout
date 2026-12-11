@@ -81,6 +81,11 @@ class Scorer:
         if energy >= 1.5 and ai >= 1.5:
             s += 1.5
             reasons.append("energy x AI crossover")
+        ai_company = any(a.lower() in company for a in c.get("ai_companies", [])) or \
+            bool(_hits(c.get("ai_company_description_terms", []), text))
+        if ai_company and energy_context:
+            s += 2.5   # energy work at an AI company: his differentiator
+            reasons.append("energy role at an AI company")
         # One company bonus (the largest that applies), full only when the role itself is on-topic,
         # so a priority company's SEO or design roles don't flood the top of the briefing.
         on_topic = bool(a_title or a_strong or research or biz or (e_title and not eng_only))
@@ -134,7 +139,7 @@ class Scorer:
         l.reasons = reasons
         l.flags = flags
         # "Strong match" needs an AI/data/research role or an energy markets/policy/finance role.
-        data_role = bool(a_strong or a_title or research or biz)
+        data_role = bool(a_strong or a_title or research or biz or (ai_company and energy_context))
         l.tier = ("top" if s >= self.thresholds["top"] and not off_target and data_role
                   else "worth" if s >= self.thresholds["worth_a_look"] else "other")
         return l
