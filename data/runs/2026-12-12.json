@@ -6,7 +6,8 @@
   "raw": 1202,
   "kept": 354,
   "merged": 256,
-  "new": 23
+  "new": 25,
+  "web_search_added": 2
  },
  "health": [
   {
@@ -194,9 +195,42 @@
    "ok": true,
    "count": 7,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 2,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "Working Student, European Advisory and Research Analytics",
+   "company": "Aurora Energy Research",
+   "location": "Berlin",
+   "url": "https://auroraer.com/jobs/working-student/",
+   "posted": "",
+   "description": "Aurora Energy Research (energy market modelling and analytics). Working student in the Berlin office, 10 hours per week, supporting the European Advisory and Research Analytics teams with research and analysis on European energy markets. Main tasks: maintaining databases of European power purchase agreements, electrolyser projects and battery projects, tracking project status and building output and valuation analytics sheets. Requirements: strong grades in a quantitative subject with interest in policy, data collection and interpretation, communication, Excel and Python or MATLAB; energy market exposure a plus. Professional English.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 6.8,
+   "raw_score": 8.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, battery, energy market",
+    "AI/data: analytics",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python, matlab, energy market"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0e3d9bcc29d23198"
+  },
   {
    "source": "Linkedin",
    "title": "Werkstudent (m/w/d) KI-Agenten & Prozessautomatisierung im PropTech-Startup",
@@ -219,6 +253,31 @@
     "working student (part-time) role"
    ],
    "key": "0d43de64b4ec3ba7"
+  },
+  {
+   "source": "Web search",
+   "title": "Working Student - Trading Support",
+   "company": "Convex Energy",
+   "location": "Berlin",
+   "url": "https://convex-energy.jobs.personio.de/job/2705092",
+   "posted": "",
+   "description": "Convex Energy trades power, gas and CO2 across Europe (Berlin and London). Part-time working student, EUR 1,205 per month, Euref Campus Berlin. Rotates between Product Management and Trading with product managers, energy traders and software engineers: energy trading and risk management and market data systems, trade validation and reconciliations, investigating data discrepancies, product backlog, testing, documentation, and using AI tools to build workflows and automations. Requirements: enrolled in a Bachelor's or Master's (e.g. computer science, information systems), practical grasp of modern AI tools, analytical skills, fluent English. Plus: SQL, APIs, Jira, interest in energy markets.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: trading",
+    "energy business role: trading",
+    "skills asked: sql, energy market"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "71cc61b3fa3aa489"
   },
   {
    "source": "Linkedin",
