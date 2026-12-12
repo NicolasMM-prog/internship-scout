@@ -1,43 +1,42 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T07:44:29+01:00",
+ "generated_at": "2026-12-12T20:42:52+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1202,
-  "kept": 354,
-  "merged": 256,
-  "new": 25,
-  "web_search_added": 2
+  "raw": 1173,
+  "kept": 353,
+  "merged": 259,
+  "new": 51
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 31,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 1,
+   "count": 17,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 18,
+   "count": 9,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 4,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 12,
+   "count": 22,
    "error": ""
   },
   {
@@ -55,19 +54,19 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 9,
+   "count": 5,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 29,
+   "count": 16,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -79,13 +78,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 25,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 23,
+   "count": 42,
    "error": ""
   },
   {
@@ -193,13 +192,7 @@
   {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
-   "count": 7,
-   "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 2,
+   "count": 6,
    "error": ""
   }
  ],
@@ -281,6 +274,31 @@
   },
   {
    "source": "Linkedin",
+   "title": "Intern - Venture Development (on-site)",
+   "company": "Cloover",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4448327018",
+   "posted": "2026-12-12",
+   "description": "**Deine Rolle**\nCloover expandiert durch Europa, und die Markteinstiege, Partnerschaften, Produkte und Wachstumschancen, die das ermöglichen, brauchen jemanden, der sie findet, aufbaut und vorantreibt. Als Venture Development Intern arbeitest du direkt mit unserem Head of Venture Development an vorderster Front unserer Post-Series-A-Expansion: neue Märkte erschließen, strategische Partnerschaften aufbauen, neue Produkte mit launchen und Wachstumshebel in ganz Europa identifizieren.\n  \n  \nDas ist keine Recherche-und-Bericht-Rolle. Du verantwortest echte Workstreams, führst direkte Partnergespräche und siehst, wie deine Arbeit zu konkretem Pipeline-, Produkt- und Marktwachstum wird.\n  \n  \nDu berichtest an unseren Head of Venture Development und arbeitest von Tag eins aus unserem Berliner Büro.\n  \n  \n**Deine Aufgaben**\nVenture Development bei Cloover ist bewusst breit aufgestellt. Du wirst parallel an mehreren Workstreams arbeiten, je nachdem, wo das Unternehmen gerade Hebel braucht. Typischerweise:\n  \n  \n\n* Markteintritt & neue Produkte: Neue europäische Märkte analysieren, Go-to-Market-Strategien entwickeln und bei der Umsetzung unterstützen, von der ersten Marktanalyse bis zum Live-Launch neuer Produkte mit ersten Partnern.\n* Strategische Partnerschaften: Installationsbetriebe, Energieversorger, Hersteller und Branchenakteure identifizieren, ansprechen, qualifizieren und bis zum Abschluss begleiten, inklusive Verhandlungsführung und Onboarding.\n* Cross-Functional-Projekte & Sonderthemen: Mit Sales, Operations, Product, Finance und Legal strategische Initiativen zum Laufen bringen und bei C-Level-Themen wie Wettbewerbsanalysen, Investor-Updates und Board-Materialien zuarbeiten.\n* Daten & Insights: Geschäftsdaten analysieren, Markttrends auswerten und strategische Empfehlungen ableiten, die direkt in Entscheidungen einfließen.\n* AI & Automation: Wir sind bewusst AI-first. Du baust eigene Workflows mit Tools wie Claude, n8n und vergleichbaren Plattformen, um Recherchen, Outreach, Analyse und Reporting zu skalieren, und erledigst damit Themen, für die früher ganze Teams nötig waren.\n* Sales Enablement & Pipeline: Pipeline-Hygiene, Outbound-Kampagnen mitsteuern und Sales-Materialien für neue Märkte und Produkte entwickeln.\n\n**Dein Profil**\nWie du denkst und was du aufgebaut hast, zählt mehr als wo du warst. Das sind die Voraussetzungen für deinen Erfolg in dieser Rolle:\n  \n  \n\n* Erste praktische Erfahrung durch Praktika oder Jobs in einem dynamischen Umfeld, idealerweise mit Bezug zu Venture Development, Strategy, Consulting oder Sales.\n* Versteht Marktdynamiken schnell und übersetzt sie in strukturierte, handlungsorientierte Empfehlungen, kommt von Daten zu Entscheidungen, ohne dabei angeleitet zu werden.\n* Übernimmt Verantwortung für einen Workstream und treibt ihn voran, ohne auf Anweisungen zu warten, erkennt, was getan werden muss, und fängt an.\n* Kommt mit Mehrdeutigkeit und parallelen Prioritäten klar, kann zwischen Workstreams switchen, ohne den Faden zu verlieren.\n* Fließende Deutschkenntnisse (C2), erforderlich, da du direkt mit Partnern und Kunden in Deutschland kommunizierst. Verhandlungssicheres Englisch für die Arbeit über europäische Märkte hinweg.\n* Laufendes oder abgeschlossenes Studium in BWL, Wirtschaftsingenieurwesen oder einem vergleichbaren Bereich.\n* Du bist in Berlin ansässig und gehst mit Energie in den Büroalltag. Wir sind bewusst Office-first. Entscheidungen fallen in Echtzeit, Partnerstrategien werden beim Mittagessen getestet, und das Gründerteam ist zehn Meter entfernt. Wenn du so am besten arbeitest, wirst du dich hier sofort wohlfühlen.\n\n**Nice to have, aber kein Muss:**\n\n* Interesse oder erste Erfahrungen im Bereich erneuerbare Energien, Climate Tech oder Fintech.\n* Erfahrung im Startup- oder Scale-up-Umfeld.\n* Erste Berührungspunkte mit AI-Tools (Claude, ChatGPT, Cursor o.ä.) oder Automation-Plattformen wie n8n, Zapier, Make, oder Lust, das bei uns zu lernen.\n\n**So läuft's bei uns**\nWir halten den ",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, erneuerbar, strom, climate",
+    "AI/data: ai, ki",
+    "energy role at an AI company"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "14ddda6147567600"
+  },
+  {
+   "source": "Linkedin",
    "title": "2027 Software Dev Engineer Internship, AWS EC2",
    "company": "Amazon Web Services (AWS)",
    "location": "Berlin, Germany",
@@ -345,6 +363,29 @@
     "working student (part-time) role"
    ],
    "key": "1ddcd67340d2da1d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Nachhaltigkeits- und Qualitätsmanagement",
+   "company": "ALBA Group plc & Co. KG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500818771",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: nachhaltig"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a151d4de7922a0a7"
   },
   {
    "source": "Indeed",
@@ -504,6 +545,27 @@
   },
   {
    "source": "Linkedin",
+   "title": "Female Talent Internship  - BCG Platinion (all genders)",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4466556208",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "25fda6fbf372c807"
+  },
+  {
+   "source": "Linkedin",
    "title": "Praktikant Strategie und Digitalisierung BMW Motorradwerk Berlin (w/m/x)",
    "company": "BMW Group",
    "location": "Berlin, Berlin, Germany",
@@ -522,6 +584,50 @@
    ],
    "flags": [],
    "key": "435846e3afac827b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Digital Health / Frauengesundheit (m/w/d) (diverse Bereiche)",
+   "company": "hermaid",
+   "location": "Wildau, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499573371",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "7f8451381e34c771"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in People & Culture (m/w/d)",
+   "company": "Vivira Health Lab",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499169962",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, datenanaly, optimi, analytics"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "263a3910fd81da3c"
   },
   {
    "source": "Linkedin",
@@ -572,6 +678,467 @@
     "working student (part-time) role"
    ],
    "key": "511448e7f81ea4ca"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Associate Consultant Life Sciences (m/w/d) – Pharma & Biotech",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4405113999",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.2,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "8f433028917b197d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Campaign Management (x/f/m)",
+   "company": "Doctolib",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490382850",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "da6f7f2a92c73abb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Online Marketing (m/w/d)",
+   "company": "Kartenliebe GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501702353",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, datenanaly, optimi"
+   ],
+   "flags": [
+    "off-target function (marketing)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "575acef7c2625013"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum Hotline (x/w/m)",
+   "company": "Allright Group",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4475236975",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "04d79e50c009bf03"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Social Media und Communications Praktikant:in bei Re:Form (d/m/w)",
+   "company": "ProjectTogether",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499133529",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media, communications)"
+   ],
+   "key": "f0c79f829692669e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Internship (m/w/d)",
+   "company": "LIMITD",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499169360",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "d39c293bef36dfe1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "(Pflicht-)Praktikum: Content Creation & Community Management (Socials) (m/w/d)",
+   "company": "tara",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500834675",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (content, community)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "unpaid"
+   ],
+   "key": "76749b35d55d7300"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student - Mobile Performance Marketing",
+   "company": "Audible",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4485383877",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "working student (part-time) role"
+   ],
+   "key": "73f2c2fe891fe823"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikant:in (m/w/d) für Social Media & Marketing, Event",
+   "company": "Cerepal.ai",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498734942",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, social media)"
+   ],
+   "key": "28b59b962e33d5ce"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Booking Manager:in (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4475950136",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "cbea7aef5701c7fd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent GTM (m/w/d)",
+   "company": "Arvana",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499545702",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "ef6d01e11e3bd6af"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in (m/w/d) Controlling",
+   "company": "FACTUREE – The Online Manufacturer",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499143984",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (controlling)",
+    "working student (part-time) role"
+   ],
+   "key": "804b19256635e3de"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Grafikdesign & Visual Content (w/m/d)",
+   "company": "QUICK GREEN",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499171344",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (design, content)",
+    "working student (part-time) role"
+   ],
+   "key": "53dd6e1afbacae13"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Sales (m/w/d)",
+   "company": "idealo internet GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491858290",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "891ce6fead116961"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Sales Development (m/w/d)",
+   "company": "shyftplan",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500685474",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "034fd61d7cdfe61c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Vertrieb (m/w/d)",
+   "company": "shyftplan",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500684483",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb)",
+    "working student (part-time) role"
+   ],
+   "key": "16f15374f17f7924"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) BSC Commercial Support",
+   "company": "Schindler Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498767712",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ac0e3d5e9d3fc7ce"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Marketing & Sales Enablement (d/w/m)",
+   "company": "Rulemapping",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500821811",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales, marketing)",
+    "working student (part-time) role"
+   ],
+   "key": "422465824fa8cbe9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent CvD-Assistenz TV-Redaktion (m/w/d)",
+   "company": "WELT",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500806608",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "80f7cf7fb3d8c1ad"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) im Holzbau",
+   "company": "Terhalle Unternehmensgruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491867490",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "working student (part-time) role"
+   ],
+   "key": "2b128fc2174dc8c6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) IT-Systeme, Prozesse und Analysen",
+   "company": "ENTEGA AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500680621",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b94685f53a816f3d"
   },
   {
    "source": "Linkedin",
