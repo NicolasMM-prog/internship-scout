@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T07:44:29+01:00",
+ "hours_old": 72,
+ "counts": {
+  "raw": 1202,
+  "kept": 354,
+  "merged": 256,
+  "new": 23
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 18,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 29,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 23,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 240,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 111,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 21,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 355,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 164,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) KI-Agenten & Prozessautomatisierung im PropTech-Startup",
+   "company": "Nova Hausverwaltung GmbH",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498710340",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0d43de64b4ec3ba7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "2027 Software Dev Engineer Internship, AWS EC2",
+   "company": "Amazon Web Services (AWS)",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495559561",
+   "posted": "2026-12-09",
+   "description": "**Description**\nDo you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?\n  \n  \nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands.\n  \n  \nOur Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDE interns solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years.\n  \n  \nAt Amazon, we believe in ownership at every level. As an SDE intern, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers.\n  \n  \nWe're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.\n  \n  \nAmazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon work-day. Applicants should have a minimum of one quarter/semester/trimester remaining in their studies after their internship concludes.\n  \n  \nWe have roles available in Berlin. Please note that interns must be flexible and willing to relocate to Berlin for the duration of the internship.\n  \n  \nKey job responsibilities\n  \n  \n\n* Design and develop embedded software for Ring devices and AWS infrastructure\n* Create and optimize firmware for new product features and performance improvements\n* Implement solutions for complex distributed computing challenges\n* Contribute to hypervisor development and virtualization technologies\n* Develop low-latency streaming solutions and real-time applications\n* Write efficient, maintainable code in languages such as C, C++, Rust, or Python\n* Participate in code reviews and technical design discussions\n* Debug complex system-level issues across hardware and software\n* Collaborate with cross-functional teams to deliver innovative solutions\n\nA day in the life\n  \n  \nAs an intern, you will be matched to a manager and a mentor and will have the opportunity to influence the evolution of Amazon technology and lead critical projects early in your career.\n  \n  \nIn addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in activities with other interns throughout your internship. No matter the location of your internship, we give you the tools to own your project and learn in a real-world setting.\n  \n  \n**About The Team**\nYou'll be joining a team that works at the very core of AWS, building and operating technology that powers EC2 at massive scale. Our engineers tackle some of the most complex challenges, working at the lowest layers of the software stack using cutting-edge technology. It's a collaborative, high-impact environment where you'll learn from world-class engineers and contribute to systems trusted by millions of customers worldwide.\n  \n  \n**Basic Qualifications**\n\n* Currently pursuing a Bachelor's or Master's degree ",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.1,
+   "raw_score": 3.7,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: machine learning, ai, optimi, python",
+    "reputable employer",
+    "skills asked: python, optimization, git"
+   ],
+   "flags": [],
+   "key": "ae6e9734463de125"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee | Offer Management Gebäudeautomation & Energiemanagement | deutschlandweit | (w/m/d)",
+   "company": "Schneider Electric",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500689566",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie"
+   ],
+   "flags": [],
+   "key": "94c6088be894084b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (m/f/d) Semantic Continuity within Concept Modelling workflows",
+   "company": "Dassault Systèmes",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4484203993",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "temporary",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: modelling"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "1ddcd67340d2da1d"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent*in / Praktikant*in – E-Commerce & Shop Management (w/m/x)",
+   "company": "gitti GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/d24b551343b41ed712b53ddac87f4347f90ba2021c57577182f9674a8d397c63?source=Indeed",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi, analytics"
+   ],
+   "flags": [],
+   "key": "96da12acbe47bc5c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern",
+   "company": "Merantix Capital",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499139658",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.1,
+   "raw_score": 1.7,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "08b483ea9df90577"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Energy Operations Working Student (m/w/d)",
+   "company": "Aira",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500166875",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "cfc39fcb386adfeb"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) Stromnetze",
+   "company": "Deutsche Energie-Agentur GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.dena.de/karriere/stellenanzeige/stellenangebot/werkstudent-m-w-d-stromnetze-48563534",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: stromnetz, strom"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "56b1be1c521ab3e6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Associate Consultant (m/w/d) - Schwerpunkt Asien-Markt",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4405124714",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "f511113cd3b94d2b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Commercial Associate Intern (m/f/d)",
+   "company": "topi",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490443289",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d973540ff3fb9ab2"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) Internationale Kooperationen mit Fokus MENA Region",
+   "company": "Deutsche Energie-Agentur GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.dena.de/karriere/stellenanzeige/stellenangebot/werkstudent-m-w-d-internationale-kooperationen-mit-fokus-mena-region-48563295",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, energiewirtschaft, erneuerbar"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "afe17df0a514b679"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Strategie und Digitalisierung BMW Motorradwerk Berlin (w/m/x)",
+   "company": "BMW Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499148430",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "435846e3afac827b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Elektrisches Engineering – Berlin",
+   "company": "Stadler",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500183029",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, batterie",
+    "skills asked: matlab"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "c2d63647363ad05b"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in Elektrisches Engineering",
+   "company": "Stadler Rail Group",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/werkstudent-in-elektrisches-engineering/d7543044-a939-4c99-b925-b874669c4f95",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, batterie",
+    "skills asked: matlab"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "511448e7f81ea4ca"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Expansion Management (d/m/w)",
+   "company": "AUTO1 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499181638",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "e5c0cce9a82b9a47"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Business Development (d/m/w)",
+   "company": "AUTO1 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499186447",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "e6f6d7c663245d14"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Bauleitung – freiwilliges Praktikum (m/w/d)",
+   "company": "Meyer Erdbau GmbH",
+   "location": "Schönwalde-Glien, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499330708",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)"
+   ],
+   "key": "56b450994dcda1fa"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Bauleitung – Pflichtpraktikum (m/w/d)",
+   "company": "Meyer Erdbau GmbH",
+   "location": "Schönwalde-Glien, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499322855",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "84852ec0e5a9a07f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Reporting (m/w/d)",
+   "company": "50Hertz Transmission GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499339771",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "priority company"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "8010f0284ae609de"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Full-time Engineering Internship (m/w/x) -",
+   "company": "Tomorrow.bio",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498776108",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d459068bd2e8326b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Master Data Management (m/w/d)",
+   "company": "KWS Group",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4484036163",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "de51b2f1e596c6c0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent/-in Manufacturing (m/w/d)",
+   "company": "Bausch + Lomb",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500432848",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c372ce57551bc610"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) - Customer Service Business Operations",
+   "company": "Bausch + Lomb",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500434793",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -6.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (service)",
+    "off-target function (customer)",
+    "working student (part-time) role"
+   ],
+   "key": "b2123e7398d035bb"
+  }
+ ]
+}
