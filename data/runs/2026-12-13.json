@@ -6,7 +6,8 @@
   "raw": 1128,
   "kept": 304,
   "merged": 236,
-  "new": 7
+  "new": 11,
+  "web_search_added": 4
  },
  "health": [
   {
@@ -194,9 +195,111 @@
    "ok": true,
    "count": 6,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 4,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "Solution & Automation Engineer intern (f/m/d) (Stealth AI Energy Venture)",
+   "company": "Zeus Energy (Merantix)",
+   "location": "Berlin, hybrid",
+   "url": "https://merantix.jobs.personio.de/job/2447468",
+   "posted": "",
+   "description": "Zeus Energy is a stealth AI energy venture backed by Merantix (AI venture studio), building an AI-native, full-stack energy supplier for businesses. Part-time intern or student at AI Campus Berlin, hybrid possible. Build core automations for forecasting, meter data ingestion and billing triggers; integration pipelines for market, meter and customer data; structure and validate energy data from APIs, CSV, EDI and portals; design onboarding, billing and portfolio workflows; internal tools with low-code and code; work with the CTO and operations team. Requirements: Make, n8n or Zapier (or fast learner), APIs, scripting or workflow automation, JSON, CSV, SQL. Bonus: energy operations, European energy standards, EDI, forecasting. Competitive salary and ESOP.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 9.1,
+   "raw_score": 16.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energy",
+    "AI/data: ai",
+    "energy x AI crossover",
+    "energy role at an AI company",
+    "reputable employer",
+    "skills asked: forecast, sql"
+   ],
+   "flags": [],
+   "key": "5c36395abdbe2e6d"
+  },
+  {
+   "source": "Web search",
+   "title": "Graduate Internship - AI and Optimization for Battery Analytics (m/f/d)",
+   "company": "Fluence Energy",
+   "location": "Berlin / Erlangen, Germany (hybrid)",
+   "url": "https://jobs.lever.co/fluence/f9868e38-1dca-4397-ac6c-68d7b74c39e6",
+   "posted": "",
+   "description": "Fluence (battery energy storage). Apply AI, machine learning, optimization and generative AI to battery and energy storage R&D: AI models for battery analytics, battery management, performance optimization and reliability, integrated into Fluence's analytics frameworks. Requirements: enrolled in a Master's or PhD in AI, machine learning, optimization or related field; interest in energy storage R&D; Python with TensorFlow or PyTorch; generative AI experience; optimization algorithms. Resume and cover letter describing relevant AI and energy storage work.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 8.4,
+   "raw_score": 13.0,
+   "tier": "top",
+   "reasons": [
+    "energy: battery",
+    "AI/data: ai",
+    "energy x AI crossover",
+    "skills asked: python, pytorch, tensorflow, optimization"
+   ],
+   "flags": [],
+   "key": "f25d3c387f3e88c7"
+  },
+  {
+   "source": "Web search",
+   "title": "Machine Learning / Computer Vision Internship",
+   "company": "vion-ai",
+   "location": "Remote, Germany",
+   "url": "https://arbeitnow.com/jobs/companies/vion-ai/machine-learning-computer-vision-internship-berlin-487155",
+   "posted": "",
+   "description": "Small German software startup building software for aviation clients. Fully remote (Europe), at least two months. Computer vision algorithms for a real-world task with the machine learning lead: research ML models, write and tune Python code for detection and multi-object tracking, proof-of-concept deployments, data analysis, model evaluation, automate training and deployment. Requirements: Python and machine learning; computer vision a plus; excellent English.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: machine learning, computer vision",
+    "skills asked: python, computer vision"
+   ],
+   "flags": [],
+   "key": "5c73c66c5f191b21"
+  },
+  {
+   "source": "Web search",
+   "title": "Intern (m/f/d) Carbon Markets & Pricing / ICAP Secretariat",
+   "company": "adelphi",
+   "location": "Berlin",
+   "url": "https://www.greenjobs.de/stellenanzeige/intern-carbon-markets-pricing-international-carbon-action-partnership-icap-secretariat--100154015/",
+   "posted": "2026-07-21",
+   "description": "adelphi consult (Berlin climate and energy policy consultancy) hosts the International Carbon Action Partnership secretariat. Internship of 3 to 6 months with monthly remuneration. Research for consulting projects for the German government, European Commission and World Bank; ICAP's annual ETS status report, emissions trading design studies, Allowance Price Explorer; workshops; monitoring carbon pricing policy worldwide. Requirements: Master's or advanced Bachelor's student enrolled in Germany in economics, environmental management, public policy or related; climate policy experience ideally in carbon pricing; excellent English; German, Spanish, French or Chinese a plus.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 4.4,
+   "raw_score": 4.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, climate, trading",
+    "energy business role: market, pricing"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "96c6208e1213cfee"
+  },
   {
    "source": "Linkedin",
    "title": "Intern Merchant Account Management ENT",
