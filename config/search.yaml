@@ -167,7 +167,7 @@ energy_business_title_terms: ['market', 'markt', 'trading', 'trader', 'handel', 
                               'market analyst', 'energieanalyst']
 # Hands-on energy engineering, installation and project coordination: not what he is after.
 engineering_only_title_terms: ['planung', 'planer', 'projektkoordination', 'project coordinat', 'installation', 'montage',
-                               'wärmepumpe', 'heat pump', 'elektrik', 'elektro', 'electrician', 'service', 'field',
+                               'wärmepumpe', 'heat pump', 'elektrik', 'elektro', 'electrician', 'servicetechnik', 'field service', 'service engineer', 'außendienst',
                                'lab engineer', 'hardware', 'construction', 'bau', 'netzanmeldung', 'technician',
                                'techniker', 'mechanical', 'maschinenbau', 'inbetriebnahme', 'commissioning']
 
