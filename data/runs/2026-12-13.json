@@ -1,19 +1,18 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T07:45:56+01:00",
+ "generated_at": "2026-12-13T20:08:42+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1128,
-  "kept": 304,
-  "merged": 236,
-  "new": 11,
-  "web_search_added": 4
+  "raw": 1155,
+  "kept": 333,
+  "merged": 242,
+  "new": 25
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 0,
+   "count": 19,
    "error": ""
   },
   {
@@ -31,19 +30,19 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 2,
+   "count": 24,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 6,
+   "count": 0,
    "error": ""
   },
   {
@@ -55,37 +54,37 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 5,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 36,
+   "count": 35,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 33,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 11,
+   "count": 20,
    "error": ""
   },
   {
@@ -109,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 236,
+   "count": 237,
    "error": ""
   },
   {
@@ -195,12 +194,6 @@
    "ok": true,
    "count": 6,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 4,
-   "error": ""
   }
  ],
  "new": [
@@ -277,6 +270,29 @@
    "key": "5c73c66c5f191b21"
   },
   {
+   "source": "Linkedin",
+   "title": "Werkstudent Innovation & KI (w/m/d)",
+   "company": "HiSolutions AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4469174374",
+   "posted": "2026-12-13",
+   "description": "**Wachstum braucht Freiheit.**\nWir sind eine unabhängige IT-Management- und IT-Security-Beratung, die dort ansetzt, wo Digitalisierung anspruchsvoll wird: bei Informationssicherheit, IT-Services und -Betrieb, sowie organisatorischer Transformation. Wir unterstützen unsere Kunden dabei, komplexe Herausforderungen zu meistern – individuell, strukturiert und mit einem klaren Blick für das Wesentliche.\n  \n  \nMindestens genauso wichtig wie unsere Projekte sind die Menschen bei HiSolutions. Wir glauben an Eigenverantwortung, Vertrauen und kontinuierliche Weiterentwicklung. Bei uns arbeitest Du in engagierten Teams, mit ausgeprägtem Pioniergeist. Wir fördern fachliches Wachstum ebenso wie persönliche Entwicklung und schaffen ein Arbeitsumfeld, in dem Offenheit, Qualität und gegenseitige Wertschätzung selbstverständlich sind.\n  \n  \n**Freue Dich auf spannende Aufgaben.**\n\n* Wirke bei KI- und Innovationsprojekten mit, hole Informationen ein und pflege unsere Sharepoint-Seite zum Thema Innovation\n* Bring Dich kreativ in die Ideenfindung ein, bewerte Innovationsansätze und bereite Projekt- sowie Entscheidungsvorlagen vor\n* koordiniere Meetings und interne Veranstaltungen\n* Sorge für Transparenz und Austausch rund um das Thema Wissensmanagement\n\n**Damit überzeugst Du uns.**\n\n* Immatrikuliert an einer deutschen Hochschule der Fachrichtung Wirtschaft oder IT oder eine vergleichbare Qualifikation\n* Erste Kenntnisse mit MS Sharepoint und MS Teams von Vorteil\n* Ausgeprägtes Interesse für innovative Themen in der IT, insbesondere für die Künstliche Intelligenz\n* Eigeninitiative, Motivation und eine selbstständige Arbeitsweise\n\n**Darüber hinaus haben wir noch viel zu bieten.**\n\n* In Bewegung bleiben: Wir fördern Deine Fitness-Mitgliedschaft und Deine Gesundheitsvorsorge.\n* Maximale Flexibilität: Wir ermöglichen die Vereinbarkeit von Studium und Job nach Deinen Bedürfnissen – mit Option des Mobilen Arbeitens.\n* Mitarbeiter werben Mitarbeiter: Wir wachsen stetig. Daher freuen wir uns über die Empfehlung potenzieller neuer Mitarbeitenden! Eine erfolgreiche Vermittlung honorieren wir großzügig.\n* Stärkung muss sein: Frisches Obst und kostenfreie Kalt- und Warmgetränke erhältst Du in unserer Cafeteria.",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ec3679fd786a8ce3"
+  },
+  {
    "source": "Web search",
    "title": "Intern (m/f/d) Carbon Markets & Pricing / ICAP Secretariat",
    "company": "adelphi",
@@ -299,6 +315,284 @@
     "may require 6+ months"
    ],
    "key": "96c6208e1213cfee"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Business Development - Datenanalyse & Plattformmanagement (m/w/d)",
+   "company": "Pflegia",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500913766",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: datenanaly"
+   ],
+   "flags": [],
+   "key": "a42138ff76e4952a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Digitalisierung & Data Analytics im Bereich General Service",
+   "company": "Knorr-Bremse AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4466670201",
+   "posted": "2026-12-13",
+   "description": "We believe that a change towards a better, more sustainable future of transportation is possible. That’s why we are so dedicated to developing safer, more efficient and innovative solutions that make our visions come to life. Who are we? More than 30,000 team-players from all around the world who drive progress through technical excellence and social responsibility.\n  \n  \nAls Werkstudent (m/w/d) unterstützen Sie die Digitalisierung unserer Fertigungs- und Logistikprozesse. Sie arbeiten an innovativen Lösungen in den Bereichen Data Analytics, Industrial IoT und Automatisierung und erhalten Einblicke in die gesamte Wertschöpfungskette eines internationalen Industrieunternehmens.\n  \n  \nZu Ihren Aufgaben gehören:\n  \n  \n\n* Entwicklung und Weiterentwicklung von Business-Intelligence-Anwendungen auf Basis von Qlik Sense\n* Konzeption und Umsetzung von Webanwendungen für interne Anwender\n* Mitarbeit an Digitalisierungs-, Datenanalyse- und IoT-Projekten im Produktionsumfeld\n* Analyse, Aufbereitung und Visualisierung von Produktions- und Logistikdaten\n* Entwicklung und Optimierung von Schnittstellen zwischen Maschinen, Datenbanken und IT-Systemen\n* Umsetzung von Automatisierungs- und Digitalisierungslösungen mit der Microsoft Power Platform\n* Unterstützung bei der Anbindung und Integration von Maschinen sowie Shopfloor-Systemen\n* Mitarbeit in Datenintegrations- und Analytics-Projekten\n* Aufnahme fachlicher Anforderungen sowie Umsetzung bis zur erfolgreichen Produktivsetzung\n* Analyse und Behebung von Fehlern sowie kontinuierliche Optimierung bestehender Anwendungen und Datenmodelle\n\nIhr Profil:\n  \n  \n\n* Laufendes Studium im Bereich Informatik, Wirtschaftsinformatik, Maschinenbau, Wirtschaftsingenieurwesen, Data Science oder einer vergleichbaren Fachrichtung\n* Interesse an Digitalisierung, Datenanalyse und Produktionsprozessen\n* Gute Kenntnisse in MS Excel und PowerPoint\n* Erste Erfahrungen mit Analyse- und Reporting-Tools wie Qlik Sense, Power BI oder SAP sind von Vorteil\n* Erste Kenntnisse in SQL, Python oder JavaScript sind wünschenswert\n* Sehr gute Deutsch- und gute Englischkenntnisse in Wort und Schrift\n* Strukturierte, analytische und selbstständige Arbeitsweise\n* Hohe Eigeninitiative, Zuverlässigkeit und Teamfähigkeit",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: data analy, analytics",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "35467d9f0d2c29de"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate / Business Development Intern",
+   "company": "acemate.ai",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499594756",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki, analytics"
+   ],
+   "flags": [],
+   "key": "1ebf5cfea85be875"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Integration und Absicherung Gesamtfahrzeug Motorrad (w/m/x)",
+   "company": "BMW Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491934885",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "ec8d526feddc9631"
+  },
+  {
+   "source": "Linkedin",
+   "title": "GTM Intern",
+   "company": "Arvana",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500906737",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "f6724772188bf04b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (all genders) in der Managementberatung - Sales & Services",
+   "company": "Porsche Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4460328375",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "55fe3ef96d78fdd8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Kfz Fahrzeugprüfung - Jobbird.com",
+   "company": "Jobster",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500907461",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b823296cc95428ce"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Growth Internship (m/f/d)",
+   "company": "Buena",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492537154",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d06aabb4fba90d2c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Artist & Label Communications (all genders) – Promotion & Label Services – Deutsche Grammophon GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491911618",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (communications)",
+    "may require 6+ months"
+   ],
+   "key": "50f99aaeb7070b4f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Your Tax Experience (m/w/d)",
+   "company": "RÖDL",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492808166",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "46e2b126ae2a96cc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Marketing & Vertrieb (w/m/d)",
+   "company": "Takeda",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499537320",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb, marketing)",
+    "working student (part-time) role"
+   ],
+   "key": "4e38dcd721434cc6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Accounting Advisory Services (m/w/d)",
+   "company": "RÖDL",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492595833",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "off-target function (accounting)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "d4548f0325d496d4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Business Development - Prozessautomatisierung (m/w/d)",
+   "company": "Pflegia",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500920374",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d672711787ff6fd2"
   },
   {
    "source": "Linkedin",
