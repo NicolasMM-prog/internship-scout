@@ -1,18 +1,18 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T17:23:43+01:00",
+ "generated_at": "2026-12-14T21:57:03+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1133,
-  "kept": 319,
-  "merged": 260,
-  "new": 44
+  "raw": 1135,
+  "kept": 308,
+  "merged": 251,
+  "new": 61
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": ""
   },
   {
@@ -30,19 +30,19 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 2,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 25,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -60,31 +60,31 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 1,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 30,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 38,
+   "count": 41,
    "error": ""
   },
   {
@@ -180,7 +180,7 @@
   {
    "source": "Entrix (personio)",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": ""
   },
   {
@@ -218,6 +218,80 @@
    ],
    "flags": [],
    "key": "373b3ff23ef826c4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data",
+   "company": "SAP",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4324139789",
+   "posted": "2026-12-14",
+   "description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You’ll Do**\n\n* As a PhD Intern you will work with a team of experienced researchers and applied scientists taking on challenges informed by scaling AI methods across and beyond the broad portfolio of SAP’s business software. You will have the chance to work with some of the richest data sets available in the world addressing problems that have impact on our customers.\n* Perform state of the art research on Foundation Models on Structured Data and Semantically Linked Tables or closely related topics.\n* Publish research results and contribute to research that can be applied to SAP product development.\n* Collaborate with academic researchers and cross-functional partners including communicating research plans, progress, and results.\n\n**What You Bring**\n\n* You are a PhD student at least in your second year or PostDocs, specializing the research area of Foundation Models on Structured Data Experience in deep learning, transformer architectures, and self-supervised learning.\n* A strong publication record in recognized ML/NLP conferences or journals such as ICLR, ICML, NeurIPS.\n* Proficient in PyTorch and Python with a good understanding of statistical analysis and shell programming\n* Must be fluent in English.\n\nThe duration of the internship is at least 4 months but ideally 6 months and should take place in 2026.\n  \n  \n**Meet your team**\nSAP's AI organization is dedicated to seamlessly infusing AI into all enterprise applications, enabling customers, partners, and developers to enhance business processes and generate remarkable business value. Leveraging the cutting-edge developments in AI research along with SAP’s unparalleled enterprise data assets offers a distinctive opportunity to explore an uncharted domain within AI research. As a vital part of this organization, our team is dedicated to pioneering transformative advancements in high-value domains, including Foundation Models for structured data and the development of comprehensive grounding for widespread SAP applications through Knowledge Graphs.\n  \n  \n*#SAPBusinessAICareers*\n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provid",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "reputable employer",
+    "skills asked: python, pytorch"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "aimed at PhD students: apply anyway, but expect that bar"
+   ],
+   "key": "c3093af0f7372156"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in Objekterkennung mit Machine Learning / KI",
+   "company": "Deutsche Bahn",
+   "location": "Berlin, BE, Germany",
+   "url": "https://db.jobs/de-de/Suche/Werkstudent-in-Objekterkennung-mit-Machine-Learning-KI-14117432?jobId=647802",
+   "posted": "2026-12-14",
+   "description": "* Europaplatz 2, 10557 Berlin\n* Startdatum: ab sofort\n* Bewerbung noch möglich\n* Vollzeit/Teilzeit (Befristet)\n* Job-Ref.: 592200\n* SIGNON Deutschland GmbH\n* IT\n* Werkstudierendentätigkeit\n\nBesuche diese Stellenanzeige online über den QR-Code und bewirb dich!\n\nZum nächstmöglichen Zeitpunkt suchen wir dich als Werkstudent:in Softwareentwicklung (Backend) (w/m/d) für eine mindestens 12-monatige Werkstudententätigkeit für das Geschäftsfeld SIGNON Deutschland GmbH am Standort Berlin. Wir integrieren dich in ein aktuelles Projekt, in dem sowohl in Präsenz als auch remote gearbeitet wird.\n\n### **Deine Aufgaben:**\n\n* Du arbeitest in einem interdisziplinären Team aus Informatiker:innen, Ingenieur:innen und Naturwissenschaftler:innen zur Entwicklung von Systemen zur Kartierung und Zustandserfassung von Infrastruktur und der automatisierten Abnahme von Baumaßnahmen mithilfe von Messfahrten und Sensorik am Fahrzeug\n* Gemeinsam mit deinen Kolleg:innen entwickelst du Software zu Themen der Objekterkennung, -vermessung und/oder 3D-Rekonstruktion im Bahnumfeld\n* Du schreibst Tests und Validierungsroutinen (gerne datengetrieben) für Funktionen im Bereich ML / KI und Structure-from-Motion und verbesserst die Methoden gezielt anhand der Ergebnisse\n* Aus unserem Team heraus arbeitest du direkt an Projektthemen aus dem Tagesgeschäft\n* Nach deinem Onboarding im Büro kannst du auch flexibel von zu Hause aus arbeiten. Bei der Gestaltung deines Arbeitsalltags nehmen wir Rücksicht auf dein Studium\n* Gerne kannst du in Absprache mit deinem Betreuer eigene Ideen zur Implementierung und zum Test geeigneter Verfahren entwickeln und einbringen, um unsere Befahrungsdaten effizient und aussagekräftig auszuwerten\n* Du möchtest später deine Masterarbeit über eines der Themen schreiben: Wir freuen uns, dich als Masterand:in bei der SIGNON GmbH zu begrüßen\n\n### **Dein Profil:**\n\n* Aktuell studierst du (Technische) Informatik mit dem Schwerpunkt oder dem starken Interesse an Maschinellem Lernen / Künstlicher Intelligenz / Bildverarbeitung oder eine verwandte Fachrichtung\n* Du bist bereit, dich gründlich in deine Themen einzuarbeiten und möchtest mindestens 12 Monate bei uns mitarbeiten\n* Gute praktische und theoretische Kenntnisse in der Entwicklung von neuronalen Netzen zur Objekterkennung sowie generell Maschinellem Lernen und Bildverarbeitung bringst du mit ein\n* Python beherrschst du unter Linux, kennst Git und weißt, dass zu gutem Code auch eine gute Dokumentation gehört\n* Du hast praktische Erfahrung in der Anwendung von gängigen Bibliotheken (z.B. OpenCV, Point Cloud Library, mmdetection / Detectron2) und Machine Learning Frameworks (Tensorflow, PyTorch)\n* Außerdem begeisterst du uns durch dein eigenverantwortliches Arbeiten, dein gutes technisches Verständnis und deinem Spaß an neuen Herausforderungen\n\nFür deine Bewerbung benötigen wir kein Anschreiben.\n\n### **Das ist uns wichtig:**\n\nUnser Anspruch ist es, allen Kandidat:innen bei gleicher Eignung die gleichen Chancen für den Einstieg bei uns zu bieten. Wir fördern aktiv die Vielfalt und das Miteinander in unseren Teams. Wir schätzen jede Bewerbung, unabhängig von Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion, Weltanschauung, Behinderung, Alter, Dauer der Arbeitslosigkeit sowie sexueller Orientierung und Identität.\n\n**Dein Kontakt**\n----------------\n\nRecruiting Team\n\n* Fragen zur Stelle? Schicke sie uns per Formular, wir antworten per E-Mail\n* 30 297 24707\n\nUnser All-in-One-Team berät dich gern persönlich zu Jobs, Berufen und der Bewerbung bei der DB.\n\n**Deine Bewerbung**\n-------------------\n\nStarte jetzt deine Bewerbung, ein Anschreiben brauchst du nicht. Solange diese Stelle veröffentlicht ist, kannst du dich bewerben.\n\n* **Bewerbung mit Chatbot:** unter 4 Minuten\n* **Online-Formular:** 5 bis 15 Minuten\n\nJetzt bewerben\n\n**Weitere passende Stellen**\n----------------------------\n\nDiese Stellen könnten dir auch gefallen\n\nÄhnliche Stellen entdecken\n\n**Deine Benefits**\n----------------",
+   "job_type": "parttime, fulltime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.3,
+   "raw_score": 7.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ki, machine learning",
+    "reputable employer",
+    "skills asked: python, pytorch, tensorflow, opencv, git"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "455fc292ca90b0ae"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Wissenschaftlicher Mitarbeiter (m/w/d) Fonds",
+   "company": "YPOG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502224174",
+   "posted": "2026-12-14",
+   "description": "Jobbeschreibung\n  \n  \nWillkommen bei YPOG\n  \n  \nWir sind auf der Suche nach neuen Talenten und freuen uns, wenn du uns während deines Referendariats in der Rechtsanwalts- oder Wahlstation oder auch als wissenschaftliche:r Mitarbeiter:in unterstützt. Wenn du ein Teamplayer bist und großes Interesse an einer praxisnahen Ausbildung hast, dann bist du bei uns genau richtig. Damit du dein volles Talent entfalten kannst, binden wir dich vom ersten Tag an in die Mandatsarbeit ein. Auf jeder Etappe deiner Station wirst du von unseren Expert:innen gefördert. Dafür steht dir neben deinem/deiner persönlichen Mentor:in das gesamte Team zur Seite. Besonders wichtig ist uns, dass du nicht nur Teilaspekte eines Mandats bearbeitest, sondern das große Ganze verstehen lernst.\n  \n  \nDein Daily Business\n  \n  \n\n* Als „NextGen“ wirst du integraler Bestandteil des Teams um Fabian Euhus, Gründungspartner von YPOG.\n* Unser Team zeichnet aus, dass wir in einer zentralen Funktion zwischen unterschiedlichen juristischen Bereichen beraten. Unsere Mandanten sind Manager von Venture Capital und Private Equity Fonds, die wir bei der Strukturierung ihrer Fonds und allen laufenden Fondsthemen unterstützen.\n* Es ist unser Ziel, deine anwaltlichen Fähigkeiten (Attention to Detail, Drafting von Verträgen vorwiegend auf Englisch, Entwurf von E-Mails, Prozessmanagement, etc.) zu fördern. Bestenfalls bist du bald in der Lage, abgegrenzte Arbeitsprozesse weitgehend selbständig zu betreuen und für deine Arbeitsergebnisse einzustehen.\n* Du unterstützt bei dem Entwurf und der Verhandlung von komplexen Verträgen, recherchierst Rechtsfragen und wirst bei allem eingebunden, was auf unseren Schreibtischen landet. Als „NextGen“ wirst du aktiv eingebunden und erhältst einen realistischen Einblick in das anwaltliche Berufsleben bei YPOG.\n* Dein Engagement ist willkommen und erwünscht – wir laden dich herzlich ein, an wissenschaftlichen Projekten mitzuarbeiten und selbst zu publizieren.\n* Selbstverständlich gibt es zahlreiche Gelegenheiten zum aktiven Austausch mit anderen wissenschaftlichen Mitarbeiter:innen, Referendar:innen sowie den Anwält:innen der unterschiedlichen Fachbereiche.\n\nDein Weg zu uns\n  \n  \n\n* Persönlichkeit steht bei YPOG ganz oben. Bei uns hast du Raum, du selbst zu sein und deine Ideen mit einzubringen. Du arbeitest in einem modernen Umfeld, in dem Teamfähigkeit und Kommunikation auf Augenhöhe einen hohen Stellenwert einnehmen.\n* Du bringst Interesse an wirtschaftlichen Zusammenhängen mit und kannst strukturiert arbeiten. Du hast Lust zu lernen, wie man komplexe juristische Fragestellungen auch aus unternehmerischer Perspektive denkt und rechtliche Themen verständlich auf den Punkt bringt. Auch das Einbringen von kreativen Lösungsansätzen ist bei YPOG willkommen.\n* Du probierst, genau so wie wir, gerne Neues aus: Tech ist für dich kein Fremdwort, sondern ein Werkzeug – ob Legal Tech, KI oder digitale Recherchetools. Deine Affinität oder Vorerfahrung in diesem Bereich ist ein großer Pluspunkt. Lass uns das gemeinsam weiterentwickeln.\n* Du magst es, proaktiv auf Menschen zuzugehen und hast Freude an dem fachlichen Austausch. Dabei gehört Englisch für dich zum Arbeitsalltag dazu. Idealerweise konntest du deine Englischkenntnisse bereits im Ausland vertiefen.\n* Du bist an mindestens drei Tagen pro Woche verfügbar.\n* Du besitzt Neugierde, dich in unbekannte Themenbereiche einzuarbeiten.\n* Du bist an einer längerfristigen Zusammenarbeit interessiert.\n\nWas für YPOG spricht\n  \n  \n**Flexibel arbeiten**\n\n* Flexibles Arbeiten im Büro oder mobil – je nachdem, was für dich und dein Team passt\n* Regelmäßige Formate für persönlichen Austausch und Zusammenarbeit am Standort\n* Standortübergreifende Zusammenarbeit mit Teams aus verschiedenen Büros\n* Möglichkeit zur Workation innerhalb der EU\n\n**Modern arbeiten**\n\n* Moderne Büros in zentraler Lage und einer Arbeitsumgebung zum Wohlfühlen\n* Digitale Arbeitsprozesse, AI-gestützte Tools und eine hochwertige IT-Ausstattung für eff",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: wissenschaft"
+   ],
+   "flags": [],
+   "key": "4fc09eeff101e1ee"
   },
   {
    "source": "Indeed",
@@ -263,6 +337,82 @@
    ],
    "flags": [],
    "key": "9960c871eb6680c3"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in / Praktikant:in (m/w/d) Erneuerbare Energien",
+   "company": "enervis energy advisors GmbH",
+   "location": "Berlin-Kreuzberg, BE, Germany",
+   "url": "https://enervis.de/werkstudentin-praktikantin-erneuerbare-energien-2/",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, erneuerbar",
+    "AI/data: datenanaly, generative"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "56c03cd3070ca28e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in (m/w/d) – Strategie & Politik",
+   "company": "enervis energy advisors GmbH",
+   "location": "Berlin-Kreuzberg, BE, Germany",
+   "url": "https://enervis.de/werkstudentin-m-w-d-strategie-politik/",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft, strom, klima",
+    "energy business role: politik"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "9bfb885ba3e14a8a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Junior Solution Advisor  | Solution Innovation Team, BTM Solution Advisory (m/f/d)",
+   "company": "SAP",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492396594",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.1,
+   "raw_score": 1.7,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, python, agentic",
+    "reputable employer",
+    "skills asked: python"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "bb8f6fcc0baa692b"
   },
   {
    "source": "Indeed",
@@ -362,6 +512,29 @@
     "working student (part-time) role"
    ],
    "key": "604c4710955f3b26"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent IT (w/m/d)",
+   "company": "Heimstaden Bostad",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501249966",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, klima, nachhaltig"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "392794723ca4c6be"
   },
   {
    "source": "Linkedin",
@@ -475,6 +648,227 @@
     "working student (part-time) role"
    ],
    "key": "4b57b72b390c563c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Operations & HR (m/w/d)",
+   "company": "twelve x twelve",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500325291",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (hr)"
+   ],
+   "key": "188b5dea11eeb01f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Audit / Wirtschaftsprüfung Start-Ups (m/w/d)",
+   "company": "RÖDL",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492813069",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "c8bb15b493a9af5d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent IT Consulting Land & Special Operations (m/w/d)",
+   "company": "BWI GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501946642",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "5b2acf264a235688"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Social Media Management (w/m/d)",
+   "company": "GASAG Gruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501262273",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media)",
+    "working student (part-time) role"
+   ],
+   "key": "2bc683bf48994826"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Social Media & Marketing (m/w/d)",
+   "company": "Nhas Food 1993 GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500338579",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, social media)",
+    "working student (part-time) role"
+   ],
+   "key": "604fb760a5dddd97"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) Controlling",
+   "company": "Schindler Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498725911",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "0a562d134916775c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) BSC Purchasing operative Beschaffung",
+   "company": "Schindler Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500317795",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "553e7e9e7d0ce728"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (all genders) - Projektmanagement",
+   "company": "Fraunhofer IIS",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502221004",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "ab47123634db4f22"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Kundenservice (m/w/d)",
+   "company": "MONTREDO",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499595892",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (kundenservice)",
+    "working student (part-time) role"
+   ],
+   "key": "df23e51cf4412d2b"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Bauphysik / Thermische Bauphysik / Akustik (m/w/d)",
+   "company": "Ingenieurgesellschaft BBP Bauconsulting mbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://k60897.coveto.de/job-werkstudent-bauphysik-thermische-bauphysik-akustik-m-w-d-berlin-1285.html?utm_source=indeed&utm_medium=organic",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, klima"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "working student (part-time) role"
+   ],
+   "key": "a96ef281297b1e6e"
   },
   {
    "source": "Linkedin",
