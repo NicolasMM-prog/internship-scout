@@ -1,0 +1,1154 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T17:23:43+01:00",
+ "hours_old": 72,
+ "counts": {
+  "raw": 1133,
+  "kept": 319,
+  "merged": 260,
+  "new": 44
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 38,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 236,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 110,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 356,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 164,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "career page (1KOMMA5°)",
+   "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+   "company": "1KOMMA5°",
+   "location": "Remote, Hamburg, Berlin, München",
+   "url": "https://1komma5grad.jobs.personio.de/job/2930067",
+   "posted": "2026-12-10",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (1KOMMA5°)"
+   ],
+   "score": 7.4,
+   "raw_score": 9.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "priority company"
+   ],
+   "flags": [],
+   "key": "373b3ff23ef826c4"
+  },
+  {
+   "source": "Indeed",
+   "title": "Web Developer Intern (f/m/d) - voluntary internship, up to 3 months",
+   "company": "Millibar Technologies",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/millibario/17038631-web-developer-intern-f-m-d-voluntary-internship-up-to-3-months?pid=a13795120131dbe48464",
+   "posted": "2026-12-14",
+   "description": "**About Millibar Technologies**\n-------------------------------\n\nMillibar is a Berlin DiveTech startup and an IMPACT Startup at Web Summit 2026. We're building a connected platform for divers, instructors and dive centres, with explainable AI for dive planning and safety at its core: environmental data, diver profiles and an AI assistant that explains its reasoning. You'll contribute to a live product and work with an established codebase used by real users.\n\n**What you'll do**\n------------------\n\n* Work on AI features: the assistant, tool integrations and prompt and agent workflows\n* Help build and improve data pipelines (e.g. ocean and weather data) and internal APIs\n* Contribute to our web platform (Laravel / MySQL) and Python services\n* Take ownership of development tasks, write tests and participate in code reviews\n* Try out new models and AI developer tools and report what works\n\n**Who we're looking for**\n-------------------------\n\n* Based in Berlin, or able to join us on-site regularly\n* Studying, or recently graduated in, computer science, data science or similar, or a strong self-taught developer\n* Experience with Javascript and PHP, Git, LLM APIs and MCPs\n* You use AI coding tools and know when not to trust them\n* Good communication skills in English (German is an advantage)\n* First-hand diving experience is required\n\n**Plus**\n--------\n\n* Diving certifications from any training agency are highly valued; no specific agency or certification level is required.\n\n**What we offer**\n-----------------\n\n* Guidance: hands-on mentoring from the founder (25+ years in tech, from developer to engineering leader) and regular code reviews\n* Tools: access to AI coding assistants, the development environment and the product tooling we use\n* The opportunity to contribute code to a live AI-powered product\n* A clear look at how an early-stage tech startup is built\n* An opportunity to grow with us. As Millibar develops, we hope to create developer positions for people who've shown what they can do\n* Flexible hours, a hybrid setup, and an internship certificate and reference\n\n**Format**\n----------\n\nVoluntary internship (freiwilliges Praktikum) of up to 3 months. Unpaid. If your studies require a mandatory internship (Pflichtpraktikum), you're welcome to apply too.\n\nMillibar is an equal opportunity employer. We welcome applications from everyone, regardless of gender, age, origin, religion, disability, sexual orientation or background. Diving should be open to everyone, and so should our team.\n\nSend us your GitHub or a project you're proud of, and, if you dive, tell us where you've been diving.",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai, data scien, llm, python",
+    "skills asked: python, llm, sql, git"
+   ],
+   "flags": [
+    "unpaid"
+   ],
+   "key": "45c315978ecb8968"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Praktikum Prozessoptimierung (m/w/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209317",
+   "posted": "2026-12-13",
+   "description": "Du lernst die Abläufe in unseren Praxen kennen und beobachtest wiederkehrende Arbeit gemeinsam mit dem Team. Du entwickelst Ideen zur Prozessoptimierung, testest sie im Arbeitsalltag und hältst fest, was funktioniert. Dabei übernimmst du eigene Aufgaben und kannst dich etwa mit Terminplanung oder Abläufen zwischen den Standorten beschäftigen.",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: optimi"
+   ],
+   "flags": [],
+   "key": "9960c871eb6680c3"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) für Programmiertätigkeiten in der Produktion",
+   "company": "Siemens",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.siemens.com/externaljobs/JobDetail/531663?source=Indeed",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.1,
+   "raw_score": 1.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig",
+    "AI/data: ki, optimi",
+    "reputable employer",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "fd5e4e5936141536"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent (m/w/d) Internationale Kooperationen mit Fokus MENA Region",
+   "company": "Energiewende, Klimaschutz, Forschung, Entwicklung",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209337",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, erneuerbar"
+   ],
+   "flags": [],
+   "key": "b44e6cd159b84929"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Technische Qualitätskontrolle",
+   "company": "Siemens",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.siemens.com/externaljobs/JobDetail/531662?source=Indeed",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "c0de280935ec38df"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Quality Control",
+   "company": "Siemens",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.siemens.com/externaljobs/JobDetail/531666?source=Indeed",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "604c4710955f3b26"
+  },
+  {
+   "source": "Linkedin",
+   "title": "GTM Operator (internship)",
+   "company": "Consultport",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499974047",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, artificial intelligence, data scien, data analy"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "372cc4d74702c7a5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Venture Development Intern",
+   "company": "Consultport",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499958565",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "1f5b548b0f7c7ddf"
+  },
+  {
+   "source": "Indeed",
+   "title": "Connector Intern",
+   "company": "The Social Hub",
+   "location": "Berlin, BE, Germany",
+   "url": "https://grnh.se/yr364mm2teu",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "4379846e058a2994"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in (m/w/d) Public Sector Beratung",
+   "company": "Ramboll",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000166946893-werkstudent-in-m-w-d-public-sector-beratung",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig",
+    "AI/data: ki, generative"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "ccdcf34c5312b0e6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Transformation Office (m/w/d)",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4466213137",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.2,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "4b57b72b390c563c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Finance & Operations Intern",
+   "company": "Consultport",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499961518",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d51e504b6c34daca"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Brand Management - Praktikum",
+   "company": "mammaly | B Corp",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499975505",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "332aea16725b0650"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder’s Associate Intern (m/f/d) – 6 Months, Berlin",
+   "company": "NORITUAL LAB",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491323011",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "09ecbac36e3f61bb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Value Delivery Intern - Automations",
+   "company": "GeneralMind",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499983027",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d7373f557727624b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Bereich Government Affairs (all genders)",
+   "company": "AbbVie",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4440687331",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "8c394d5ac4995419"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant \"Politik\" - Berliner Zeitung (w/m/d)",
+   "company": "Berliner Verlag",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499997453",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "0c1051873768a71a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "NIO House Specialist Intern- Berlin",
+   "company": "NIO",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500967055",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "2f55f99dbd9caba1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Promotion Coordination (all genders) – Universal Music Domestic – Universal Music GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499982030",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "70818c575c8d78b1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "JD Young E-commerce Business Development (Account Manager) Internship",
+   "company": "JD.COM",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4440205773",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "33b2da809f578e9c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Founder's Associate (m/w/d) - neues Produkt",
+   "company": "CHECK24",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4441600277",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "2fb26c81ea47fc9e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Logopädie in Berlin-Spandau gesucht",
+   "company": "Palabra Praxisgruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499973187",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "788ea6e805fa8657"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Internship Digital Marketing - Design Hotels",
+   "company": "Design Hotels",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4475960840",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, design)"
+   ],
+   "key": "e87f3bb00e1c2488"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum für Projektarbeit Krisenmanagement (w/m/d)",
+   "company": "GASAG Gruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4433827347",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "c83bb6754993cad8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Accounting (all genders)",
+   "company": "asgoodasnew",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499995033",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (accounting)",
+    "working student (part-time) role"
+   ],
+   "key": "b05b393a153764db"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Corporate Communications (m/w/d)",
+   "company": "Scout24 SE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501944076",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (communications)",
+    "working student (part-time) role"
+   ],
+   "key": "8ac35fbf03c6df07"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Rezeption (m/w/d)",
+   "company": "newsoul",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499999168",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "9a3acbd521c38016"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d) - Jobbird.com",
+   "company": "Jobster",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500988908",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "745761a1190996d8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Operations Analyst (m/w/d)",
+   "company": "getmomo",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499973157",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "18be557baca88a4d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in",
+   "company": "Wunderkidz GmbH",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/3200262694",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "eb3238a1e51e6cb1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent S/4 HANA Product Costing & Digital Documentation (m/w/d)",
+   "company": "BSH Home Appliances Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500997020",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c3dae245b0629712"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student, Export Control/ International Trade Compliance (m/f/d)",
+   "company": "Planet",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493630900",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "93412bddf2795acf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent / Pflichtpraktikum Finance & Controlling (m/w/d)",
+   "company": "THE VERSE Ventures",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499592992",
+   "posted": "2026-12-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (controlling)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "1588517cbf93b8f0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Teamassistenz Project Management Office (m/w/d)",
+   "company": "Diebold Nixdorf",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4491952449",
+   "posted": "2026-12-12",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "697d1d82bcd61f11"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Projektmanagement – Berlin",
+   "company": "Stadler",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500161893",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "3ac254c8a034ba48"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
+   "company": "AUTO1 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499172941",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0ecb04b335183512"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Supply Chain (m/f/d)",
+   "company": "PROJECT EADEN",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4475784873",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, climate, sustainab"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "061734671d89188d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Office Management (w/m/d)",
+   "company": "Hirschen Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4499198140",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (office management)",
+    "working student (part-time) role"
+   ],
+   "key": "8a546fb0e767aa9c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Office & Location Management (m/w/d/x)",
+   "company": "Mercedes-Benz Tech Innovation",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500181188",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a4fef00e0686df1f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin im Verkauf",
+   "company": "Hunkemöller",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500435436",
+   "posted": "2026-12-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "29d4cfea80d0fc5f"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) im Vertrieb gesucht!",
+   "company": "GNIW Gesellschaft für Nachhaltige Immobilienwirtschaft mbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=195af89bfea00185",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "off-target function (vertrieb)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "ca8df344cc9d876d"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent*In Office Management",
+   "company": "Immobilien",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209354",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (office management)",
+    "working student (part-time) role"
+   ],
+   "key": "1e02a26cdd8dc8df"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische*r Mitarbeiter*in (m/w/d) für den Arbeitsbereich VERA-8 Englisch Sekundarstufe I",
+   "company": "Bildung und Forschung",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209344",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "673942e61b0646fa"
+  }
+ ]
+}
