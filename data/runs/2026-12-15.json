@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T07:46:32+01:00",
+ "hours_old": 72,
+ "counts": {
+  "raw": 1115,
+  "kept": 302,
+  "merged": 244,
+  "new": 9
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 19,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 13,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 39,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 224,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 110,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 354,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 164,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Praktikum - Schwerpunkt Operations (m/w/d) ab März 2027",
+   "company": "Novosafe GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500306737",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [],
+   "key": "223c935756870c84"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern (m/w/d), B2B & Venture Development",
+   "company": "Bling",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500348319",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "a1b985586bc18e44"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder Associate Intern",
+   "company": "lucid®",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500341816",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "e6f1d61476ce914d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern - Go-to-market & Growth",
+   "company": "Centinel Analytica",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500318122",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "19e2889cc1e56e14"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent in der Rechtsabteilung (w/m/d)",
+   "company": "VDI/VDE Innovation + Technik GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502290708",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "8e73ab3ad1d48c5c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student – Workplace Experience Coordinator (f/m/x)",
+   "company": "Arbio",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501402550",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "4ef553aba881d284"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Content & Brand (m/w/d)",
+   "company": "Arvana",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500351176",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (content)",
+    "working student (part-time) role"
+   ],
+   "key": "4ca9b790b65c23fa"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Category Mgmt. (f/m/d)",
+   "company": "eBay",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4500349456",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "5f505eb5b0fe0f48"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikant*in im Projekt Power4Just Transition",
+   "company": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.giz.de/index.php?ac=jobad&id=79865",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft, klima"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "6c8513f47b26cc03"
+  }
+ ]
+}
