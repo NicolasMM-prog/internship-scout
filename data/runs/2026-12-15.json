@@ -6,7 +6,8 @@
   "raw": 1115,
   "kept": 302,
   "merged": 244,
-  "new": 9
+  "new": 11,
+  "web_search_added": 2
  },
  "health": [
   {
@@ -194,9 +195,61 @@
    "ok": true,
    "count": 6,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 2,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "Forward Deployed AI Engineer Intern",
+   "company": "Juna AI",
+   "location": "Berlin",
+   "url": "https://juna-ai.jobs.personio.de/job/2086814",
+   "posted": "",
+   "description": "Juna AI uses AI-enabled autonomous agents to decarbonize and optimize heavy industry. Its control system learns from sensor data to control complex processes in real time in chemical, steel, paper, cement and textile industries. Intern / Student, full-time. Tasks: support customer-facing AI deployments, build large-scale AI workflows, rapid prototyping, work with customers, collaborate with engineers, researchers and product leads. Requirements: BSc, MSc or PhD in computer science, mathematics, physics or a related field; solid grasp of machine learning and Python; fast-learning, team-oriented attitude. Bonus: PyTorch, TensorFlow or scikit-learn; familiarity with time series data or control systems. No German requirement stated.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 7.2,
+   "raw_score": 9.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "skills asked: python, pytorch, tensorflow, time series"
+   ],
+   "flags": [],
+   "key": "9a759d2ae9b24d83"
+  },
+  {
+   "source": "Web search",
+   "title": "Working Student AI Full Stack Engineer (m/f/d)",
+   "company": "Merantix Momentum",
+   "location": "Berlin",
+   "url": "https://merantix-momentum.jobs.personio.de/job/2633368",
+   "posted": "",
+   "description": "Merantix Momentum, Berlin. Part-time, Intern / Student, 20 hours/week flexible around your study schedule. Working student building AI full stack applications. Fluent English required; German proficiency is a plus.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "366eefc56943bb68"
+  },
   {
    "source": "Linkedin",
    "title": "Founders Associate Praktikum - Schwerpunkt Operations (m/w/d) ab März 2027",

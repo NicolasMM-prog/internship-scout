@@ -96,6 +96,9 @@ companies:
   - {name: "Entrix", kind: personio, slug: "entrix", tier: watch}            
   - {name: "Helsing", kind: greenhouse, slug: "helsing", tier: watch}        
   - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      
+  - {name: "Juna AI", kind: personio, slug: "juna-ai", tier: priority}       # AI agents for industrial decarbonisation
+  - {name: "Merantix Momentum", kind: personio, slug: "merantix-momentum", tier: watch}
+  - {name: "Agora Think Tanks", kind: personio, slug: "agora-thinktanks", tier: watch}  # Agora Energiewende/Industry, energy policy
 
 # ---------------------------------------------------------------------------
 # Filtering and scoring
@@ -174,7 +177,7 @@ engineering_only_title_terms: ['planung', 'planer', 'projektkoordination', 'proj
 # Energy roles at AI companies are his differentiator (AI x energy). Detected by company name or by how the company describes itself.
 ai_companies: ["Helsing", "Aleph Alpha", "Mistral", "DeepL", "Merantix", "Parloa", "ML6", "OpenAI", "Anthropic", "Google",
                "DeepMind", "NVIDIA", "Hugging Face", "Black Forest Labs", "ElevenLabs", "Langdock", "n8n", "BCG X",
-               "QuantumBlack", "Celonis", "Palantir", "appliedAI", "Cognigy", "Amperecloud"]
+               "QuantumBlack", "Celonis", "Palantir", "appliedAI", "Cognigy", "Amperecloud", "Juna AI"]
 ai_company_description_terms: ['ai startup', 'ai company', 'ai-native', 'ai native', 'ai-first', 'ai first', 'ki-startup',
                                'ki-unternehmen', 'ai-powered platform', 'ai platform', 'machine learning platform',
                                'stealth ai', 'ai venture']
