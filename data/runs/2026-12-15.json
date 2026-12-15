@@ -1,24 +1,24 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T07:50:14+01:00",
+ "generated_at": "2026-12-15T21:54:24+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1137,
-  "kept": 320,
-  "merged": 258,
-  "new": 17
+  "raw": 1250,
+  "kept": 407,
+  "merged": 278,
+  "new": 67
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 3,
+   "count": 34,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 11,
+   "count": 32,
    "error": ""
   },
   {
@@ -30,13 +30,13 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 6,
+   "count": 40,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 32,
+   "count": 12,
    "error": ""
   },
   {
@@ -48,43 +48,43 @@
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 1,
+   "count": 7,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 11,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 1,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 21,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 39,
+   "count": 42,
    "error": ""
   },
   {
@@ -108,19 +108,19 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 224,
+   "count": 247,
    "error": ""
   },
   {
    "source": "Fraunhofer (career site)",
    "ok": true,
-   "count": 14,
+   "count": 11,
    "error": ""
   },
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 110,
+   "count": 109,
    "error": ""
   },
   {
@@ -138,7 +138,7 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 354,
+   "count": 345,
    "error": ""
   },
   {
@@ -186,7 +186,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 164,
+   "count": 159,
    "error": ""
   },
   {
@@ -216,6 +216,35 @@
  ],
  "new": [
   {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) AI Agent & Workflow Builder in Sustainability",
+   "company": "Omterra",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501464923",
+   "posted": "2026-12-15",
+   "description": "**Standort:**\nERL S SP 9\n  \n  \n**Art der Anstellung:**\nFixed Term / Part-time\n  \n  \n**Momentaufnahme von deinem Tag**\nAls Werkstudent im Bereich Sustainability unterstützt du das Corporate Sustainability Team von Omterra dabei, den Einsatz von Künstlicher Intelligenz voranzutreiben und Prozesse im Bereich Strategie und Nachhaltigkeit effizienter zu gestalten. Dabei wirkst du an der Entwicklung von KI-gestützten Workflows, der Automatisierung von Prozessen sowie der Integration digitaler Systeme mit. Durch die Optimierung von Daten- und Informationsflüssen leistest du einen wichtigen Beitrag zur Erreichung der Nachhaltigkeitsziele des Unternehmens und arbeitest eng mit internationalen Kolleginnen und Kollegen zusammen.\n  \n  \n**Wie du etwas bewirken kannst**\n\n* Entwicklung, Testung und Implementierung von KI-Agenten sowie End-to-End-Workflows zur Automatisierung von Geschäftsprozessen\n* Übersetzung fachlicher Anforderungen in KI-basierte Lösungen unter Einsatz von Large Language Models (LLMs), Automatisierungsplattformen und APIs\n* Kontinuierliche Optimierung, Skalierung und Integration bestehender KI-Lösungen in operative Arbeitsabläufe\n* Identifikation und Umsetzung von Automatisierungspotenzialen sowie Anbindung von KI-Lösungen an Unternehmens- und Datenplattformen (z. B. Workiva, Snowflake)\n* Unterstützung bei Implementierung, Dokumentation und Übergabe KI-gestützter Prozesse in den operativen Betrieb\n* Wissensvermittlung zu KI-Technologien, Durchführung praxisnaher Schulungen sowie Förderung der KI-Kompetenz und Identifikation neuer Anwendungsmöglichkeiten im Nachhaltigkeitsumfeld\n\n**Was du mitbringst**\n\n* Derzeitiges Bachelor- oder Masterstudium in Informatik, Künstlicher Intelligenz, Data Science, Wirtschaftsinformatik oder einer vergleichbaren technischen Fachrichtung\n* Praktische Erfahrungen in der Entwicklung von KI-Agenten, automatisierten Prozessen oder KI-gestützten End-to-End-Workflows, z. B. durch Praktika, Studienprojekte oder private Projekte\n* Verhandlungssichere Deutsch- und Englischkenntnisse in Wort und Schrift\n* Kenntnisse im Umgang mit KI-Technologien, Large Language Models (z. B. ChatGPT, Claude), Prompt Engineering sowie Workflow-Automatisierungsplattformen (z. B. n8n, Make, Power Automate)\n* Erfahrung mit API-Integrationen, Systemanbindungen, Datenplattformen (z. B. Snowflake, Workiva) sowie im Testen und Optimieren digitaler Lösungen\n* Ausgeprägte Analyse- und Problemlösungskompetenz, hohe Eigeninitiative sowie Interesse an Nachhaltigkeit, ESG-Themen und datengetriebenen Unternehmensprozessen\n\nWir bitten dich, deiner Bewerbung nach Möglichkeit ein aktuelles Zeugnis beizufügen.\n  \n  \n**Über das Team**\nUnsere Zentralfunktionen stellen erstklassige Dienstleistungen und Lösungen unter anderem in den Bereichen IT, Personalwesen, Finanzen, Immobilien, Strategie & Technologie zur Verfügung und unterstützen damit aktiv das Geschäft.\n  \n  \n**Wer ist Omterra?**\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n  \n  \nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n  \n  \nHier erfährst du, wie du bei Omterra etwas bewirken kannst\n**:**\nhttps://www.omterra.com/employeevideo\n  \n  \n**Unser Engagement für Vielfalt**\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns le",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 8.2,
+   "raw_score": 12.0,
+   "tier": "top",
+   "reasons": [
+    "energy: sustainab",
+    "AI/data: ai",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: llms"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "54ffeb3e23cc14af"
+  },
+  {
    "source": "Web search",
    "title": "Forward Deployed AI Engineer Intern",
    "company": "Juna AI",
@@ -236,6 +265,79 @@
    ],
    "flags": [],
    "key": "9a759d2ae9b24d83"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Low Code Engineering Intern (f/m/x)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502648887",
+   "posted": "2026-12-15",
+   "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy - from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One+, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market.\n  \n  \nAre you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy.\n  \n  \n**What You’ll Do**\n\n* Build & Ship Front-Ends: Contribute to the design and development of intuitive front-end applications for our sales team using low-code tools.\n* Architect Automations: Identify manual bottlenecks and build scalable automated workflows by blending low-code platforms (Airtable, Make.com) with custom scripts and AI-assisted development (Cursor, VS Code).\n* CRM & Database Engineering: Co-develop our customized internal CRM architecture using Airtable and Supabase. You will build integrations and design seamless data interfaces with external systems like Salesforce and Pipedrive.\n* Data Pipeline Management: Transform, route, and manage data flows across our stack to ensure clean inputs, optimized performance, and simplified downstream analytics.\n* QA & Troubleshooting: Take ownership of the operational stability of your builds by conducting comprehensive functional testing and debugging issues during live operations.\n\n**What You’ll Bring**\n\n* Hybrid Mindset: You know your way around standard development environments (JavaScript, React, SQL) but are just as excited to use Airtable, Supabase, or Make.com if it gets the job done faster and better.\n* System-Level Thinking: You don't just write scripts; you understand how APIs, webhooks, and databases talk to each other to create efficient process loops.\n* Problem-Solving Energy: A hands-on mentality with a strong desire to troubleshoot, optimize, and build scalable internal products.\n\nAre you interested even if you don't meet all the requirements? Apply anyway! We look forward to discovering your potential - regardless of whether your experience meets every single requirement. ☀️\n  \n  \n**What We Offer**\n\n* Work at Germany's first green unicorn - Play an active role in shaping the solar energy transition.\n* The sun shines all over the world - At Enpal, you'll work with a highly motivated, diverse team of over 65 nationalities.\n* The ideal setup for your focus - We are convinced that excellent results are achieved when the conditions are right. That's why we rely on a hybrid working concept that gives you the freedom to always work in the way that best suits your tasks.\n* Grown-up business & startup spirit - In our modern office in Berlin-Friedrichshain, you'll find everything your heart desires, from height-adjustable desks and table tennis to stocked beverage fridges and barista coffee.\n* Your kick-start at Enpal - Onboarding day with a welcome bag, buddy program, and a team that really supports you.\n* Stay up to date & help shape the future - Transparent all-hands meetings, short decision-making processes, and an open feedback culture - without mistakes, there is no progress.\n* The energy transition can only be achieved together - At Enpal, you can expect legendary team spirit and unforgettable team events.\n* Make your home smart – Sustainability starts at your doorstep. As part of our team, you’ll benefit from a permanent 25% discount on the entire Bosch Smart Home product range – for an even more efficient and connected home.\n* Your extra boost - 20 vacation days + one additional day off on Christmas Eve and New Year's Eve, discounted membership at Wellhub, and corporate benefits. Everything you need to help you achieve a good wo",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.1,
+   "raw_score": 8.7,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, electricity, solar, battery",
+    "AI/data: ai, optimi, analytics",
+    "energy x AI crossover",
+    "energy role at an AI company",
+    "reputable employer",
+    "skills asked: sql, energy market"
+   ],
+   "flags": [],
+   "key": "e5ebba5e8eadf1a7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Data Science & AI",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500741666",
+   "posted": "2026-12-15",
+   "description": "Beratung? Ja, aber anders! Unsere Kultur macht den Unterschied! Als unabhängige, internationale Managementberatung begegnen wir täglich spannenden Aufgaben und Kunden. Durch individuelle Stärken und Talente sowie umfassende Expertise wachsen wir über uns hinaus. Wir nehmen Herausforderungen an – als Team auf Augenhöhe. Freundschaftlich und mit Humor. Successfully together! That's Horváth.\n  \n  \n**Deine Perspektiven bei uns**\n\n* **Praktikum. Weiter gedacht.**\n  Du bist nicht nur Teil unseres Teams, sondern startest auch direkt inhaltlich in unseren anspruchsvollen Entwicklungs- und Beratungsprojekten rund um Predictive Analytics, Optimization Analytics, Machine Learning oder Artificial Intelligence. Du unterstützt uns mit deinem Talent und leistest von Anfang an einen wertvollen Beitrag, ob beim Kunden, im Office oder flexibel von zu Hause.\n* **Wachstum erleben. Jeden Tag.**\n  Du willst wachsen. Wir fördern deine individuelle Entwicklung durch Mentoring und offenes Feedback. Mit unserer Initiative Students@Horváth bieten wir dir zudem einen regelmäßigen, bereichsübergreifenden Austausch und ein Netzwerk – ob virtuell oder persönlich. Bei uns wirst du gehört, denn wir schätzen deine frischen Ideen und neuen Perspektiven und freuen uns auf deinen Input.\n* **Karrierestart. Einfach gemacht.**\n  Ein herausragend absolviertes Praktikum bei uns öffnet dir die Tür für einen potenziellen Einstieg oder alternativ für die Aufnahme in den Horváth Student Club. Übrigens: Viele unserer langjährigen Kolleginnen und Kollegen haben ihre Karriere ebenfalls als Studierende bei uns begonnen. Warum nicht auch du?\n\n**Dein Beitrag zu unserem Team**\n\n* **Hallo Teamplayer.**\n  Du möchtest lernen, Erfahrungen sammeln und deine Expertise erweitern. Freundschaftliche Zusammenarbeit und der gemeinsame Spaß an der Herausforderung sind dir genauso wichtig wie uns. Last but not least: Wir haben Humor – du auch?\n* **Deine Fachexpertise.**\n  Du hast Lust, direkt loszulegen und mit uns täglich dein Bestes zu geben. Gleichzeitig bringst du idealerweise bereits erste praktische Einblicke in Bereichen wie GenAI, LLM, Predictive Analytics, Machine Learning, Operations Research, Customer Analytics, Ensemble Learning Methoden oder Deep Learning mit. Beste Voraussetzungen, um direkt bei uns durchzustarten.\n* **Deine Kompetenzen.**\n  Du denkst sowohl analytisch, konzeptionell als auch kreativ und bringst eine schnelle Auffassungsgabe sowie eine hohe Motivation zu gestalten und Lösungen zu finden mit. Du kommunizierst sicher in Deutsch und Englisch und beherrscht den Umgang mit gängigen Office-Programmen (Excel, Word, PowerPoint) sowie den Programmiersprachen R oder Python.\n* **Dein akademischer Hintergrund.**\n  Mit deinem Studium in Statistik, Mathematik, Informatik oder Wirtschaftswissenschaften mit quantitativem Schwerpunkt verfügst du über fundiertes Fachwissen, das dein Profil ideal ergänzt. Du hast bereits erste praktische Erfahrungen in Data Science gesammelt, bringst eine ausgeprägte Affinität für Technologien mit und stehst für einen Zeitraum von mindestens drei Monaten zur Verfügung.\n\nUnsere Benefits :\n  \n  \nFlexibel arbeiten. Nachhaltig erfolgreich.\n  \n  \nMit unseren Kunden gestalten wir die Welt von morgen. Der Anspruch an unsere Arbeit ist hoch – keine Frage. Wir bieten dir ideale Rahmenbedingungen, um jeden Tag dein Bestes zu geben. Dazu zählt eine moderne agile Arbeitsumgebung in unseren Offices ebenso wie Remote Work, Homeoffice und – je nach Tätigkeit – On-Site beim Kunden.\n  \n  \nHorváth Spirit. Nicht nur fachlich ein Team.\n  \n  \nUnser Zusammenhalt ist einzigartig. Als Team treffen wir uns bei vielen Gelegenheiten. Sommer- und Weihnachtsfeste, Get-together an unseren Standorten, Studierendenmeetings oder Networking Events: Wir tauschen uns aus, feiern miteinander, lernen voneinander und sind nicht nur fachlich ein super Team.\n  \n  \nPersönlich wachsen. Zukunft gestalten.\n  \n  \nBei uns findest du alles, um nie stillzustehen! Egal, ob regelmäßiges Networkin",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai, data scien",
+    "skills asked: python, llm, optimization"
+   ],
+   "flags": [],
+   "key": "4c3a73391e6373c7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Venture Engineering Intern (f/m/x)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502667160",
+   "posted": "2026-12-15",
+   "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy - from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One+, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market.\n  \n  \nAre you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy.\n  \n  \n**What You’ll Do**\n\n* Feature Ownership: Take full responsibility for the end-to-end development of new features, from frontend components to backend logic.\n* Frontend Development: Build responsive, high-performance user interfaces using React.js. You will implement complex state management and ensure seamless UI/UX.\n* Backend & Database: Architect and manage data models within Supabase (PostgreSQL). You will write Row Level Security (RLS) policies, manage Authentication flows, and leverage Supabase Edge Functions.\n* API Integration: Connect the frontend with various third-party APIs and internal services to ensure data consistency and real-time updates.\n* Performance Optimization: Profile and optimize frontend rendering and database queries to ensure a snappy user experience.\n* Code Quality: Participate in peer code reviews, write clean and maintainable TypeScript, and maintain technical documentation.\n* Venture Tech: Work directly with the Leadership and Tech Lead to iterate on the product architecture in an agile, sprint-based environment.\n\n**What You’ll Bring**\n\n* Education: You are pursuing a degree in Computer Science, Software Engineering, Informatic or a technical field.\n* Core Tech Stack: You have a strong command of React and JavaScript/Typescript (ES6+).\n* Backend Knowledge: You understand Relational Databases (PostgreSQL). You know how to design schemas, handle joins, and understand the fundamentals of BaaS (Backend-as-a-Service) via Supabase or similar tools.\n* Technical Depth: You understand the \"why\" behind the code. Concepts like asynchronous programming, hooks, state lifting, and the request-response cycle.\n* Problem Solver: You have a \"builder\" mindset. You don't just follow instructions; you research solutions and implement the most efficient technical path.\n* Tools: Familiarity with Git/GitHub workflows is essential. Experience with Tailwind CSS, React Query, or Next.js is a plus.\n* Communication: You can articulate technical trade-offs and explain complex logic to both technical and non-technical team members.\n* Mentality: High standards for code quality and a proactive drive to squash bugs and optimize performance.\n\n**What We Offer**\n\n* Work at Germany's first green unicorn - Play an active role in shaping the solar energy transition.\n* The sun shines all over the world - At Enpal, you'll work with a highly motivated, diverse team of over 65 nationalities.\n* The ideal setup for your focus - We are convinced that excellent results are achieved when the conditions are right. That's why we rely on a hybrid working concept that gives you the freedom to always work in the way that best suits your tasks.\n* Grown-up business & startup spirit - In our modern office in Berlin-Friedrichshain, you'll find everything your heart desires, from height-adjustable desks and table tennis to stocked beverage fridges and barista coffee.\n* Your kick-start at Enpal - Onboarding day with a welcome bag, buddy program, and a team that really supports you.\n* Stay up to date & help shape the future - Transparent all-hands meetings, short decision-making processes, and an open feedback culture - without mistakes, there is no progress.\n* The energy transition can only be achieved together - At Enpal, y",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.7,
+   "raw_score": 7.7,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, electricity, solar, battery",
+    "AI/data: ai, optimi",
+    "energy role at an AI company",
+    "reputable employer",
+    "skills asked: optimization, sql, git, energy market"
+   ],
+   "flags": [],
+   "key": "7801d15e6dd06b1b"
   },
   {
    "source": "Web search",
@@ -263,6 +365,335 @@
   },
   {
    "source": "Linkedin",
+   "title": "Praktikum AI Business Innovation & Growth",
+   "company": "Deutsche Telekom",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500727419",
+   "posted": "2026-12-15",
+   "description": "**Praktikum bei der Telekom**\nDu willst die gelernte Theorie in die Praxis umsetzen und die digitale Welt von morgen schon heute erleben und mitgestalten? Dann bist du bei uns richtig! Kaffee kochen und kopieren können wir selbst; Wir suchen Praktikanten wie du, die täglich mit Teamgeist sowie Innovations- und Leistungsbereitschaft den Ausbau der vernetzten Welt voranbringen wollen!\n  \n  \n**T-Systems International GmbH**\nBei T-Systems bieten wir unseren Geschäftskunden die richtigen Systemlösungen für ihr digitales Business. Mit unserem Portfolio stellen wir sicher, dass digitale Transformation Komplexität reduziert, Kosten einspart und die alltägliche Arbeit erleichtert. Unsere Schwerpunkte sind Konnektivität, Digital, Cloud & Infrastruktur sowie Sicherheit - Let's power higher performance!\n  \n  \n**Über die Position**\nAls\n**Praktikant AI Business Innovation & Growth**\ntauchst du tief in die Schnittstelle von Künstlicher Intelligenz, Strategie und Geschäftsentwicklung ein. In dieser Rolle unterstützt du unser Team dabei, innovative KI-Anwendungsfälle zu identifizieren, strategische Markt- und Trendanalysen durchzuführen und neue Wachstumschancen zu erschließen.\n  \n  \n**Deine Kernaufgaben**\nOb Pflicht- Oder Freiwilliges Praktikum – Als Praktikant (m/w/d) Profitierst Du In Jedem Fall Von Einer Attraktiven Vergütung Und Unterstützt Das Team Ab Dem 01.02.2027 Bei Folgenden Verantwortungsvollen Aufgaben\n  \n  \n\n* Markt- & Trendforschung: Durchführung fundierter Analysen aktueller Entwicklungen im Bereich Künstliche Intelligenz und Ableitung relevanter Marktchancen\n* KI-Use-Case-Entwicklung: Mitarbeit bei der Konzeption, Validierung und Ausarbeitung innovativer KI-Geschäftsmodelle und Anwendungsszenarien, sowie Unterstützung bei Business Cases, Konzepten und Go-to-Market-Strategien\n* Zusammenarbeit in internationalen, interdisziplinären Teams und agilen Arbeitsprozessen\n* Strategische Unterstützung: Erstellung von Entscheidungsvorlagen, Präsentationen und Marktübersichten für strategische Initiativen\n* Projektmanagement-Basics: Unterstützung bei der operativen Steuerung von Innovationsprojekten und Sicherstellung einer reibungslosen Umsetzung\n* Stakeholder-Kommunikation: Enge Zusammenarbeit und kontinuierlicher Austausch mit internen Teams und Schnittstellenpartnern\n\n**Das bringst du mit**\nDu Studierst Idealerweise Wirtschaftswissenschaften, Einen Vergleichbaren Studiengang Oder Befindest Dich Im Gap Year. Zudem Verfügst Du Über Folgende Kenntnisse Und Fähigkeiten\n  \n  \n\n* Markt- & Trendforschung: Ausgeprägte Neugier und die Fähigkeit, neue Markttrends sowie innovative Technologien strukturiert zu analysieren\n* Entwicklung von KI-Use-Cases: Großes Interesse an Künstlicher Intelligenz und erste Ideen, wie KI-Anwendungen echten Mehrwert im Business schaffen\n* Strategisches Denken: Schnelle Auffassungsgabe und ein konzeptioneller Blick für unternehmerische Zusammenhänge und Potenziale\n* Stakeholder-Kommunikation: Überzeugende Kommunikationsstärke sowie Freude am Austausch mit unterschiedlichen Ansprechpartnern auf Deutsch und Englisch\n* Grundlagen des Projektmanagements: Eine gut organisierte, eigenverantwortliche Arbeitsweise und Zuverlässigkeit bei der Begleitung von Projektschritten\n\n**Das Bringst Du Idealerweise Mit**\n\n* Erste praktische Berührungspunkte mit Generative AI-Tools (z. B. ChatGPT, Claude) oder Prompt Engineering\n* Grundlegendes Verständnis von agilen Arbeitsweisen wie Scrum oder Kanban\n* Erste Erfahrung in Design Thinking oder Methoden der Geschäftsmodellinnovation\n* Vorkenntnisse durch vorherige Praktika oder Werkstudententätigkeiten im Beratungs-, Startup- oder Tech-Umfeld\n\n**Was wir bieten**\n\n* Praxisnahe Innovation: Arbeite an vorderster Front zukunftsweisender KI-Projekte und gestalte reale Use Cases aktiv mit\n* Steile Lernkurve & Mentoring: Persönliche Betreuung und regelmäßiges Feedback durch erfahrene Strategie- und KI-Expert:innen\n* Flexibles Arbeiten: Moderne Hybrid-Work-Modelle und flexible Arbeitszeiten, die",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "822f86c3aa30c4a4"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum AI Business Innovation & Growth",
+   "company": "T-Mobile",
+   "location": "Berlin, BE, Germany",
+   "url": "https://careers.telekom.com/en/jobs/praktikum-ai-business-innovation-growth-788637",
+   "posted": "2026-12-15",
+   "description": "Job ID: 788637\n\nPraktikum AI Business Innovation & Growth\n\nBerlin\n\nStudent internship\n\nT-Systems International GmbH\n\n  \n\n**Internship at Telekom**\n\n  \n\nDo you want to put the theory you have learned into practice and experience and help shape the digital world of tomorrow today? Then you've come to the right place! We can make and copy coffee ourselves; we are looking for interns like you who want to advance the connected world every day with team spirit, a willingness to innovate and perform!\n\n  \n  \n\n**T-Systems International GmbH**\n\n  \n\nAt T-Systems, we offer our business customers the right system solutions for their digital business. With our portfolio, we ensure that digital transformation reduces complexity, saves costs and makes everyday work easier. Our focus is on connectivity, digital, cloud & infrastructure as well as security - Let's power higher performance!\n\n  \n  \n\n**About the position**\n\n  \n\nAs an **AI Business Innovation & Growth intern**, you dive deep into the interface of artificial intelligence, strategy and business development. In this role, you will support our team in identifying innovative AI use cases, carrying out strategic market and trend analyses, and opening up new growth opportunities.\n\n  \n\n**Your core tasks**\n\n  \n\nWhether it's a mandatory or voluntary internship — As an intern (m/f/d), you will definitely benefit from attractive remuneration and will support the team with the following responsible tasks from 01.02.2027:\n\n  \n  \n\n* **Market & trend research:** Carrying out well-founded analyses of current developments in the field of artificial intelligence and deriving relevant market opportunities\n* **AI use case development: Collaboration in the design, validation and development of innovative AI business models and application scenarios, as well as support with business cases, concepts and go-to-market** strategies\n* Cooperation in international, interdisciplinary teams and agile work processes\n* **Strategic support:** Preparation of decision templates, presentations and market overviews for strategic initiatives\n* **Project management basics:** Support in the operational management of innovation projects and ensuring smooth implementation\n* **Stakeholder communication:** Close cooperation and continuous exchange with internal teams and interface partners\n  \n\n  \n\n**That's what you bring**\n\n  \n\nIdeally, you are studying economics, a comparable degree program or are in a gap year. You also have the following knowledge and skills:\n\n  \n  \n\n* **Market & trend research:** Distinctive curiosity and the ability to analyse new market trends and innovative technologies in a structured way\n* **Development of AI use cases:** Great interest in artificial intelligence and initial ideas on how AI applications create real added value in business\n* **Strategic thinking:** Quick comprehension and a conceptual eye for entrepreneurial relationships and potential\n* **Stakeholder communication: convincing communication** skills and pleasure in exchanging ideas with different contacts in German and English\n* **Basics of project management:** A well-organized, independent way of working and reliability in accompanying project steps\n  \n\n  \n\n**This is what you should ideally bring with you:**\n\n  \n\n* First practical points of contact with Generative AI tools (e.g. ChatGPT, Claude) or Prompt Engineering\n* Basic understanding of agile working methods such as Scrum or Kanban\n* First experience in design thinking or methods of business model innovation\n* Previous experience from previous internships or working student jobs in a consulting, start-up or tech environment\n  \n\n  \n\n**What we offer**\n\n  \n\n* **Practice-oriented innovation:** Work at the forefront of future-oriented AI projects and actively contribute to designing real use cases\n* **Steep learning curve & mentoring:** personal support and regular feedback from experienced strategy and AI experts\n* **Flexible working:** modern hybrid work models and flexible working",
+   "job_type": "parttime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "d926a10557122b91"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Sustainable Finance",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500757044",
+   "posted": "2026-12-15",
+   "description": "Beratung? Ja, aber anders! Unsere Kultur macht den Unterschied! Als unabhängige, internationale Managementberatung begegnen wir täglich spannenden Aufgaben und Kunden. Durch individuelle Stärken und Talente sowie umfassende Expertise wachsen wir über uns hinaus. Wir nehmen Herausforderungen an – als Team auf Augenhöhe. Freundschaftlich und mit Humor. Successfully together! That's Horváth.\n  \n  \n**Deine Perspektiven bei uns**\n\n* **Mehr als nur ein Job.**\n  Du bist nicht nur Teil unseres Teams, sondern startest auch direkt inhaltlich in unseren anspruchsvollen Beratungsprojekten rund um das Themenfeld Sustainable Finance durch - von der strategischen Konzeption bis zur Umsetzung. Zusätzlich begleitest du unsere Kunden bei Fragestellungen zu Themen wie ESG-Performance-Management und unterstützt sie dabei, die ganzheitliche Transformation im Blick zu behalten. Mit deinem Talent leistest du von Anfang an einen wertvollen Beitrag, ob beim Kunden, im Office oder flexibel von zu Hause.\n* **Wachstum erleben. Jeden Tag.**\n  Du willst wachsen. Wir fördern deine individuelle Entwicklung durch Mentoring und offenes Feedback. Mit unserer Initiative Students@Horváth bieten wir dir zudem regelmäßigen bereichsübergreifenden Austausch und ein Netzwerk – ob virtuell oder persönlich. Bei uns wirst du gehört, denn wir schätzen deine frischen Ideen und neuen Perspektiven und freuen uns auf deinen Input.\n* **Karrierestart. Einfach gemacht.**\n  Ein herausragend absolviertes Praktikum bei uns öffnet dir die Tür für einen potenziellen Einstieg oder alternativ für die Aufnahme in den Horváth Student Club. Übrigens: Viele unserer langjährigen Kolleginnen und Kollegen haben ihre Karriere ebenfalls als Studierende bei uns begonnen. Warum nicht auch du?\n\n**Dein Beitrag zu unserem Team**\n\n* **Hallo Teamplayer.**\n  Du möchtest lernen, Erfahrungen sammeln und deine Expertise erweitern. Freundschaftliche Zusammenarbeit und der gemeinsame Spaß an der Herausforderung sind dir genauso wichtig wie uns. Last but not least: Wir haben Humor – du auch?\n* **Deine Kompetenzen.**\n  Du denkst sowohl analytisch, konzeptionell als auch kreativ und bringst eine schnelle Auffassungsgabe sowie eine hohe Motivation zu gestalten und Lösungen zu finden mit. Du kommunizierst sicher in Deutsch und Englisch, hast technische Affinität, u.a. zur Anwendung innovativer KI-Lösungen und beherrscht den Umgang mit gängigen Office-Programmen (Excel, Word, PowerPoint) und setzt selbstverständlich moderne KI-gestützte Produktivitätswerkzeuge als Teil des eigenen Arbeitsprozesses ein.\n* **Dein akademischer Hintergrund.**\n  Mit deinem Studium in Wirtschaftswissenschaften, Energie- und Umweltmanagement oder Wirtschaftsingenieurwesen verfügst du über ein fundiertes Fachwissen, das dein Profil ideal ergänzt. Darüber hinaus konntest du bereits erste praktische Erfahrungen im Bereich Sustainable Finance sammeln, bringst eine ausgeprägte Affinität für Nachhaltigkeit mit und stehst für mindestens drei Monate zur Verfügung.\n\nUnsere Benefits :\n  \n  \nFlexibel arbeiten. Nachhaltig erfolgreich.\n  \n  \nMit unseren Kunden gestalten wir die Welt von morgen. Der Anspruch an unsere Arbeit ist hoch – keine Frage. Wir bieten dir ideale Rahmenbedingungen, um jeden Tag dein Bestes zu geben. Dazu zählt eine moderne agile Arbeitsumgebung in unseren Offices ebenso wie Remote Work, Homeoffice und – je nach Tätigkeit – On-Site beim Kunden.\n  \n  \nHorváth Spirit. Nicht nur fachlich ein Team.\n  \n  \nUnser Zusammenhalt ist einzigartig. Als Team treffen wir uns bei vielen Gelegenheiten. Sommer- und Weihnachtsfeste, Get-together an unseren Standorten, Studierendenmeetings oder Networking Events: Wir tauschen uns aus, feiern miteinander, lernen voneinander und sind nicht nur fachlich ein super Team.\n  \n  \nPersönlich wachsen. Zukunft gestalten.\n  \n  \nBei uns findest du alles, um nie stillzustehen! Egal, ob regelmäßiges Networking, Mentoring, Feedback oder Seminare: Nutze das Praktikum oder die studentische Tätigkeit bei uns, um wir",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: sustainab",
+    "energy business role: finance, financ"
+   ],
+   "flags": [],
+   "key": "bef050179cd96805"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) im Bereich Consulting für Energie/TGA/Wärme",
+   "company": "inno2grid GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500732771",
+   "posted": "2026-12-15",
+   "description": "Das Leben in urbanen und ländlichen Regionen verändert sich. Auf unterschiedlichen Ebenen findet ein Strukturwandel statt, der auch das Bedürfnis einer nachhaltigen Mobilitäts- und Energieversorgung überall größer werden lässt. Unser Ziel ist es, durch innovative Energie- und Mobilitätskonzepte die Energie- und Verkehrswende mitzugestalten. Der Consulting-Bereich „Quartiere“ beschäftigt sich daher mit der Entwicklung von integrierten Energie- und Mobilitätslösungen in Wohn-, Gewerbe- und Mischquartieren im urbanen und peripheren Raum. Dabei begleiten wir unsere Kund\\*innen von der der Idee bis hin zum Betrieb.\n\n  \n\nWir verstehen unsere Werkstudierenden als gleichwertige Mitarbeitende und binden diese in die täglichen Arbeitsprozesse vollumfänglich ein. Wir bieten daher viel Freiraum zur eigenen Gestaltung und erwarten dafür ein selbstständiges und teamorientiertes Engagement.\n\n  \n\n**Aufgaben**\n\n  \n\nDu wirst bei uns in umsetzungsorientierten Beratungsprojekten mit dem Fokus auf Sektorenkopplung zwischen den Bereichen Energie und Mobilität sowie im Bereich Gebäudeenergieversorgung eigenverantwortlich Leistungen übernehmen sowie unsere Consultants und Projektmanager bspw. bei den folgenden Aufgaben unterstützen:\n\n  \n\n  \n* Durchführung und Auswertung von Bestands- und Potenzialanalysen\n  \n* Entwicklung von innovativen Energieversorgungskonzepten für unsere Kunden\n  \n* Identifizierung und Bewertung von Potenzialen der Sektorenkopplung\n  \n* Entwicklung von Betreiber- und Vermarktungsmodellen für nachhaltige Energielösungen\n  \n* Erstellung und Optimierung von Wirtschaftlichkeits- und Investitionsanalysen\n  \n* Durchführung von projektbezogenen Recherchen\n  \n* Aufbereitung von Ergebnissen und Erstellung von aussagekräftigen Präsentationen\n  \n* Durchführung von Markt- und Wettbewerbsanalysen zu aktuellen Trends, Technologien, Lösungen und Anbietern\n  \n* Erarbeitung von Methoden zur Weiterentwicklung von innovativen Beratungsprojekten\n  \n\n  \n\n**Qualifikation**\n\n  \n\n  \n* Fortgeschrittenes Bachelor- oder Masterstudium im Bereich Ingenieurwesen (Energie- und Gebäudetechnik, regenerative Energien oder vergleichbarer Studiengang mit Verbindung zur technischen Gebäudeausrüstung) oder Studienbeginnende mit abgeschlossener technischer Berufsausbildung\n  \n* Begeisterung an innovativen und nachhaltigen Lösungen für die Energieversorgung auf Gebäudeebene\n  \n* Sehr gute Selbstorganisation, Kommunikations- und Teamfähigkeit\n  \n* Hohes Engagement und Zuverlässigkeit\n  \n* Sicherer Umgang mit MS Office Anwendungen (insbesondere PowerPoint, Excel und Word)\n  \n* Sehr gute Deutschkenntnisse\n  \n* Grundkenntnisse in der Simulationssoftware Hottgenroth von Vorteil, aber keine Voraussetzung\n  \n\n  \n\n**Benefits**\n\n  \n\n  \n* Ein junges, diverses Team von ca. 50 Mitarbeitenden mit flachen Hierarchien, einer ziel- und werteorientierten Mentalität und der Leidenschaft für Neues\n  \n* Ein dynamisches und sicheres Arbeitsumfeld in einem Joint Venture der DB E.C.O. Group und Schneider Electric, mit Aussicht auf eine langfristige, abwechslungsreiche berufliche Perspektive\n  \n* Neben dem Firmenwachstum liegt uns ebenfalls dein persönliches Wachstum am Herzen. Dich erwarten vielfältige und langfristige Entwicklungs- und Karriereperspektiven\n  \n* Viel Gestaltungsfreiheit und Eigenverantwortung in deiner Arbeitsweise\n  \n* Raum zum Einbringen eigener Ideen bei inno2grid und auf Kundenprojekten\n  \n* Flexible Arbeitszeitgestaltung mit der Möglichkeit mobilen Arbeitens\n  \n* Ein persönliches Miteinander bei Sommerfest, Team-Events, gemeinsamen Sportaktivitäten oder einfach beim Mittagessen auf unserem schönen EUREF-Campus\n  \n* Kostenfreie Getränke und frisches Bio-Obst im Büro\n  \n\n  \n\nDich spricht eine abwechslungsreiche Tätigkeit in einem jungen Unternehmen an?\n  \nDann freuen wir uns sehr über Deine Bewerbung!",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie",
+    "AI/data: generative, optimi, simulation",
+    "energy x AI crossover"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "00c7f5ba23364fd9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Operations – Forschung & Entwicklung und Product Lifecycle Management",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500748333",
+   "posted": "2026-12-15",
+   "description": "Beratung? Ja, aber anders! Unsere Kultur macht den Unterschied! Als unabhängige, internationale Managementberatung begegnen wir täglich spannenden Aufgaben und Kunden. Durch individuelle Stärken und Talente sowie umfassende Expertise wachsen wir über uns hinaus. Wir nehmen Herausforderungen an – als Team auf Augenhöhe. Freundschaftlich und mit Humor. Successfully together! That's Horváth.\n  \n  \n**Deine Perspektiven bei uns**\n\n* **Praktikum. Weiter gedacht.**\n  Du bist nicht nur Teil unseres Teams, sondern startest auch direkt inhaltlich in unseren anspruchsvollen Beratungsprojekten im Bereich R&D und PLM sowie bei der Weiterentwicklung unserer Themen und Methoden durch. Dazu zählen u.a. spannende Themen wie R&D-Strategieentwicklung, R&D-Transformation sowie Digitalisierung und Nachhaltigkeit. Du unterstützt uns mit deinem Talent und leistest von Anfang an einen wertvollen Beitrag, ob beim Kunden, im Office oder flexibel von zu Hause. Bei uns wirst du gehört, denn wir schätzen neue und frische Ideen.\n* **Wachstum erleben. Jeden Tag.**\n  Du willst wachsen. Wir fördern deine individuelle Entwicklung durch Mentoring und offenes Feedback. Mit unserer Initiative Students@Horváth bieten wir dir zudem regelmäßigen bereichsübergreifenden Austausch und ein Netzwerk – ob virtuell oder persönlich.\n* **Karrierestart. Einfach gemacht.**\n  Ein herausragend absolviertes Praktikum honorieren wir mit einem verkürzten Einstellungsprozess für deinen Festeinstieg oder alternativ mit der Aufnahme in den Horváth Student Club. Und übrigens: Viele unserer langjährigen Horváths waren auch mal Studierende bei uns.\n\n**Dein Beitrag zu unserem Team**\n\n* **Hallo Teamplayer:**\n  Du möchtest lernen, Erfahrungen sammeln und deine Expertise erweitern. Freundschaftliche Zusammenarbeit und der gemeinsame Spaß an der Herausforderung sind dir genauso wichtig wie uns. Last but not least: Wir haben Humor – du auch?\n* **Deine Kompetenzen:**\n  The sky is the limit! Du hast Lust, direkt loszulegen und mit uns täglich dein Bestes zu geben. Du bist lösungsorientiert, motiviert und denkst auch gerne mal um die Ecke. Eine sichere Kommunikation in Deutsch und Englisch ist für dich selbstverständlich, ebenso wie der Umgang mit Microsoft Excel und PowerPoint.\n* **Dein akademischer Hintergrund:**\n  Dein breites Wissen durch dein Studium im Bereich Wirtschaftswissenschaften, -ingenieurwesen, oder -informatik sowie Maschinenbau möchtest du endlich praktisch umsetzen. Du hast Interesse gemeinsam mit uns die Fragestellungen unserer Kunden zu unterstützen und hast mindestens drei Monate Zeit.\n\nUnsere Benefits :\n  \n  \nFlexibel arbeiten. Nachhaltig erfolgreich.\n  \n  \nMit unseren Kunden gestalten wir die Welt von morgen. Der Anspruch an unsere Arbeit ist hoch – keine Frage. Wir bieten dir ideale Rahmenbedingungen, um jeden Tag dein Bestes zu geben. Dazu zählt eine moderne agile Arbeitsumgebung in unseren Offices ebenso wie Remote Work, Homeoffice und – je nach Tätigkeit – On-Site beim Kunden.\n  \n  \nHorváth Spirit. Nicht nur fachlich ein Team.\n  \n  \nUnser Zusammenhalt ist einzigartig. Als Team treffen wir uns bei vielen Gelegenheiten. Sommer- und Weihnachtsfeste, Get-together an unseren Standorten, Studierendenmeetings oder Networking Events: Wir tauschen uns aus, feiern miteinander, lernen voneinander und sind nicht nur fachlich ein super Team.\n  \n  \nPersönlich wachsen. Zukunft gestalten.\n  \n  \nBei uns findest du alles, um nie stillzustehen! Egal, ob regelmäßiges Networking, Mentoring, Feedback oder Seminare: Nutze das Praktikum oder die studentische Tätigkeit bei uns, um wirklich weiter zu kommen.",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: forschung"
+   ],
+   "flags": [],
+   "key": "9d722a175a710425"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Energy, Environment & Telecommunication",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500733986",
+   "posted": "2026-12-15",
+   "description": "Beratung? Ja, aber anders! Unsere Kultur macht den Unterschied! Als unabhängige, internationale Managementberatung begegnen wir täglich spannenden Aufgaben und Kunden. Durch individuelle Stärken und Talente sowie umfassende Expertise wachsen wir über uns hinaus. Wir nehmen Herausforderungen an – als Team auf Augenhöhe. Freundschaftlich und mit Humor. Successfully together! That's Horváth.\n  \n  \n**Deine Perspektiven bei uns**\n\n* **Praktikum. Weiter gedacht.**\n  Du bist nicht nur Teil unseres Teams, sondern startest auch direkt inhaltlich in unseren anspruchsvollen Beratungsprojekten rund um die Energie- und Telekommunikationsbranche. Du unterstützt uns mit deinem Talent und leistest von Anfang an einen wertvollen Beitrag, ob beim Kunden, im Office oder flexibel von zu Hause. Bei uns wirst du gehört, denn wir schätzen neue und frische Ideen.\n* **Wachstum erleben. Jeden Tag.**\n  Du willst wachsen. Wir fördern deine individuelle Entwicklung durch Mentoring und offenes Feedback. Mit unserer Initiative Students@Horváth bieten wir dir zudem regelmäßigen bereichsübergreifenden Austausch und ein Netzwerk – ob virtuell oder persönlich.\n* **Karrierestart. Einfach gemacht.**\n  Ein herausragend absolviertes Praktikum honorieren wir mit einem verkürzten Einstellungsprozess für deinen Festeinstieg oder alternativ mit der Aufnahme in den Horváth Student Club. Und übrigens: Viele unserer langjährigen Horváths waren auch mal Studierende bei uns.\n\n**Dein Beitrag zu unserem Team**\n\n* **Hallo Teamplayer:**\n  Du möchtest lernen, Erfahrungen sammeln und deine Expertise erweitern. Freundschaftliche Zusammenarbeit und der gemeinsame Spaß an der Herausforderung sind dir genauso wichtig wie uns. Last but not least: Wir haben Humor – du auch?\n* **Deine Kompetenzen:**\n  The sky is the limit! Du hast Lust, direkt loszulegen und mit uns täglich dein Bestes zu geben. Du bist lösungsorientiert, motiviert und denkst auch gerne mal um die Ecke. Eine sichere Kommunikation in Deutsch und Englisch ist für dich selbstverständlich, ebenso wie der Umgang mit Microsoft Excel und PowerPoint.\n* **Dein akademischer Hintergrund:**\n  Dein breites Wissen durch dein Studium im Bereich Wirtschaftswissenschaften, -ingenieurwesen, oder -informatik möchtest du endlich praktisch umsetzen. Erste Praxiseinblicke bringst du bereits mit und hast mindestens drei Monate Zeit.\n\nUnsere Benefits :\n  \n  \nFlexibel arbeiten. Nachhaltig erfolgreich.\n  \n  \nMit unseren Kunden gestalten wir die Welt von morgen. Der Anspruch an unsere Arbeit ist hoch – keine Frage. Wir bieten dir ideale Rahmenbedingungen, um jeden Tag dein Bestes zu geben. Dazu zählt eine moderne agile Arbeitsumgebung in unseren Offices ebenso wie Remote Work, Homeoffice und – je nach Tätigkeit – On-Site beim Kunden.\n  \n  \nHorváth Spirit. Nicht nur fachlich ein Team.\n  \n  \nUnser Zusammenhalt ist einzigartig. Als Team treffen wir uns bei vielen Gelegenheiten. Sommer- und Weihnachtsfeste, Get-together an unseren Standorten, Studierendenmeetings oder Networking Events: Wir tauschen uns aus, feiern miteinander, lernen voneinander und sind nicht nur fachlich ein super Team.\n  \n  \nPersönlich wachsen. Zukunft gestalten.\n  \n  \nBei uns findest du alles, um nie stillzustehen! Egal, ob regelmäßiges Networking, Mentoring, Feedback oder Seminare: Nutze das Praktikum oder die studentische Tätigkeit bei uns, um wirklich weiter zu kommen.",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy"
+   ],
+   "flags": [],
+   "key": "ef182b3823948457"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant E-Commerce (all genders) - ab sofort, mind. 3 Monate",
+   "company": "tink",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4494318752",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: klima, nachhaltig",
+    "AI/data: ai, ki",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "622735a54ba0f790"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Praktikant Performance Improvement - Operational Turnaround (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320299178",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.1,
+   "raw_score": 1.7,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "b6691a250ff59401"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Operations – Digitale Transformation & Prozessmanagement",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500746374",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: optimi, modellierung"
+   ],
+   "flags": [],
+   "key": "a78269e09f818324"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Video Editing & Support Intern/Working Student (d/f/m)",
+   "company": "Bettermile",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500702229",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, llm, ai agent",
+    "skills asked: llms"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "1dd49bbfe203350b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern",
+   "company": "Manta",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500740373",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki, agentic"
+   ],
+   "flags": [],
+   "key": "42ebf641ef06991b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Robotics Engineering Intern (m/f/d)",
+   "company": "Almetra",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502700410",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ml, ai, artificial intelligence, simulation",
+    "skills asked: python"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "5778290397a6e611"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Business Analyst Intern (f/m/x)",
+   "company": "AUTO1 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502637188",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "skills asked: sql"
+   ],
+   "flags": [],
+   "key": "e5c07244342bd243"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Operations – Supply Chain Management & Produktion",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500752219",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "13dd6875bfdfba70"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Manufacturing",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500746373",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "179b1024564d59c8"
+  },
+  {
+   "source": "Linkedin",
    "title": "Founders Associate Praktikum - Schwerpunkt Operations (m/w/d) ab März 2027",
    "company": "Novosafe GmbH",
    "location": "Berlin, Berlin, Germany",
@@ -281,6 +712,113 @@
    ],
    "flags": [],
    "key": "223c935756870c84"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Operations / Consulting (m/w/d) in Berlin",
+   "company": "Deloitte",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492211649",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "f8b8cfe50a7fcdec"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Steuerberatung - Real Estate (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320278971",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b6a4d73295d2dd1c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Consulting & Marktbearbeitung Fokus China - Manufacturing",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500737908",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "e0b0a50e84ea7b70"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Risk & Compliance Excellence",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500747347",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "2e79680a6c4781b6"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Dekarbonisierungsmanagement (w/m/d)",
+   "company": "GETEC WÄRME & EFFIZIENZ GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://getec.wd103.myworkdayjobs.com/External_Careers/job/Berlin/Werkstudent-Dekarbonisierungsmanagement--w-m-d-_JR101086",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft, nachhaltig"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "299b4c5934732901"
   },
   {
    "source": "career page (Juna AI)",
@@ -346,6 +884,586 @@
    "reasons": [],
    "flags": [],
    "key": "e6f1d61476ce914d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Studentische Hilfskraft (m,w,d) im Bereich Systems Engineering",
+   "company": "Fraunhofer IPK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502709962",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.2,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: optimi, modellierung",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "cbe7797fd5a750cf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Sales Intern (on-site)",
+   "company": "Cloover",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4405257945",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, erneuerbar"
+   ],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "7a6dcd9d691e6eab"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Green Transformation",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500746400",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "1efc3c34a36d558c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Accounting & Reporting Working Student France",
+   "company": "Iberdrola",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502655235",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, renewable"
+   ],
+   "flags": [
+    "off-target function (accounting)",
+    "working student (part-time) role"
+   ],
+   "key": "69b2748964d04aec"
+  },
+  {
+   "source": "Linkedin",
+   "title": "GTM Intern",
+   "company": "Intric",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493968654",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "59da5184a4849625"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant / Werkstudent Business Development & Global Pricing (m/w/d)",
+   "company": "A. Lange & Söhne",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501476487",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "d68fcd55b2c56658"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Studienbegleitung & Consulting - Manufacturing",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500753207",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "ae396c5d697708eb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) CFO Strategy & Performance Management",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500738724",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "af8b0d6cf6f0848d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Studentische Mitarbeit (w/m/d) Studienbegleitung - Manufacturing",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500757022",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "4860ae93cd0c990a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Digital Transformation & Information Technology",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500742677",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "095b65024d17efdd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Controlling & Finance",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500736948",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (controlling)"
+   ],
+   "key": "e41804e9db9aa5ba"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Insurance",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500741677",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "e0014a827f7815ae"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Fellow Consultant (w/m/d) Digital Human Resources Transformation",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500742680",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (human resources)"
+   ],
+   "key": "025e91ad13e6f17e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "People & Culture and Office Management Intern (m/f/d) – Mandatory Internship (Pflichtpraktikum), 3–6 months on-site in Berlin",
+   "company": "mute-labs",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500709921",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -5.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (office management)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "f5fc4d2e70fab17d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Hochschulkooperationen (m/w/d)",
+   "company": "E.DIS",
+   "location": "Fürstenwalde, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500754429",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, netzbetreib",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "6e964aad1bef54d0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent/-in Vertrieb Medien, Sport & Entertainment (all genders)",
+   "company": "adesso SE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4494021383",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, künstliche intelligenz, forecast, optimi",
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "off-target function (vertrieb)",
+    "working student (part-time) role"
+   ],
+   "key": "bc8ade7b780e0f44"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Personal- und Organisationsentwicklung",
+   "company": "Storck",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501480433",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (personal)",
+    "working student (part-time) role"
+   ],
+   "key": "8aa03495da2c0c8d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent/-in Vertrieb/Business Development Public (all genders)",
+   "company": "adesso SE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4371390036",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, künstliche intelligenz, optimi"
+   ],
+   "flags": [
+    "off-target function (vertrieb)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "46242863635bf189"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Vertriebs-/ Absatzplanung",
+   "company": "Storck",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501467892",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -6.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "off-target function (vertrieb)",
+    "working student (part-time) role"
+   ],
+   "key": "daed8b36cf1639e3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "WerkstudentIn Projektassistenz & Event Operation (w/m/d) - HEROCON 2027",
+   "company": "HERO Software",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502701112",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (event)",
+    "working student (part-time) role"
+   ],
+   "key": "a5ce65cc8af861f1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in IT Client Services (all genders) – Beats & Bytes – Universal Music Entertainment GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490489054",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c0535f7b9f726072"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Marketing & Kommunikation",
+   "company": "Arup",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493677411",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "off-target function (marketing, kommunikation)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "56d8487b90739980"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) Consulting Controlling & Finance",
+   "company": "Horváth",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500753226",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (controlling)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "2da83383c662610f"
+  },
+  {
+   "source": "Indeed",
+   "title": "Club Host als Werkstudent (m/w/d)",
+   "company": "mitte | Boutique Padel",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/mittepadel/17044494-club-host-als-werkstudent-m-w-d?pid=a13795120131dbe48464",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "01fb164f7d3ffcb1"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "stud. Hilfskraft, Werkstudentin, Pflichtpraktikum, Absolventin/Voll- oder Teilzeit (m/w/d) im Bereich Planung, Ausschreibung und Bauleitung",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209403",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (planung, bau)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "7dd329783c92f86a"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent:in Founder's Associate – Business Development (m/w/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209404",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "5196b49ab6f5b2c2"
   },
   {
    "source": "career page (Agora Think Tanks)",
