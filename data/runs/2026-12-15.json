@@ -1,43 +1,42 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T07:46:32+01:00",
+ "generated_at": "2026-12-15T07:50:14+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1115,
-  "kept": 302,
-  "merged": 244,
-  "new": 11,
-  "web_search_added": 2
+  "raw": 1137,
+  "kept": 320,
+  "merged": 258,
+  "new": 17
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 19,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 2,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 5,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 13,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 12,
+   "count": 32,
    "error": ""
   },
   {
@@ -61,19 +60,19 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 1,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 20,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 1,
+   "count": 21,
    "error": ""
   },
   {
@@ -197,9 +196,21 @@
    "error": ""
   },
   {
-   "source": "Web search (Claude)",
+   "source": "Juna AI (personio)",
    "ok": true,
-   "count": 2,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
    "error": ""
   }
  ],
@@ -272,6 +283,29 @@
    "key": "223c935756870c84"
   },
   {
+   "source": "career page (Juna AI)",
+   "title": "Go-To-Market (Intern)",
+   "company": "Juna AI",
+   "location": "Berlin",
+   "url": "https://juna-ai.jobs.personio.de/job/2834716",
+   "posted": "2026-10-08",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (Juna AI)"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ai agent"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "6fafe7fdd1b56de1"
+  },
+  {
    "source": "Linkedin",
    "title": "Founders Associate Intern (m/w/d), B2B & Venture Development",
    "company": "Bling",
@@ -312,6 +346,115 @@
    "reasons": [],
    "flags": [],
    "key": "e6f1d61476ce914d"
+  },
+  {
+   "source": "career page (Agora Think Tanks)",
+   "title": "Unsolicited internship applications",
+   "company": "Agora Think Tanks",
+   "location": "Berlin, Brussels or Bangkok",
+   "url": "https://agora-thinktanks.jobs.personio.de/job/1494086",
+   "posted": "2024-04-08",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (Agora Think Tanks)"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "5e6e9b68c283ab8e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "PR & Communications Intern - German speaking for March 2027 (f/m/d)",
+   "company": "BoF Careers",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501412856",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (communications)"
+   ],
+   "key": "db2de3c915516298"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Digital Marketing Intern (f/m/d)",
+   "company": "BoF Careers",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501431124",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)"
+   ],
+   "key": "4e573db7aa55048f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum: Content Creation & Community Management (Socials) (m/w/d)",
+   "company": "tara",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502200519",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (content, community)"
+   ],
+   "key": "90853d52c8ed9aaf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Produktentwicklung (m/w/d)",
+   "company": "S.OLIVER GROUP",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500329127",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "f893cb01f9478bf7"
   },
   {
    "source": "Linkedin",
