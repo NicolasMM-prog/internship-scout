@@ -59,6 +59,16 @@ def test_off_target_penalty_and_internal_not_intern():
     assert data.score > sales.score
 
 
+def test_benefit_boilerplate_is_not_energy_context():
+    s = Scorer(CFG)
+    boiler = "Flexible Arbeitszeiten und Flexibilität, wir leben Nachhaltigkeit und Sustainability."
+    bank = s.score(Listing("x", "Praktikum Risk & Regulation Banken", "Foo", "Berlin", description=boiler))
+    power = s.score(Listing("x", "Praktikum Regulation", "Foo", "Berlin",
+                            description="Strommarkt, Stromnetz und erneuerbare Energien."))
+    assert not any("energy business" in r for r in bank.reasons)
+    assert any("energy business" in r for r in power.reasons)
+
+
 def test_dedup_and_seen_store(tmp_path):
     a = Listing("Linkedin", "Working Student Data Science (m/w/d)", "Tibber GmbH", "Berlin", "https://li/1")
     b = Listing("career page (Tibber)", "Working Student Data Science (f/m/d)", "Tibber", "Berlin", "https://tt/1",

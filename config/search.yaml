@@ -99,6 +99,8 @@ companies:
   - {name: "Juna AI", kind: personio, slug: "juna-ai", tier: priority}       # AI agents for industrial decarbonisation
   - {name: "Merantix Momentum", kind: personio, slug: "merantix-momentum", tier: watch}
   - {name: "Agora Think Tanks", kind: personio, slug: "agora-thinktanks", tier: watch}  # Agora Energiewende/Industry, energy policy
+  - {name: "terralayr", kind: personio, slug: "terralayr", tier: watch}       # battery flexibility, energy finance
+  - {name: "Doctolib", kind: ashby, slug: "doctolib", tier: watch}           # AI engineer interns in Berlin
 
 # ---------------------------------------------------------------------------
 # Filtering and scoring
@@ -114,6 +116,7 @@ internship_title_patterns:
   - 'studentische'
   - '\bhiwi\b'
   - 'student job'
+  - '^visiting '               # 'Visiting Analyst / Data Scientist': startup term for an internship
   - '\btrainee\b'
 
 # Dropped even if they match the above.
@@ -139,7 +142,10 @@ energy_terms: ['energy', 'energie', 'energiewirtschaft', 'renewable', 'erneuerba
                'strom', 'electricity', 'photovolta', '\bpv\b', 'solar', 'battery', 'batterie', 'storage', 'speicher',
                'flexibilit', 'heat pump', 'wärmepumpe', 'hydrogen', 'wasserstoff', 'climate', 'klima', 'e-mobility',
                'charging', 'ladeinfrastruktur', 'trading', 'energy market', 'strommarkt', '\btso\b', 'utility',
-               'decarboni', 'sustainab', 'nachhaltig', '\bwind', 'ppa', 'redispatch', 'ancillary', 'demand response']
+               'decarboni', 'sustainab', 'nachhaltig', '\bwind', 'ppa', 'redispatch', 'ancillary', 'demand response',
+               'carbon', 'emission', '\bco2', 'treibhausgas']
+# Energy terms that also show up in generic benefit/CSR boilerplate: they never count as energy context alone (description only; titles count in full).
+energy_weak_terms: ['flexibilit', 'sustainab', 'nachhaltig', 'climate', 'klima', 'storage', 'utility', 'trading', 'charging']
 
 ai_data_terms: ['machine learning', '\bml\b', '\bai\b', '\bki\b', 'künstliche intelligenz', 'artificial intelligence',
                 'data scien', 'data analy', 'data engineer', 'datenanaly', '\bllm', 'genai', 'generative',

@@ -64,10 +64,15 @@ class Scorer:
         a_title, a_desc = _hits(c["ai_data_terms"], title), _hits(c["ai_data_terms"], text)
         a_strong = _hits(c.get("ai_title_strong", []), title)
         research = _hits(c.get("research_title_terms", []), title)
-        energy_context = bool(e_title) or len(e_desc) >= 2
+        # Generic words ("flexible hours", "nachhaltig", "sustainability") appear in benefit boilerplate,
+        # so they add a little to the energy score but never establish energy context on their own.
+        weak = c.get("energy_weak_terms", [])
+        e_desc_strong = [h for h in e_desc if h not in weak]
+        e_title_strong = e_title  # titles are not boilerplate: every energy word counts there
+        energy_context = bool(e_title_strong) or len(e_desc_strong) >= 2
         biz = _hits(c.get("energy_business_title_terms", []), title) if energy_context else []
         eng_only = _hits(c.get("engineering_only_title_terms", []), title)
-        energy = 3.0 if e_title else min(1.5, 0.5 * len(e_desc))
+        energy = 3.0 if e_title_strong else min(1.5, 0.5 * len(e_desc_strong) + 0.25 * (len(e_desc) - len(e_desc_strong)))
         if biz:
             energy = max(energy, 3.0) + 2.0   # energy markets / trading / policy / finance
         # AI is scored on its own merit: a clear AI/ML title is worth more than an energy title.
