@@ -1,12 +1,12 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T13:53:51+01:00",
+ "generated_at": "2026-12-16T16:26:05+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1228,
-  "kept": 276,
+  "raw": 1242,
+  "kept": 285,
   "merged": 237,
-  "new": 30
+  "new": 37
  },
  "health": [
   {
@@ -18,37 +18,37 @@
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 3,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 11,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 6,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 4,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 21,
+   "count": 1,
    "error": ""
   },
   {
@@ -72,7 +72,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 3,
+   "count": 24,
    "error": ""
   },
   {
@@ -84,13 +84,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 8,
+   "count": 12,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 42,
+   "count": 43,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 250,
+   "count": 253,
    "error": ""
   },
   {
@@ -138,7 +138,7 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 340,
+   "count": 338,
    "error": ""
   },
   {
@@ -186,13 +186,13 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 159,
+   "count": 158,
    "error": ""
   },
   {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 121,
+   "count": 122,
    "error": ""
   }
  ],
@@ -329,6 +329,76 @@
    "key": "e3ebbc1937ba8c93"
   },
   {
+   "source": "Arbeitsagentur",
+   "title": "Werkstudent:in (w/m/d) Science Group mit Fokus auf KI Governance",
+   "company": "PD - Berater der öffentlichen Hand GmbH",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2399192-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "fb2abb5abf7a1cf1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Praktikant Decision Modelling & Economics (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320299100",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: modelling",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "db12b11727dd87ae"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in (w/m/d) Science Group - Schwerpunkt KI & KI Governance",
+   "company": "PD - Berater der öffentlichen Hand GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.pd-g.de/Werkstudentin-wmd-Science-Group-Schwerpunkt-KI-KI-Governan-de-j648.html",
+   "posted": "2026-12-16",
+   "description": "* PD - Berater der öffentlichen Hand GmbH\n* Berlin\n* Düsseldorf\n* Frankfurt\n* Hamburg\n* München\n* Nürnberg\n* Stuttgart\n* Wiesbaden\n\n* Präsenz / Mobil\n\n**Wir bieten Dir einen Job mit Sinn: / Für die öffentliche Hand von morgen /**\n------------------------------------------------------------------------------\n\nDie PD ist ein gemeinwohlorientiertes Beratungsunternehmen mit deutschlandweiten Standorten. Mit Ihrer Arbeit leisten Sie einen wichtigen Beitrag zur modernen Entwicklung von Staat und Verwaltung in Deutschland.\n  \n  \nAls Inhouse-Beratung der öffentlichen Verwaltung begleiten wir Projekte rund um moderne Verwaltungsarbeit und Infrastruktur – auf Bundes-, Landes- und kommunaler Ebene. Dabei beraten wir unabhängig, neutral und mit dem Anspruch, gemeinsam nachhaltige Lösungen für die öffentliche Hand zu entwickeln.\n  \n  \nHeute sind wir mehr als 1.200 Mitarbeitende an den Standorten **Berlin, Düsseldorf, Frankfurt am Main, Hamburg, München, Nürnberg, Stuttgart und Wiesbaden.**\n  \n  \n**Bist Du bereit, die Zukunft schon heute mitzugestalten?**\n\n**Du möchtest an der Schnittstelle von Verwaltung und Wirtschaft arbeiten und Praxiswissen sammeln? Wir suchen Studierende diverser Fachrichtungen für eine Tätigkeit als Werkstudent:in an unseren Standorten in Berlin, Düsseldorf, Frankfurt am Main, Hamburg, München, Nürnberg, Stuttgart und Wiesbaden.**\n\n**Wir freuen uns auf deine Bewerbung!**\n\n**Deine Aufgaben:**\n-------------------\n\n**Freu Dich auf abwechslungsreiche Aufgaben mit viel Gestaltungsspielraum:**\n\n* Du treibst KI-Themen im Unternehmen mit voran und bringst eigene Ideen ein\n* Du beobachtest aktuelle Entwicklungen und Trends rund um das Thema Künstliche Intelligenz\n* Mitarbeit an der Erstellung von Leitfäden sowie Informations- und Schulungsmaterialien für unsere Mitarbeitenden\n* Unterstützung der Science Group bei vielfältigen Aufgaben und Projekten mit Daten- und KI-Bezug\n\n**Dein Profil:**\n----------------\n\n**Für deinen erfolgreichen Einstieg bei uns verfügst du über:**\n\n* Eine Immatrikulation in einem Bachelor- oder Masterstudium (Fachrichtung offen) mit einer Reststudiendauer von mindestens 12 Monaten\n* Erste praktische Erfahrungen, z. B. durch Praktika oder Studienprojekte\n* Grundkenntnisse zu KI\n* Strukturierte Arbeitsweise und Fähigkeit, Informationen verständlich aufzubereiten\n* Sicherer Umgang mit MS Office, Excel und Powerpoint\n* Schnelle Auffassungsgabe und Freude daran, sich selbstständig in neue Themen einzuarbeiten\n* Neugier, Offenheit und Interesse an KI Governance und KI\n* Im Allgemeinen Teamfähigkeit (Arbeit in interdisziplinären Teams)\n* Sehr gute Deutschkenntnisse (Niveau C1) in Wort und Schrift sind erforderlich, da für die Tätigkeit eine sichere und präzise interne sowie externe Kommunikation mit unterschiedlichen Beteiligten gewährleistet sein muss\n\n**Unsere Benefits:**\n--------------------\n\n**Dich erwartet eine attraktive Bezahlung bei guter zeitlicher Vereinbarkeit mit Deinen universitären Verpflichtungen.** **Als Werkstudent:in solltest du einen Umfang von 16 bis maximal 20 Wochenstunden parallel zu deinem Studium einrichten können.** **Wir würden uns freuen, dich nach Abschluss deines Studiums bei Eignung und gegenseitigem Interesse dauerhaft in unser stetig wachsendes Team zu übernehmen.**\n  \n  \n**Unseren Werkstudierenden bieten wir:**\n\n* flexible Arbeitszeiten zur besseren Vereinbarkeit von Studium und PD Tätigkeit,\n* modern ausgestattete Arbeitsplätze und die Möglichkeit zum mobilen Arbeiten (Smartphone und Notebook),\n* eine transparente Vergütung, ein umfassendes Onboarding sowie feste Ansprechpartner:innen,\n* passgenaue persönliche und fachliche Entwicklungsmöglichkeiten,\n* regelmäßige Teamevents und zahlreiche Sportangebote durch vergünstigte Konditionen bei Urban Sports Club\n\n… und noch vieles mehr!\n\n**Haben wir dein Interesse geweckt?**\n-------------------------------------\n\nDann freuen wir uns auf deine Bewerbung über unser Online-Bewerbungsformular. Teile uns mit, was dich motiviert, dich bei",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.6,
+   "raw_score": 4.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "b3a3459a02c032d9"
+  },
+  {
    "source": "Linkedin",
    "title": "Werkstudent Projektportfoliomanagement & Analytics (w/m/d)",
    "company": "KPMG IT Service GmbH",
@@ -399,6 +469,30 @@
    "key": "aa94af9f45c3a0af"
   },
   {
+   "source": "TU Berlin Stellenticket",
+   "title": "Für unser Projekt „Patientenorientierte Forschung fördern“ suchen wir ab dem 01.03.2027 eine Studentische Hilfskraft (m/w/d) Forschungsförderung – Fortbildungs- und Seed Grant-Programm für 10 Std./W.",
+   "company": "ACHSE Forschungsförderung",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209452",
+   "posted": "2026-12-16",
+   "description": "Die Erfahrung zeigt: Wo Selbsthilfeorganisationen Forschung aktiv vorantreiben, gelingen deutlich größere Fortschritte. Mit einer Online-Fortbildungsreihe und einem Seed Grant-Programm befähigen wir unsere Mitgliedsorganisationen, eigene Forschungsvorhaben anzustoßen. Sie unterstützen das Projektteam organisatorisch – von der Ausschreibung über die Auswahl bis zur Begleitung der geförderten Projekte – und erhalten so einen Einblick in den kompletten Ablauf eines Förderprogramms.\nIhre Aufgaben im Projektmanagement\n Planung und technische Begleitung von Online-Meetings (z. B. Jurysitzung, Projekttreffen) inkl. Moderation, Aufzeichnung und Protokoll\n Kommunikation mit Mitgliedsorganisationen über das Projektpostfach, Pflege der FAQ\n Verwaltung und Ablage der Förderunterlagen: Eingangslisten, formale Vorprüfung, Jury-Unterlagen und Förderverträge\n Mitarbeit an Berichten an den Förderer: Daten, Übersichten, Textentwürfe\n Fristen- und Terminüberwachung",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: forschung",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a73016f21b0615c7"
+  },
+  {
    "source": "Linkedin",
    "title": "Praktikant Public Sector Consulting: Digitale Infrastrukturen (w/m/d)",
    "company": "PwC Deutschland",
@@ -444,6 +538,29 @@
     "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
    ],
    "key": "5658f5c43f6123b3"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische oder wissenschaftliche Hilfskraft (m/w/d) Team Strategisches Wissenschaftsmanagement",
+   "company": "HR",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209454",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: wissenschaft"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "37a0fc1de615cc00"
   },
   {
    "source": "Linkedin",
@@ -619,6 +736,46 @@
    ],
    "flags": [],
    "key": "0ba6a53891a44346"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Intern (m/f/d)",
+   "company": "inca",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501136823",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "aa5f245bdcaee48d"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Hochbezahlte Werkstudenten-Stelle (w/m/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209439",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a093b6c59d0e205b"
   },
   {
    "source": "career page (Fraunhofer)",
