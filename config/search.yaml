@@ -128,6 +128,10 @@ exclude_title_patterns:
 
 # Locations that count as reachable. Anything else is dropped unless the company is listed under location_exceptions.
 accepted_locations: ['berlin', 'potsdam', 'remote', 'germany', 'deutschland', 'homeoffice', 'home office']
+# "remote" only counts when none of these appear next to it (Doctolib lists "Paris, remote").
+foreign_locations: ['paris', 'nantes', 'lyon', 'milan', 'milano', 'london', 'amsterdam', 'madrid', 'barcelona', 'lisbon',
+                    'warsaw', 'prague', 'vienna', 'wien', 'zurich', 'zürich', 'stockholm', 'copenhagen', 'dublin',
+                    'france', 'italy', 'spain', 'united kingdom', '\buk\b', 'netherlands', 'poland', '\busa\b', 'united states']
 location_exceptions:
   "ML6": ['ghent', 'gent', 'amsterdam', 'berlin', 'remote']
 

@@ -46,8 +46,13 @@ class Scorer:
             for comp, locs in self.loc_exceptions.items():
                 if comp in l.company.lower():
                     allowed = allowed + locs
-            if not any(a in loc for a in allowed):
-                return False, f"location: {l.location}"
+            remote_words = ("remote", "homeoffice", "home office")
+            places = [a for a in allowed if a not in remote_words]
+            if not any(a in loc for a in places):
+                # "Paris, remote" means remote from France: only a bare remote / remote-Germany counts.
+                foreign = [f.lower() for f in self.cfg.get("foreign_locations", [])]
+                if not (any(r in loc for r in remote_words) and not any(re.search(f, loc) for f in foreign)):
+                    return False, f"location: {l.location}"
         return True, ""
 
     # -- scoring -----------------------------------------------------------

@@ -69,6 +69,14 @@ def test_benefit_boilerplate_is_not_energy_context():
     assert any("energy business" in r for r in power.reasons)
 
 
+def test_remote_abroad_is_dropped():
+    s = Scorer(CFG)
+    assert not s.keep(Listing("x", "ML Engineer Intern", "Doctolib", "Paris, remote"))[0]
+    assert s.keep(Listing("x", "ML Engineer Intern", "Foo", "Remote"))[0]
+    assert s.keep(Listing("x", "ML Engineer Intern", "Foo", "Remote, Hamburg, Berlin"))[0]
+    assert s.keep(Listing("x", "ML Engineer Intern", "ML6", "Amsterdam, remote"))[0]
+
+
 def test_dedup_and_seen_store(tmp_path):
     a = Listing("Linkedin", "Working Student Data Science (m/w/d)", "Tibber GmbH", "Berlin", "https://li/1")
     b = Listing("career page (Tibber)", "Working Student Data Science (f/m/d)", "Tibber", "Berlin", "https://tt/1",

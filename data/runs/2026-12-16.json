@@ -6,7 +6,7 @@
   "raw": 1276,
   "kept": 332,
   "merged": 263,
-  "new": 30
+  "new": 17
  },
  "health": [
   {
@@ -280,31 +280,6 @@
    "key": "cb568a1b1f416918"
   },
   {
-   "source": "career page (Doctolib)",
-   "title": "Machine Learning Engineer Intern (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030",
-   "posted": "2026-10-26",
-   "description": "We are looking for a Machine Learning Research Intern to join the Doctolib’s Artificial Intelligence teams.\n\n \n\nAs a Machine Learning Research Intern, your mission will be to contribute to developing AI solutions that transform access to healthcare and improve the experience of healthcare professionals and patients. You will work within a research team developing ethical AI technologies to optimize care pathways for millions of patients across Europe.\n\n \n\nWorking in the tech team at Doctolib involves building innovative products and features to improve the daily lives of care teams and patients. We work in feature teams in an agile environment, while collaborating with product, design, and business teams.\n\n \n\nYour responsibilities include but are not limited to:\n\n - Develop and experiment with machine learning models to solve real-world healthcare challenges\n\n - Collaborate with ML engineers and researchers on applied research projects\n\n - Participate in improving medical practice efficiency through AI\n\n - Explore new model architectures and data processing techniques\n\nYou can also discover the topic you might work on during your internship here https://res.cloudinary.com/paulineb/image/upload/v1796640731/Employer_branding/Machine_learning_internship_booklet.pdf.\n\n \n\nWe leverage AI ethically across our products to empower patients and health professionals. Discover our AI vision here https://careers.doctolib.com/ai-careers/ and learn about our first AI hackathon here! https://medium.com/doctolib/building-for-healthcare-our-first-ai-hackathon-aa9d10d1a250\n\n \n\nWho you are\n\nBefore you read on, if you don't have the exact profile described below, but you feel this job description matches your skill set, we still encourage you to apply.\n\n - You are a Master's student with practical experience working on ML problems\n\n - You are a strong programmer (we use Python)\n\n - You are enthusiastic about collaborative work\n\n - You are eager to ask questions, admit mistakes, and learn new things\n\n - You are interested in improving healthcare through technology\n\n - You are fluent in English and French\n\n \n\nWhat we offer\n\n - A flexible workplace policy offering both hybrid and office-based mode\n\n - Lunch voucher with Swile card\n\n - Work Council subsidy to refund part of sport club membership or creative class\n\n - Reimbursement of public transportation\n\n \n\nThe interview process\n\n - A coding game online test\n\n - An interview with our Talent Partner (30 minutes)\n\n - A technical interview (1 hour)\n\n - An interview with the hiring manager (45 min)\n\n \n\nJob details\n\n - Internship\n\n - Duration: 6 months\n\n - Start date: April 2027\n\n - Location: Levallois-Perret\n\n - Working mode: Hybrid - 3 days a week at the office\n\n \n\nIf you would like to find out more about tech life at Doctolib, feel free to read our latest Medium blog articles https://medium.com/doctolib!\n\nAt Doctolib, we are committed to improving access to healthcare for everyone. This translates into our recruitment process. We evaluate candidates based solely on qualifications and motivation, without any form of discrimination.\n\nThe more diverse ideas are heard, the more our product will truly improve healthcare for all. You are welcome to apply to Doctolib, regardless of your gender, religion, age, sexual orientation, ethnicity, disability.\n\nTo ensure equal opportunities, we invite you to exclude personal information (e.g. pictures, age) from your applications. If you require any accommodation, please let us know for support during the hiring process.\n\nJoin us in building the healthcare we all dream of!\n\nAll information provided is processed by Doctolib for application management. For data processing details, click here https://media.doctolib.com/image/upload/v1678356494/legal/Career-Privacy-Policy-Feb-23-EN.pdf.\n\nPlease contact hr.dataprivacy(at)doctolib.com for inquiries or to exercise your rights.\n\n ",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 6.3,
-   "raw_score": 7.0,
-   "tier": "top",
-   "reasons": [
-    "AI/data: machine learning",
-    "skills asked: python",
-    "start date matches spring 2027"
-   ],
-   "flags": [
-    "may require 6+ months"
-   ],
-   "key": "6ab3ec3b763f8015"
-  },
-  {
    "source": "career page (terralayr)",
    "title": "Asset Operations Intern (m/f/d)",
    "company": "terralayr",
@@ -374,104 +349,6 @@
    "key": "95fd98055fd72ebd"
   },
   {
-   "source": "career page (terralayr)",
-   "title": "Project Delivery Intern (m/f/d)",
-   "company": "terralayr",
-   "location": "Berlin",
-   "url": "https://terralayr.jobs.personio.de/job/2288627",
-   "posted": "2025-08-13",
-   "description": "",
-   "job_type": "intern",
-   "sources": [
-    "career page (terralayr)"
-   ],
-   "score": 3.0,
-   "raw_score": 2.5,
-   "tier": "other",
-   "reasons": [
-    "energy: energy, renewable, grid, electricity",
-    "on your watchlist",
-    "skills asked: energy market"
-   ],
-   "flags": [],
-   "key": "04e3a4fd4bdb064a"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a",
-   "posted": "2026-10-12",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 2.5,
-   "raw_score": 2.0,
-   "tier": "other",
-   "reasons": [
-    "AI/data: ai, python, ai agent",
-    "skills asked: python",
-    "start date matches spring 2027"
-   ],
-   "flags": [
-    "may require 6+ months"
-   ],
-   "key": "39e36230e1fef0e1"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Software Engineering intern - Fullstack (x/f/m) - Nantes",
-   "company": "Doctolib",
-   "location": "Nantes, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f",
-   "posted": "2026-12-08",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 2.5,
-   "raw_score": 2.0,
-   "tier": "other",
-   "reasons": [
-    "AI/data: ai, python, ai agent",
-    "skills asked: python",
-    "start date matches spring 2027"
-   ],
-   "flags": [
-    "may require 6+ months"
-   ],
-   "key": "ea696f26681f2536"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Software Engineer Intern - Fullstack (x/f/m) - Amsterdam",
-   "company": "Doctolib",
-   "location": "Amsterdam, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c",
-   "posted": "2026-10-12",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 2.5,
-   "raw_score": 2.0,
-   "tier": "other",
-   "reasons": [
-    "AI/data: ai, python, ai agent",
-    "skills asked: python",
-    "start date matches spring 2027"
-   ],
-   "flags": [
-    "may require 6+ months"
-   ],
-   "key": "87af9b5e366d8b00"
-  },
-  {
    "source": "Linkedin",
    "title": "Werkstudent im Bereich Forschung & Innovation für Cybersicherheit (w/m/d)",
    "company": "VDI/VDE Innovation + Technik GmbH",
@@ -506,83 +383,14 @@
    "sources": [
     "Linkedin"
    ],
-   "score": 2.1,
-   "raw_score": 1.7,
-   "tier": "other",
-   "reasons": [
-    "energy: flexibilit, nachhaltig",
-    "reputable employer"
-   ],
-   "flags": [],
-   "key": "7e59d77e602f749d"
-  },
-  {
-   "source": "career page (terralayr)",
-   "title": "Strategy & Commercial Intern (m/f/d)",
-   "company": "terralayr",
-   "location": "Berlin, London",
-   "url": "https://terralayr.jobs.personio.de/job/2283177",
-   "posted": "2025-08-08",
-   "description": "",
-   "job_type": "intern",
-   "sources": [
-    "career page (terralayr)"
-   ],
-   "score": 1.9,
-   "raw_score": 1.5,
-   "tier": "other",
-   "reasons": [
-    "energy: energy, renewable, grid, electricity",
-    "on your watchlist",
-    "skills asked: energy market"
-   ],
-   "flags": [
-    "may require 6+ months"
-   ],
-   "key": "0ba6a53891a44346"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Stage - Strategy & Operations (x/f/m) - mars 2027",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/6f4d7079-56c3-4516-bf4b-be0e36030f89",
-   "posted": "2026-12-11",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 1.0,
-   "raw_score": 0.8,
-   "tier": "other",
-   "reasons": [],
-   "flags": [],
-   "key": "4a967e2b50dbd2e8"
-  },
-  {
-   "source": "Linkedin",
-   "title": "Werkstudent Subsidy Advice Financing Investment and innovative Projects (w/m/d)",
-   "company": "PwC Deutschland",
-   "location": "Berlin, Berlin, Germany",
-   "url": "https://www.linkedin.com/jobs/view/4487916306",
-   "posted": "2026-12-15",
-   "description": "",
-   "job_type": "parttime",
-   "sources": [
-    "Linkedin"
-   ],
    "score": 0.9,
    "raw_score": 0.7,
    "tier": "other",
    "reasons": [
-    "energy: flexibilit, nachhaltig",
     "reputable employer"
    ],
-   "flags": [
-    "working student (part-time) role"
-   ],
-   "key": "4b17e4ebbcda874d"
+   "flags": [],
+   "key": "7e59d77e602f749d"
   },
   {
    "source": "Linkedin",
@@ -617,18 +425,79 @@
    "sources": [
     "Linkedin"
    ],
-   "score": 0.2,
-   "raw_score": 0.2,
+   "score": 0.9,
+   "raw_score": 0.7,
    "tier": "other",
    "reasons": [
-    "energy: flexibilit, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "d90c463331f1edfd"
+  },
+  {
+   "source": "career page (terralayr)",
+   "title": "Project Delivery Intern (m/f/d)",
+   "company": "terralayr",
+   "location": "Berlin",
+   "url": "https://terralayr.jobs.personio.de/job/2288627",
+   "posted": "2025-08-13",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (terralayr)"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [],
+   "key": "04e3a4fd4bdb064a"
+  },
+  {
+   "source": "career page (terralayr)",
+   "title": "Strategy & Commercial Intern (m/f/d)",
+   "company": "terralayr",
+   "location": "Berlin, London",
+   "url": "https://terralayr.jobs.personio.de/job/2283177",
+   "posted": "2025-08-08",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (terralayr)"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [],
+   "key": "0ba6a53891a44346"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Subsidy Advice Financing Investment and innovative Projects (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487916306",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
     "reputable employer"
    ],
    "flags": [
-    "asks for C1/fluent German (you have B2)",
-    "may require 6+ months"
+    "working student (part-time) role"
    ],
-   "key": "d90c463331f1edfd"
+   "key": "4b17e4ebbcda874d"
   },
   {
    "source": "career page (Doctolib)",
@@ -643,60 +512,13 @@
     "career page (Doctolib)"
    ],
    "score": 0.0,
-   "raw_score": -4.0,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "off-target function (sales)",
-    "asks for C1/fluent German (you have B2)",
-    "may require 6+ months"
-   ],
-   "key": "7bcb52effd88f2e6"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Stage - Social Media Manager (x/f/m) - janvier 2027",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8",
-   "posted": "2026-09-17",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
    "raw_score": -3.0,
    "tier": "other",
    "reasons": [],
    "flags": [
-    "off-target function (social media)"
+    "off-target function (sales)"
    ],
-   "key": "c92c996095189fba"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Stage - SEO : Contenu & recherche IA (x/f/m) - janvier 2027",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/850c7842-94d4-4033-9962-0e598f76d0b4",
-   "posted": "2026-09-23",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": -1.5,
-   "tier": "other",
-   "reasons": [
-    "AI/data: ai, optimi",
-    "skills asked: optimisation"
-   ],
-   "flags": [
-    "off-target function (seo)"
-   ],
-   "key": "9a804647e8c9ea5e"
+   "key": "7bcb52effd88f2e6"
   },
   {
    "source": "career page (Doctolib)",
@@ -711,138 +533,13 @@
     "career page (Doctolib)"
    ],
    "score": 0.0,
-   "raw_score": -3.5,
+   "raw_score": -3.0,
    "tier": "other",
    "reasons": [],
    "flags": [
-    "off-target function (talent acquisition)",
-    "may require 6+ months"
+    "off-target function (talent acquisition)"
    ],
    "key": "1c7f2adf76aefafc"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Stage - Chargé de SEO/GEO (x/f/m) - janvier 2027",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/14331380-6a82-44cd-aae5-0dad0ce5b71e",
-   "posted": "2026-11-30",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": -2.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "off-target function (seo)"
-   ],
-   "key": "732bf3b263f04f44"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Stage - Coordinateur administratif & opérations événementielles (x/f/m) - janvier 2027",
-   "company": "Doctolib",
-   "location": "Paris, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/43aa413d-c4a3-4f77-bbe6-ef640db9f0ea",
-   "posted": "2026-11-20",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": 0.0,
-   "tier": "other",
-   "reasons": [],
-   "flags": [],
-   "key": "ad40e2129c3f8a9e"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Marketing Operations Intern (x/f/m) - Milan",
-   "company": "Doctolib",
-   "location": "Milan, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/d846276a-ecc7-4376-a7db-3c1d914ea485",
-   "posted": "2026-11-25",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": -3.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "off-target function (marketing)",
-    "may require 6+ months"
-   ],
-   "key": "7967f02e101e8822"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Product Marketing & UX/UI Intern (x/f/m) - Milan",
-   "company": "Doctolib",
-   "location": "Milan, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f",
-   "posted": "2026-12-03",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": -3.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "off-target function (marketing)",
-    "may require 6+ months"
-   ],
-   "key": "a635a742c61ae07a"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Marketplace Operations Intern (x/f/m)",
-   "company": "Doctolib",
-   "location": "Milan, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/c2ef8ded-5efb-44d2-b289-3efd69aeee3d",
-   "posted": "2026-12-03",
-   "description": "",
-   "job_type": "FullTime",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": 0.0,
-   "tier": "other",
-   "reasons": [],
-   "flags": [],
-   "key": "7f0c4a554114d7f4"
-  },
-  {
-   "source": "career page (Doctolib)",
-   "title": "Sales Enablement Intern (x/f/m) - Milan",
-   "company": "Doctolib",
-   "location": "Milan, remote",
-   "url": "https://jobs.ashbyhq.com/doctolib/062257db-d287-47d5-a27a-aa1ccae2dd47",
-   "posted": "2026-12-15",
-   "description": "",
-   "job_type": "Intern",
-   "sources": [
-    "career page (Doctolib)"
-   ],
-   "score": 0.0,
-   "raw_score": -2.5,
-   "tier": "other",
-   "reasons": [],
-   "flags": [
-    "off-target function (sales)"
-   ],
-   "key": "3a5442415eb7ea54"
   },
   {
    "source": "Linkedin",
