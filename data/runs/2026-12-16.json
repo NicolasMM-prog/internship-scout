@@ -1,54 +1,54 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T07:47:49+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-16T13:53:51+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1276,
-  "kept": 332,
-  "merged": 263,
-  "new": 17
+  "raw": 1228,
+  "kept": 276,
+  "merged": 237,
+  "new": 30
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 34,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 0,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 0,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 20,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 22,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 4,
+   "count": 0,
    "error": ""
   },
   {
@@ -72,19 +72,19 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 21,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 12,
+   "count": 8,
    "error": ""
   },
   {
@@ -108,13 +108,13 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 239,
+   "count": 250,
    "error": ""
   },
   {
    "source": "Fraunhofer (career site)",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": ""
   },
   {
@@ -138,7 +138,7 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 345,
+   "count": 340,
    "error": ""
   },
   {
@@ -222,11 +222,36 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 122,
+   "count": 121,
    "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum im Bereich KI und Semantische Technologien",
+   "company": "Fraunhofer IPK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503070843",
+   "posted": "2026-12-16",
+   "description": "Mit ihrer Fokussierung auf zukunftsrelevante Schlüsseltechnologien sowie auf die Verwertung der Ergebnisse in Wirtschaft und Industrie spielt die Fraunhofer-Gesellschaft eine zentrale Rolle im Innovationsprozess. Als Wegweiser und Impulsgeber für innovative Entwicklungen und wissenschaftliche Exzellenz wirkt sie mit an der Gestaltung unserer Gesellschaft und unserer Zukunft.\n  \n  \nSeit 50 Jahren steht das Fraunhofer-Institut für Produktionsanlagen und Konstruktionstechnik in Berlin für Exzellenz in der Produktionswissenschaft. Wir widmen uns der Verbindung von Wissenschaft und Praxis im Bereich industrieller Produktion und bieten anwendungsorientierte Systemlösungen für die ganze Bandbreite industrieller Aufgaben – von der Produktentwicklung über den Produktionsprozess, die Instandhaltung von Investitionsgütern und die Wiederverwertung von Produkten bis hin zu Gestaltung und Management von Fabrikbetrieben.\n  \n  \nDas Geschäftsfeld Virtuelle Produktentstehung perfektioniert vorhandene Lösungen und findet neue Wege, einen durchgängigen Informationsfluss über den gesamten Produktlebenszyklus zu gewährleisten. Dafür entwickeln und optimieren wir innovative Technologien für das Product Lifecycle Management (PLM), unter anderem durch den Einsatz künstlicher Intelligenz und semantischer Technologien.\n  \n  \nUnterstützen Sie das Geschäftsfeld der Virtuellen Produktentstehung ab dem nächstmöglichen Zeitpunkt und werden Sie Teil des IPK!\n  \n  \n**Hier sorgst Du für Veränderung**\n\n* Unterstützung bei der Entwicklung und Implementierung KI-basierter Demonstratoren für industrielle Anwendungen,\n* Entwicklung und Implementierung von Retrieval-Augmented-Generation-(RAG-)Ansätzen unter Einsatz von Large Language Models (LLMs),\n* Modellierung und Integration von Wissensgraphen und Ontologien für technische Anwendungsfälle,\n* Entwicklung von Backend-Komponenten und Schnittstellen zur Integration unterschiedlicher Datenquellen, KI-Modelle und Wissensrepräsentationen,\n* Unterstützung bei der Evaluation, Dokumentation und Weiterentwicklung der implementierten Lösungen.\n\n**Hiermit bringst Du Dich ein**\n\n* Studium der Fachrichtung Informatik, Data Science, Künstliche Intelligenz, Informationstechnik im Maschinenwesen oder einer vergleichbaren Fachrichtung,\n* Gute Programmierkenntnisse in Python und Erfahrung in der Softwareentwicklung,\n* Grundkenntnisse im Bereich Machine Learning und künstliche Intelligenz,\n* Interesse an Large Language Models (LLMs), semantischen Technologien und deren Anwendung im Engineering,\n* Gute Deutsch- oder Englischkenntnisse,\n* Selbstständige und strukturierte Arbeitsweise, Lernbereitschaft und Teamfähigkeit.\n\n**Vorteilhaft, Aber Nicht Zwingend Erforderlich**\n\n* Erfahrung mit RAG, Embedding-Modellen oder Vektordatenbanken,\n* Kenntnisse im Bereich Ontologien, Wissensgraphen und Semantic Web Technologies (RDF, OWL, SPARQL),\n* Erfahrung in der Backend-Entwicklung (REST APIs, FastAPI) sowie im Umgang mit Docker und Git.\n\n**Was wir für Dich bereithalten**\n\n* Mitarbeit in der Spitzenforschung in Kooperation mit Industriepartnern,\n* Die Möglichkeit zum eigenverantwortlichen Arbeiten und Einbringung eigener Ideen,\n* Arbeiten im wissenschaftlichen Umfeld mit einer aufgeschlossenen Arbeitsatmosphäre,\n* Möglichkeit zum Verfassen der Bachelor- oder Masterarbeit am Institut.\n\nWir wertschätzen und fördern die Vielfalt der Kompetenzen unserer Mitarbeitenden und begrüßen daher alle Bewerbungen – unabhängig von Alter, Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion, Weltanschauung, Behinderung sowie sexueller Orientierung und Identität. Schwerbehinderte Menschen werden bei gleicher Eignung bevorzugt eingestellt. Unsere Aufgaben sind vielfältig und anpassbar – für Bewerber\\*innen mit Behinderung finden wir gemeinsam Lösungen, die ihre Fähigkeiten optimal fördern.\n  \n  \nDie wöchentliche Arbeitszeit beträgt 39 Stunden. Die Vergütung richtet sich nach den Richtlinien des Bundes über Praktikantenvergütungen.\n  \n  \nMit ihrer F",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.2,
+   "raw_score": 9.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ki",
+    "reputable employer",
+    "skills asked: python, llms, rag, docker, git"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "5ee4679c16593c18"
+  },
   {
    "source": "Linkedin",
    "title": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d)",
@@ -278,6 +303,54 @@
     "may require 6+ months"
    ],
    "key": "cb568a1b1f416918"
+  },
+  {
+   "source": "Indeed",
+   "title": "Pflichtpraktikum im Bereich KI und Semantische Technologien",
+   "company": "Produktionsanlagen und Konstruktionstechnik",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.fraunhofer.de/job/Berlin-Pflichtpraktikum-im-Bereich-KI-und-Semantische-Technologien-10587/1466681733/",
+   "posted": "2026-12-16",
+   "description": "Die Fraunhofer-Gesellschaft ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft – genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen.\n\nMit ihrer Fokussierung auf zukunftsrelevante Schlüsseltechnologien sowie auf die Verwertung der Ergebnisse in Wirtschaft und Industrie spielt die Fraunhofer-Gesellschaft eine zentrale Rolle im Innovationsprozess. Als Wegweiser und Impulsgeber für innovative Entwicklungen und wissenschaftliche Exzellenz wirkt sie mit an der Gestaltung unserer Gesellschaft und unserer Zukunft.\n\nSeit 50 Jahren steht das Fraunhofer-Institut für Produktionsanlagen und Konstruktionstechnik in Berlin für Exzellenz in der Produktionswissenschaft. Wir widmen uns der Verbindung von Wissenschaft und Praxis im Bereich industrieller Produktion und bieten anwendungsorientierte Systemlösungen für die ganze Bandbreite industrieller Aufgaben – von der Produktentwicklung über den Produktionsprozess, die Instandhaltung von Investitionsgütern und die Wiederverwertung von Produkten bis hin zu Gestaltung und Management von Fabrikbetrieben.\n\n  \n\nDas Geschäftsfeld Virtuelle Produktentstehung perfektioniert vorhandene Lösungen und findet neue Wege, einen durchgängigen Informationsfluss über den gesamten Produktlebenszyklus zu gewährleisten. Dafür entwickeln und optimieren wir innovative Technologien für das Product Lifecycle Management (PLM), unter anderem durch den Einsatz künstlicher Intelligenz und semantischer Technologien.\n\nUnterstützen Sie das Geschäftsfeld der Virtuellen Produktentstehung ab dem nächstmöglichen Zeitpunkt und werden Sie Teil des IPK!\n\n  \n\n**Hier sorgst Du für Veränderung**\n\n* Unterstützung bei der Entwicklung und Implementierung KI-basierter Demonstratoren für industrielle Anwendungen,\n* Entwicklung und Implementierung von Retrieval-Augmented-Generation-(RAG-)Ansätzen unter Einsatz von Large Language Models (LLMs),\n* Modellierung und Integration von Wissensgraphen und Ontologien für technische Anwendungsfälle,\n* Entwicklung von Backend-Komponenten und Schnittstellen zur Integration unterschiedlicher Datenquellen, KI-Modelle und Wissensrepräsentationen,\n* Unterstützung bei der Evaluation, Dokumentation und Weiterentwicklung der implementierten Lösungen.\n  \n\n**Hiermit bringst Du Dich ein**\n\n* Studium der Fachrichtung Informatik, Data Science, Künstliche Intelligenz, Informationstechnik im Maschinenwesen oder einer vergleichbaren Fachrichtung,\n* Gute Programmierkenntnisse in Python und Erfahrung in der Softwareentwicklung,\n* Grundkenntnisse im Bereich Machine Learning und künstliche Intelligenz,\n* Interesse an Large Language Models (LLMs), semantischen Technologien und deren Anwendung im Engineering,\n* Gute Deutsch- oder Englischkenntnisse,\n* Selbstständige und strukturierte Arbeitsweise, Lernbereitschaft und Teamfähigkeit.\n  \n\n**Vorteilhaft, aber nicht zwingend erforderlich:**\n\n* Erfahrung mit RAG, Embedding-Modellen oder Vektordatenbanken,\n* Kenntnisse im Bereich Ontologien, Wissensgraphen und Semantic Web Technologies (RDF, OWL, SPARQL),\n* Erfahrung in der Backend-Entwicklung (REST APIs, FastAPI) sowie im Umgang mit Docker und Git.\n  \n\n**Was wir für Dich bereithalten**\n\n* Mitarbeit in der Spitzenforschung in Kooperation mit Industriepartnern,\n* Die Möglichkeit zum eigenverantwortlichen Arbeiten und Einbringung eigener Ideen,\n* Arbeiten im wissenschaftlichen Umfeld mit einer aufgeschlossenen Arbeitsatmosphäre,\n* Möglichkeit zum Verfassen der Bachelor- oder Masterarbeit am Institut.\n  \n\nWir wertschätzen und fördern die Vielfalt der Kompetenzen unserer Mitarbeitenden und begrüßen daher alle Bewerbungen – unabhängig von Alter, Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion, Weltanschauung, Behinderung sowie sexueller Orientierung und Iden",
+   "job_type": "fulltime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.3,
+   "raw_score": 7.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ki",
+    "skills asked: python, llms, rag, docker, git"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "e3ebbc1937ba8c93"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Projektportfoliomanagement & Analytics (w/m/d)",
+   "company": "KPMG IT Service GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4484545374",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.4,
+   "raw_score": 4.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: analytics",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "bb7f8eaaf4ef0541"
   },
   {
    "source": "career page (terralayr)",
@@ -347,6 +420,77 @@
    ],
    "flags": [],
    "key": "95fd98055fd72ebd"
+  },
+  {
+   "source": "Indeed",
+   "title": "Mandatory internship in the field of machining 1",
+   "company": "Production Systems and Design Technology",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.fraunhofer.de/job/Berlin-Mandatory-internship-in-the-field-of-machining-1-10587/1466681833/",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: machine learning, ki, künstliche intelligenz, data scien",
+    "skills asked: python, llms, rag, docker, git"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "5658f5c43f6123b3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum / Werkstudent HR Analytics und Controlling (w/m/d)",
+   "company": "KPMG Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4435433008",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics",
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (hr, controlling)"
+   ],
+   "key": "bce726f3f141bfee"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Um uns bei unserer Mission zu unterstützen, suchen wir zum nächstmöglichen Zeitpunkt einen ambitionierten Werkstudenten (m/w/d) Projektentwicklung Solar",
+   "company": "Photovoltaik",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209428",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: solar"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "defee8b254250bdb"
   },
   {
    "source": "Linkedin",
@@ -475,6 +619,156 @@
    ],
    "flags": [],
    "key": "0ba6a53891a44346"
+  },
+  {
+   "source": "career page (Fraunhofer)",
+   "title": "Mandatory internship in the field of machining 1",
+   "company": "Fraunhofer",
+   "location": "Berlin",
+   "url": "https://jobs.fraunhofer.de/job/Berlin-Mandatory-internship-in-the-field-of-machining-1-10587/1466681833/",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "career page (Fraunhofer)"
+   ],
+   "score": 0.0,
+   "raw_score": -1.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "54cfb1dea7d75e31"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Wirtschaftsingenieurwesen (m/w/d)",
+   "company": "WBM Wohnungsbaugesellschaft Berlin-Mitte mbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503059423",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "373d12697e62d0d8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Business Intelligence – Home & Living E-Commerce",
+   "company": "CHECK24",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503066725",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "2fd29f47bcc98695"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Data Center Network Operations (uvGE)",
+   "company": "Bundesdruckerei-Gruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503077815",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "e1944c1fb0c4e391"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Banksteuerung Risikomanagement (m/w/d)",
+   "company": "S-Kreditpartner",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503090414",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "13a63e9082ede5e4"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Pflichtpraktikum im Marketing für globale sportswear brand",
+   "company": "Marketing",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209413",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "ea9dcc056e0f1aa4"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Beschäftigung mit 40 Monatsstunden",
+   "company": "Fakultät VI - Planen Bauen Umwelt, Institut für Bauingenieurwesen - Fachgebiet Grundbau und Bodenmechanik",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/206468",
+   "posted": "2026-08-10",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "540e17c9dd55cd5f"
   },
   {
    "source": "Linkedin",
