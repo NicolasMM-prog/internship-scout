@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T01:25:46+01:00",
+ "hours_old": 72,
+ "counts": {
+  "raw": 1233,
+  "kept": 398,
+  "merged": 280,
+  "new": 11
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 34,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 21,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 239,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 108,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 345,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 159,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498687585",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich\n**Consulting**\nsuchen wir dich\n**zum nächstmöglichen Zeitpunkt**\nals\n**Praktikant Sales & Business Development – Customer Growth & AI (w/m/d).**\n\n**Das erwartet dich**\n\n**Vertrieb**\n– Du unterstützt aktiv unsere Vertriebsaktivitäten, identifizierst potenzielle Kund:innen und neue Geschäftsmöglichkeiten und bereitest Kundentermine, Pitches und Angebote vor.\n\n**Geschäftsentwicklung**\n– Du analysierst Märkte, Unternehmen und Trends, recherchierst relevante Ansprechpartner:innen und entwickelst gemeinsam mit uns neue Go-to-Market-Ansätze und Sales Opportunities.\n\n**Kundenbeziehung**\n– Du unterstützt bei der Weiterentwicklung bestehender Accounts und bringst dich von der ersten Opportunity über die Angebotserstellung bis zur Vorbereitung von Kundengesprächen ein.\n\n**Kundenprojekte**\n– In Kundenprojekten zu Customer Experience, CRM, Loyalty und Omnichannel arbeitest du bei Recherchen, Analysen, Benchmarks und Kundenpräsentationen mit.\n\n**AI & Innovation**\n– Du recherchierst und bewertest GenAI- und Agentic-AI-Use-Cases für Customer Engagement, Sales & Service Excellence und Revenue Growth.\n\n**Das bringst du mit**\n\n* Du absolvierst ein Masterstudium der Wirtschafts- oder Ingenieurwissenschaften oder eines vergleichbaren Studiengangs.\n* Durch Praktika, Werkstudententätigkeiten oder Projekte hast du idealerweise erste Erfahrungen in Vertrieb, Business Development, Strategie, Marketing oder Beratung gesammelt.\n* Du interessierst dich für Customer Growth, GenAI und Agentic AI; erste Erfahrungen mit AI-Tools sowie sichere Excel- und PowerPoint-Kenntnisse sind von Vorteil.\n* Sehr gute Deutsch- und Englischkenntnisse ermöglichen dir die Zusammenarbeit mit Kund:innen und in internationalen Projektteams.\n* Mit deiner analytischen und strukturierten Arbeitsweise, Kommunikationsstärke sowie Eigeninitiative kannst du dich schnell in neue Themen einarbeiten und aktiv auf andere Menschen zugehen.\n\n**Deine Benefits**\n\n**Kultur**\n\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.  \n  \n\n**Flexibilität**\n\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.  \n  \n\n**Masterförderung**\n\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.  \n  \n\n**KiT**\n\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n  \n**Das ist noch nicht alles**\n\n– Wir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Als Teil unseres Customer Transformation Teams berätst du unsere Kunden in den Bereichen Marketing, Preisgestaltung, Sales, Commerce und Service. Dafür setzen wir unter anderem auf innovative Cloud-Plattformen und sind beispielsweise globaler Partner von Salesforce und SAP. In unserem interdisziplinären Team unterstützt du unsere Kunden dabei in allen Projektphasen – von der Konzeption bis hin zur Implementierung un",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.2,
+   "raw_score": 9.0,
+   "tier": "top",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "AI/data: ai",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "af2200ecb58a5141"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Risk & Regulation Banken (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487912469",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich \n**Consulting**\n\n\nsuchen wir dich\n zum\n**nächstmöglichen Zeitpunkt**\nals \n**Praktikant Risk & Regulation Banken (w/m/d).**\n\n \n\n**Das erwartet dich**\n\n**Beratung**\n– Im Bereich Riskmanagement unterstützt du bei mathematischen Fragestellungen sowie bei der Bewertung, der Quantifizierung und der Modellierung von Risiken. Dabei baust du Expertise in den Bereichen Kapitalmärkte und Kreditgeschäfte auf.\n\n**Regulatory Management**\n– Ob Credit, Market, Liquidity oder Operational Risk - hier unterstützt du in Projekten bei deutschen, europäischen und internationalen Banken. Du begleitest unsere Kunden über die gesamte Prozesskette von der Analyse der strategischen Auswirkungen auf das Geschäftsmodell bis hin zur Umsetzung in der Gesamtbank inklusive der IT-Infrastruktur.\n\n**Vielfalt**\n– Du unterstützt uns bei Datenauswertungen und der Aufarbeitung von Fachthemen. Gleichzeitig lernst du die Kredit-, Risikomanagement- und Handelsbereiche unserer international agierenden Kunden kennen und hilfst bei der Sicherstellung angemessener Prozesse im Front-, Middle- und Backoffice.\n\n**Projekte**\n– Du wirst in die Mandats- und Projektarbeit eingebunden und bekommst Einblicke über die Verantwortung gegenüber Mandanten und Markt.\n\n**Das bringst du mit**\n\n* Du befindest dich in einem Studium der Wirtschaftswissenschaften, des Wirtschaftsingenieurwesens, der (Wirtschafts-) Mathematik oder der Naturwissenschaften und hast Schwerpunkte in den Bereichen Banking, Wirtschaftsprüfung, Risikomanagement, Regulierung oder Finanzmathematik gewählt.\n* Du studierst mindestens im zweiten Semester oder befindest dich in einem Gap Year zwischen Bachelor und Master.\n* Die Geschäftsmodelle und die Steuerung einer Bank faszinieren dich ebenso wie die Interaktion in einem internationalen Umfeld und das Geschehen an den globalen Finanzmärkten.\n* Einschlägige praktische Erfahrungen durch Praktika oder eine Bankausbildung sind wünschenswert, aber keine Voraussetzung.\n* Sehr gute analytische Fähigkeiten und Kommunikationsstärke in Deutsch und Englisch, die dich in die Lage versetzen, komplexe Sachverhalte zu verstehen und zu erklären, zeichnen dich aus.\n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n\n**Flexibilität**\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten. \n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.\n\n**KiT**\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n\n**Das ist noch nicht alles –**\nWir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Dabei schaffen wir auf Grundlage unserer Werte eine positive Arbeitsatmosphäre, in der individuelle Bedürfnisse und gegenseitige Rücksichtnahme im Vordergrund stehen und Freiraum für deine Entwicklung und ",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "energy business role: regulat",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "7e59d77e602f749d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Subsidy Advice Financing Investment and innovative Projects (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487916306",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich \n**Steuerberatung**\n\nsuchen wir dich \n**zum**\n**nächstmöglichen Zeitpunkt**\nals\n**Werkstudent Subsidy Advice Financing Investment and innovative Projects (w/m/d)**\n.\n\n**Das erwartet dich**\n\n**Internationalität**\n– Du unterstützt unser Competence Team Finanzierungsberatung und betreust Start Ups sowie nationale und internationale Mandanten bei gewerblichen und öffentlichen Investitions- und Infrastrukturvorhaben.\n  \n\n**Selbstständigkeit**\n– Deine erfahrenen Teamkolleg:innen arbeiten dich ein und unterstützen dich fortlaufend, damit du dich selbstständig sowohl bei der Bearbeitung von Aufträgen als auch der Akquisition neuer Aufträge in verschiedenen Tätigkeitsbereichen einbringen kannst.\n  \n\n**Vielfalt**\n – Dein Tätigkeitsbereich betrifft insbesondere Start Ups sowie gewerbliche und öffentliche Investitions- und Infrastrukturvorhaben. Dabei leistest du deinen individuellen Beitrag bei Analysen zu Finanzierungs- und Fördermöglichkeiten, der strukturellen Abgrenzung von Projekten, sowie der Beurteilung finanzieller und förderrechtlicher Sachverhalte.\n\n**Das bringst du mit**\n\n* Du studierst Wirtschaftswissenschaften, Rechtswissenschaften, Ingenieurwissenschaften, Wirtschaftsingenieurwesen oder einen vergleichbaren Studiengang.\n* Du studierst mindestens im dritten Semester oder befindest dich in einem Gap Year zwischen Bachelor und Master.\n* Du verfügst über sehr gute Englischkenntnisse in Wort und Schrift.\n* Du zeichnst dich durch hohe analytische Fähigkeiten aus, um so komplexe Themenstellungen zu bewältigen.\n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern. \n  \n\n**Flexibilität**\n\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an. \n  \n\n**KiT**\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n  \n\n**Das ist noch nicht alles**\n– Wir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Wir entwickeln individuelle und bedarfsgerechte Lösungen für Unternehmen. Zu unseren Kunden zählen Unternehmen jeder Größe, Branche und Rechtsform, auf nationaler und internationaler Ebene. Wir sind dort, wo sie uns brauchen. Starte bei PwC mit einem abwechslungsreichen Job für Jurist:innen mit Steuerberatungs-Expertise. Das Aufgabenspektrum reicht von der laufenden Steuerberatung über die Entwicklung nachhaltiger Steuer-, Finanz- und Anlagestrategien bis hin zur Unterstützung eines steueroptimierten Personalmanagements. Freue dich auf vielfältige Aufgaben und ein modernes Arbeitsumfeld in der Rechtsberatung bei PwC.\n\n**Kontakt**\n\nDu hast Fragen zu dieser Position oder deiner Bewerbung?\n\nMelde dich gerne bei\n**uns**\nunter\n**+49 1514 2432183**",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "energy business role: financ, investment",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "4b17e4ebbcda874d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Financial Services Consulting - Transformation (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4486364981",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich\n**Consulting**\nsuchen wir dich zum\n**nächstmöglichen Zeitpunkt**\nals\n**Praktikum Financial Services Consulting - Transformation (w/m/d).**\n\n \n\n**Das erwartet dich**\n\n**Projekte**\n– PwC ermöglicht es dir, in einem hoch motivierten Beraterteam in vielfältigen Projekten mitzuwirken, Themen eigenverantwortlich zu erarbeiten und die Projektpraxis kennenzulernen.\n**Finanzberatung**\n– Du unterstützt uns zum Beispiel bei der Durchführung von nationalen und internationalen Beratungsprojekten bei Banken, Finanzdienstleistern, Versicherern und Asset Managern.\n**Teamarbeit**\n– In unserer täglichen Zusammenarbeit setzen wir auf Teamwork. Dazu bringst du dich aktiv ins Team ein und unterstützt uns dabei, effizient zu arbeiten, weiter zu wachsen und unsere Kompetenzen erfolgreich auszubauen.\n**Vielfältigkeit**\n– Über die Projektarbeit hinaus lernst du die Bandbreite unserer Financial-Services-Beratung kennen und bringst dich in Themenfeldern wie Kredit und Finanzierung, Investment und Vorsorge, Embedded Finance, Versicherung, Technology und Engineering oder Sales und Services aktiv ein.\n\n**Das bringst du mit**\n\n* Du hast das dritte Fachsemester deines Studiums des (Wirtschafts-) Ingenieurwesens, der Wirtschaftswissenschaften, der (Wirtschafts-) Informatik, der Naturwissenschaften oder einer vergleichbaren Fachrichtung abgeschlossen.\n* Du interessierst dich für die Finanzbranche sowie für Geschäftsprozesse und IT-Systeme. Idealerweise hast du mehr als sechs Monate einschlägige Erfahrung durch Praktika in der Finanzbranche oder Unternehmensberatung oder eine abgeschlossene Bank- oder Versicherungsausbildung.\n* Neben analytischen Fähigkeiten bist du geübt im Umgang mit großen Datenmengen und in der Erstellung von präzisen Berichten oder Präsentationen daraus.\n* Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift runden dein Profil ab\n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n\n**Flexibilität**\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.\n\n**KiT**\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n\n**Das ist noch nicht alles –**\nWir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Als Teil unseres Financial Services Transformation Teams berätst du Finanzdienstleister wie Banken, Versicherungen, Asset Manager oder FinTechs z. B. bei der Digitalisierung von Geschäftsprozessen, der Einführung von IT-Infrastrukturen, der Optimierung der Customer Journey bis hin zu strategischen und regulatorischen Themen im Bereich Nachhaltigkeit. Dabei bildest du die Schnittstelle zwischen Technologie und Strategie und agierst als vertrauensvolle Ansprechperson. Werde Teil eines harm",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "energy business role: financ",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "d90c463331f1edfd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum / Werkstudent IT-Beratung Public Sector (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487910550",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich \n**Consulting**\n\nsuchen wir dich zum\n**Dezember 2026**\n als \n\n**Praktikant / Werkstudent IT-Beratung Public Sector (w/m/d)**\n**.**\n \n\n \n\n**Das erwartet dich**\n\n**Beratung**\n– Du unterstützt unsere Teams aus Berater:innen in Digitalisierungsprojekten von der Strategie bis hin zur Umsetzung. Es erwarten dich spannende Themen rund um die digitale Transformation bei Bund, Ländern und Kommunen sowie Hochschulen und Non-Profit-Organisationen.\n\n**Transformation**\n– Du kannst aktiv an der Entwicklung vielfältiger Themengebiete im öffentlichen Sektor mitwirken. Hierzu zählen die Digitalisierung von Organisationen und Smart Cities sowie die Auseinandersetzung mit Technologien wie Künstlicher Intelligenz, Data Analytics oder Internet of Things.\n\n**Innovation**\n– Gemeinsam mit deinem Team gestaltest du den öffentlichen Sektor von morgen. Je nach Einsatzbereich sowie deinen Interessen und Fähigkeiten unterstützt du bei der Ausgestaltung von Strategien und Konzepten bis hin zur Implementierung und Optimierung von Systemen und Lösungen.\n\n \n\n**Das bringst du mit**\n\n* Du studierst (Wirtschafts-) Informatik, (Wirtschafts-) Ingenieurwissenschaften, Mathematik, Physik oder einen vergleichbaren Studiengang und hast mindestens das dritte Fachsemester erfolgreich abgeschlossen.\n* Du besitzt durch relevante Studienschwerpunkte oder berufliche Praktika tiefgehende Kenntnisse in Bereichen wie digitaler Transformation, Anforderungsanalysen, agilen Projektmanagement-Methoden, moderner IT-Architektur, fortschrittlichen Cloud-Technologien und Künstlicher Intelligenz.\n* Du hast leidenschaftlich Interesse an digitalpolitischen Themen und hast den Antrieb, durch Technologie einen gesellschaftlichen Mehrwert zu schaffen. Du hast vertieftes Interesse daran, dich intensiv mit IT und zukunftsweisenden Technologien auseinanderzusetzen.\n* Sowohl mündlich als auch schriftlich kommunizierst du sicher, fließend und sehr gut in deutscher sowie gut in englischer Sprache und verfügst über die Flexibilität und Anpassungsfähigkeit, die in einem dynamischen Beratungsumfeld erforderlich sind.\n* Du möchtest uns über einen Zeitraum von mindestens 3 Monaten unterstützen.\n\n \n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n\n**Flexibilität**\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.\n\n**KiT**\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n\n**Das ist noch nicht alles –**\nWir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\n \n\n \n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Als Teil unseres Public & Energy Transformation Teams hilfst du Organisationen dabei, sowohl ihre Arbeit als auch ihre Arbeitsweise grundlegend zu verändern, um ihren Platz in der Zuk",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.2,
+   "raw_score": 5.2,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, energie, flexibilit, nachhaltig",
+    "AI/data: data analy, optimi, analytics",
+    "energy x AI crossover",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "aa94af9f45c3a0af"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Public Sector Consulting: Digitale Infrastrukturen (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487916394",
+   "posted": "2026-12-15",
+   "description": "Für unseren Geschäftsbereich \n**Consulting**\n\n\nsuchen wir dich zum\n \n**nächstmöglichen Zeitpunkt**\nals\n**Praktikant Public Sector Consulting: Digitale Infrastrukturen (w/m/d).**\n\n**Das erwartet dich**\n\n**Spannende Beratungsprojekte**\n– Du unterstützt Bundesministerien, öffentliche Institutionen und Unternehmen dabei, die (digitale) Infrastruktur in Deutschland zukunftsfähig zu gestalten. Dabei arbeitest du an aktuellen Fragestellungen rund um digitale Infrastrukturen, leistungsfähige Netze und die Digitalisierung öffentlicher Prozesse, wie z. B. beim Ausbau resilienter Infrastrukturen, der Ansiedelung von Rechenzentren, der Beschleunigung von Planungs- und Genehmigungsverfahren oder der Umsetzung großer staatlicher Förderprogramme.\n  \n**Umfangreiche Erfahrung**\n– Du wirkst aktiv in Beratungsprojekten mit und unterstützt das Team entlang des gesamten Projektlebenszyklus – von der Analyse über die Konzeption bis zur Umsetzung. Thematische Schwerpunkte deiner Arbeit können u.a. sein: Weiterentwicklung digitaler und kritischer Infrastrukturen (z. B. Telekommunikation, Rechenzentren, Energie- und Dateninfrastrukturen), Unterstützung bei der Konzeption und Umsetzung von Förderprogrammen und Digitalisierungsinitiativen, Analyse und Optimierung von Verwaltungsprozessen im Kontext von Digitalisierung sowie Planungs- und Genehmigungsverfahren, Bewertung regulatorischer und wirtschaftlicher Rahmenbedingungen für Infrastruktur- und Digitalisierungsvorhaben.\n  \n**Konzeption und Analyse**\n– Du führst strukturierte Analysen (z. B. zu Ausbau-, Markt- oder Förderstrukturen) durch, bereitest Ergebnisse adressatengerecht auf und der Entwicklung konkreter Handlungsempfehlungen für unsere Kunden mit.\n  \n**Stakeholder-Einbindung**\n– Du unterstützt bei der Vorbereitung und Durchführung von Workshops und Abstimmungen mit Vertretern aus Verwaltung, Politik und Wirtschaft.\n  \n**Individuelle Stärken**\n– Du bringst deine Fähigkeiten insbesondere in den Bereichen Analyse, Strukturierung, Projektmanagement und Kommunikation ein und entwickelst diese im Projektkontext gezielt weiter.\n\n**Das bringst du mit**\n\n* Du studierst Wirtschafts-, Politik-, Verwaltungs-, Kommunikationswissenschaften oder einen vergleichbaren Studiengang und hast dein bisheriges Studium erfolgreich absolviert.\n* Du hast erste praktische Erfahrungen, idealerweise im (studentischen) Beratungsumfeld, im Projektmanagement oder in der Zusammenarbeit mit öffentlichen Institutionen gesammelt.\n* Du verfügst über ausgeprägte analytische und konzeptionelle Fähigkeiten sowie eine strukturierte und eigenständige Arbeitsweise.\n* Du bist in der Lage, komplexe Inhalte verständlich aufzubereiten und adressatengerecht zu kommunizieren.\n* Du arbeitest gerne im Team, übernimmst Verantwortung und bringst Eigeninitiative mit.Du verfügst über sehr gute Kenntnisse in den gängigen MS Office-Anwendungen (insb. PowerPoint, Excel und Word) und hast erste Erfahrung im Umgang mit KI-Tools (z. B. für Recherche, Analyse oder Textarbeit).\n* Du hast Grundkenntnisse in der Datenanalyse, einen sicheren Umgang mit digitalen Anwendungen und bist bereit, dich in neue Themen und Tools einzuarbeiten.\n* Du stehst für mindestens drei Monate für ein Praktikum zur Verfügung.\n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n  \n\n\n**Flexibilität –**\nIn Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n  \n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus biete",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.2,
+   "raw_score": 5.2,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, energie, flexibilit, nachhaltig",
+    "AI/data: ki, datenanaly, optimi",
+    "energy x AI crossover",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "95fd98055fd72ebd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in / Werkstudent:in Risikomanagement (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498678957",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.2,
+   "raw_score": 2.7,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "AI/data: ki, data analy, datenanaly, simulation",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "7cbd54f24b00aaf6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Bereich Forschung & Innovation für Cybersicherheit (w/m/d)",
+   "company": "VDI/VDE Innovation + Technik GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501481869",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: forschung"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6f0d555c0966fc0c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in IT-Development",
+   "company": "Deutsche Bahn",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4485287642",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, künstliche intelligenz, python",
+    "reputable employer",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "cb75db3546da5266"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum im Filmvertrieb",
+   "company": "Picture Tree International GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4500305742",
+   "posted": "2026-12-14",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "be08815a8fc3305a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Bereich Forschung & Innovation für Kommunikationstechnologien (w/m/d)",
+   "company": "VDI/VDE Innovation + Technik GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501484769",
+   "posted": "2026-12-15",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: forschung"
+   ],
+   "flags": [
+    "off-target function (kommunikation)",
+    "working student (part-time) role"
+   ],
+   "key": "8d8e9b49ace84204"
+  }
+ ]
+}
