@@ -1,49 +1,48 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T07:45:44+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-17T08:47:10+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1240,
-  "kept": 303,
-  "merged": 238,
-  "new": 21,
-  "web_search_added": 2
+  "raw": 1271,
+  "kept": 314,
+  "merged": 216,
+  "new": 23
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 23,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 2,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 1,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 40,
+   "count": 15,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 1,
+   "count": 13,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
@@ -55,13 +54,13 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 14,
+   "count": 16,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 0,
+   "count": 11,
    "error": ""
   },
   {
@@ -73,19 +72,19 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 13,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 4,
+   "count": 12,
    "error": ""
   },
   {
@@ -114,9 +113,9 @@
   },
   {
    "source": "Fraunhofer (career site)",
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.fraunhofer.de', port=443): Max retries exceeded with url: /search/?q=Praktikum&locationsearch=Berlin (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.fraunhofer.de', port=443) at 0x7f5429ead910>, 'Connection to jobs.fraunhofer.de timed out. (connect timeout=30)'))"
+   "ok": true,
+   "count": 12,
+   "error": ""
   },
   {
    "source": "50Hertz (career site)",
@@ -225,12 +224,6 @@
    "ok": true,
    "count": 119,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 2,
-   "error": ""
   }
  ],
  "new": [
@@ -281,6 +274,33 @@
    ],
    "flags": [],
    "key": "80af3d16316d3836"
+  },
+  {
+   "source": "career page (1KOMMA5°)",
+   "title": "Praktikant:in Central Operations (m/w/d)",
+   "company": "1KOMMA5°",
+   "location": "Berlin",
+   "url": "https://1komma5grad.jobs.personio.de/job/2938008",
+   "posted": "2026-12-16",
+   "description": "**1KOMMA5°**\nBei\n**1KOMMA5°**\nbauen wir Europas führende Energie-Software-Plattform\n**“Heartbeat”**\nund schaffen so ein\n**virtuelles Kraftwerk**\n, das Photovoltaik, Stromspeicher, Wärmepumpen und Ladesäulen der Kunden verknüpft und so die Rentabilität vernetzter Kundenanlagen deutlich erhöht. Wir bieten Kunden zudem einen \"\n**One-Stop-Shop\"**\nfür den Kauf und die Installation individueller und intelligenter Energie-Systemlösungen, damit jeder Haushalt und jedes Unternehmen schnell und professionell klimaneutral wohnen, heizen und mobil sein kann. Gleichzeitig arbeiten wir in unserer Technologie-Sparte an der Weiterentwicklung und dem Ausbau der Heartbeat-Software, um Kunden\n**weltweit**\nmit dem Strommarkt zu vernetzen und so immer den\n**günstigsten und saubersten Stromtarif**\nanbieten zu können.\n  \n  \n**Hast du Lust, die Energierevolution mit uns anzugehen? Dann bewirb dich jetzt und werde Teil unserer Mission!**\n**Deine Position**\n\n* End-to-End Projektsteuerung: Du begleitest unsere Kundenprojekte entlang der gesamten operativen Wertschöpfungskette und sorgst dafür, dass vom Projektstart bis zur erfolgreichen Umsetzung alles reibungslos läuft.\n* Zentrale Schnittstelle: Als wichtige Ansprechperson verbindest du Kund:innen, unsere Standorte und interne Teams, stimmst dich eng mit allen Beteiligten ab und löst auftretende Engpässe direkt und pragmatisch.\n* Termin- & Ablaufmanagement: Du behältst Materialanlieferungen, Meilensteine und operative Prozesse jederzeit im Blick – erkennst du potenzielle Verzögerungen, greifst du frühzeitig ein, bevor es hakt.\n* Datenbasierte Steuerung & Reporting: Du wertest relevante operative Kennzahlen (KPIs) aus, leitest daraus konkrete Maßnahmen ab und hältst alle Stakeholder durch regelmäßige Reportings auf dem Laufenden.\n* Prozessaufbau & Eigenverantwortung: In einer schnell wachsenden Abteilung übernimmst du eigene Teilprojekte und gestaltest den Aufbau sowie die Optimierung neuer Strukturen und Abläufe aktiv mit.\n\n**Dein Profil**\n\n* Verfügbarkeit: Du hast Zeit und Lust, uns für 3 bis 6 Monate im Rahmen eines Pflicht- oder freiwilligen Praktikums zu unterstützen.\n* Studium: Du befindest dich in einem laufenden Studium im Bereich Wirtschaftsingenieurwesen, einer technischen Fachrichtung oder BWL/VWL (bei einem rein wirtschaftswissenschaftlichen Fokus bringst du idealerweise bereits erste technische oder operative Berührungspunkte mit).\n* Praxiserfahrung: Du konntest schon erste praktische Luft schnuppern – zum Beispiel durch vorangegangene Praktika oder Werkstudententätigkeiten.\n* Kommunikationsstärke: Du gehst offen und proaktiv auf Kund:innen und Kolleg:innen zu, findest klare Worte und trittst stets freundlich, aber bestimmt auf.\n* Hands-on-Mentalität: Du wartest nicht auf kleinteilige Anweisungen, sondern erkennst, wo Arbeit anfällt, und übernimmst Verantwortung. Wenn es mal hektisch wird, bewahrst du einen kühlen Kopf.\n* Lernbereitschaft & Mindset: Du hast echte Begeisterung für operative Themen, denkst in Prozessen und scheust dich nicht, dich tief in komplexe technische Sachverhalte einzuarbeiten – eine steile Lernkurve motiviert dich.\n\n**Benefits**\n\n* Du hast die Möglichkeit in unserem brandneuen Büro in Berlin zu arbeiten und nach Abstimmung auch hybrid\n* Nutze dein technisches Equipment auch abseits der Arbeit in deiner Freizeit\n* Du bist Teil eines schnell wachsenden Unternehmens mit viel Entwicklungspotenzial, wo du eigenständig etwas aufbauen kannst und deinen Impact spürst\n* Bewege dich in flachen Hierarchien, übernimm schon während deiner Einarbeitung Verantwortung und arbeite direkt mit Teilen des Managements zusammen\n* Mit deiner Arbeit unterstützt du den Megatrend “Energie- und Mobilitätswende” und leistest einen konkreten Beitrag zum nachhaltigen Umbau unserer Energie-Infrastruktur\n* Sei aktiv und nutze das Angebot von über 7.600 Sportpartnern mit dem EGYM-Wellpass\n* Profitiere von Benefits & Rabatten durch Futurebens\n\n**Über uns**\nDie 1KOMMA5° Gruppe ist ein CleanTech Unic",
+   "job_type": "intern",
+   "sources": [
+    "career page (1KOMMA5°)",
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom, photovolta, speicher",
+    "AI/data: ai, ki, optimi",
+    "energy x AI crossover",
+    "priority company"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "c3fd66752e628062"
   },
   {
    "source": "Linkedin",
@@ -562,6 +582,27 @@
     "working student (part-time) role"
    ],
    "key": "af41819941ad7360"
+  },
+  {
+   "source": "Linkedin",
+   "title": "BRAND / SOCIAL MEDIA INTERN (full-/part-time; consumer brand pre-launch)",
+   "company": "GASOLINA",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501649618",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media)"
+   ],
+   "key": "d5a1fcc46889ffcf"
   },
   {
    "source": "Linkedin",
