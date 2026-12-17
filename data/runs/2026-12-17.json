@@ -1,0 +1,658 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:45:44+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1240,
+  "kept": 303,
+  "merged": 238,
+  "new": 19
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 23,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 40,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 13,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 252,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.fraunhofer.de', port=443): Max retries exceeded with url: /search/?q=Praktikum&locationsearch=Berlin (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.fraunhofer.de', port=443) at 0x7f5429ead910>, 'Connection to jobs.fraunhofer.de timed out. (connect timeout=30)'))"
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 108,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 337,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 158,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 119,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "DevXP Intern (April - September 2027)",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502194856",
+   "posted": "2026-12-16",
+   "description": "**Location**\n------------\n\nBerlin\n\n**Employment Type**\n-------------------\n\nIntern\n\n**Location Type**\n-----------------\n\nHybrid\n\n**Department**\n--------------\n\nTechnology and InnovationConnected Services\n\n  \n\n**About Us**\n============\n\nRivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.\n\nThe road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone.\n\nCandidates must be available full-time from April 1, 2027 - September 30, 2027.\n\n**Role Summary**\n\nThe DevXP (Developer Experience) team builds the tools, CI/CD pipelines and build systems that firmware and software engineers across Rivian and Volkswagen Group use every day. As a DevXP Intern, you will ship real tooling that makes builds faster and more reliable for thousands of developers, not a side project that sits on a shelf. You will own scoped pieces of work end to end, from design through code review to rollout, with day-to-day mentorship from an engineer on the team.\n\n**What We Offer**\n\n* Real production work: the tools you build will be used by thousands of engineers working on software-defined vehicles\n* A dedicated mentor from the engineering team, plus regular check-ins with your manager and midpoint and final feedback\n* Exposure to large-scale CI/CD and build infrastructure across a Rivian and Volkswagen Group joint venture\n* Intern cohort events such as team lunches and outings, some shared with Rivian interns\n\n**Responsibilities**\n\nThe essential functions of the position include, but are not limited to:\n\n* Build and maintain internal command-line tools and small web services (Python or Go) that engineers use in their daily workflow\n* Improve CI pipelines to cut build times, reduce flaky jobs and make failures easier to diagnose\n* Add pipeline health dashboards and alerts (e.g. Datadog, Grafana) so teams spot broken builds before they block others\n* Investigate build and pipeline failures by reading logs and unfamiliar code, and turn recurring issues into permanent fixes\n* Write clear documentation and READMEs so other developers can adopt the tools you build\n* Work with firmware and software engineers to understand their pain points and validate that your tooling solves them\n\n**Qualifications**\n\n* Currently enrolled in a Bachelor's program in Computer Science, Computer Engineering or a related field\n* Programming experience in at least one of Python, Go or C++, plus comfort with Bash or another scripting language\n* Comfortable working on the Linux command line\n* Familiarity with building or consuming REST APIs\n* At least one project you built that other people actually used, such as a CLI tool, bot, automation script, deployed web service or open-source contribution\n* Curious and comfortable digging into unfamiliar codebases and logs; asks for help early\n\n**Preferred Qualifications**\n\n* A prior internship, co-op or research role in software, DevOps, SRE or infrastructure; strong personal or open-source projects count just as much\n* Familiarity with AWS\n* Hands-on experience with Git workflows (branching, rebasing, merge requests) and Docker\n* Hands-on experience with CI/CD systems such as GitLab CI, GitHub Actions or Jenkins\n* Experience with Python web frameworks (FastAPI, Flask) and Postgres/SQL\n* Exposure to Kubernetes, build systems, or infrastructure as code (Terraform)\n* Experience with monitoring and observability tools such as Datadog or Grafana\n* A homelab or self-hosting setup, or any tooling you built that saved other developers time\n\n**Total Rewards**\n--------",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 4.3,
+   "raw_score": 3.9,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai, python",
+    "reputable employer",
+    "skills asked: python, sql, docker, git"
+   ],
+   "flags": [],
+   "key": "99b7c1c899e3b6c6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Factory Software Integration Engineering Intern (April - September 2027)",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502194855",
+   "posted": "2026-12-16",
+   "description": "**Location**\n------------\n\nBerlin\n\n**Employment Type**\n-------------------\n\nIntern\n\n**Location Type**\n-----------------\n\nHybrid\n\n**Department**\n--------------\n\nTechnology and InnovationSystems Integrations and Diagnostics\n\n  \n\n**About Us**\n============\n\nRivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.\n\nThe road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone.\n\nCandidates must be available full-time from April 1, 2027 - September 30, 2027.\n\n**Role Summary**\n\nRivian and Volkswagen Group Technologies is continuing to support new product launches and manufacturing capabilities. Factory Software is where vehicle software meets the production line: we make sure the software on a vehicle’s electronic control units is integrated, installed, commissioned and verified before a vehicle leaves the plant — and when a vehicle does not behave the way the specification says it should, we are the team that finds out why.\n\nAs a Factory Software Intern, you will work alongside our systems engineers on exactly that, with a focus on the analysis and tooling side of the work. You will take the diagnostic data, logs and network traces that come oﬀ vehicles in production and turn them into answers, and you will build the applications and automation that let the team reach those answers faster. You will own a piece of work end to end, with a mentor from the team, and you will see problems through from the first report to a change running in production.\n\n**Responsibilities**\n\n* Analyze issues that span vehicle ECUs, factory test equipment and vehicle networks (CAN, Ethernet, UDS), working alongside the engineers who own them.\n* Build and maintain internal tooling — compact Python and web applications that turn raw diagnostic, log and measurement data into something an engineer can act on.\n* Automate recurring analysis: gather the data belonging to a reported issue, test the stated explanation against it, and produce a structured, reviewable result.\n* Support software bring-up and commissioning activities on vehicles, from pilot builds through series production.\n* Document findings clearly and present them to engineering stakeholders across our own and our partners’ teams.\n* Work in our regular engineering workflow: version control, code review and the team’s issue tracking.\n\n**Qualifications**\n\n**Minimum Qualifications:**\n\n* Currently enrolled in a Bachelor’s or Master’s program in Computer Science, Computer Engineering, Electrical Engineering, Mechatronics, Automotive Engineering or a related field, and enrolled for the duration of the internship.\n* Solid programming skills in at least one language such as Python, C or C++.\n* Working knowledge of version control (Git) and a code review workflow.\n* Able to read a specification, a log file or a protocol description and reason independently about what a system is doing.\n* A structured, evidence-driven approach to problem solving: you form a hypothesis and test it against data rather than guessing.\n* Excellent communication skills in English. German is a plus for working with VWG teams in Berlin.\n* Comfort working in a fast-paced environment with incomplete information.\n\n**Preferred Qualifications:**\n\n* Coursework, project or hobby experience with networked embedded systems (CAN, LIN, Automotive Ethernet, UDS, DoIP).\n* Hands-on experience from a student engineering team (for example Formula Student), a robotics team, or a substantial personal hardware or software project.\n* Experience with Linux and the ",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 4.3,
+   "raw_score": 3.9,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai, data analy, llm, python",
+    "reputable employer",
+    "skills asked: python, llms, git"
+   ],
+   "flags": [],
+   "key": "3260753a1d04e86c"
+  },
+  {
+   "source": "Indeed",
+   "title": "Software Integration Engineering Intern (April 2027 - September 2027)",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c",
+   "posted": "2026-12-16",
+   "description": "**Location**\n------------\n\nBerlin\n\n**Employment Type**\n-------------------\n\nIntern\n\n**Location Type**\n-----------------\n\nHybrid\n\n**Department**\n--------------\n\nTechnology and InnovationSystems Integrations and Diagnostics\n\n  \n\n**About Us**\n============\n\nRivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.\n\nThe road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone.\n\nCandidates must be available full-time from April 1, 2027 - September 30, 2027.\n\n**Job Summary**\n\nAs a Software Integration Engineering Intern, you’ll get hands-on experience working with cutting-edge vehicle systems and automated test setups. You’ll collaborate with experienced engineers to design, build, and run automation that helps validate next-generation vehicle access and connectivity features. This internship offers the opportunity to apply your classroom knowledge in a real-world environment while learning how large-scale system testing and automation are done at RV Tech.\n\n  \n\n**Responsibilities**\n\n* Assist in developing and running automated test scripts across multiple vehicle platforms.\n* Support the setup and operation of automated vehicle test benches under engineer supervision.\n* Help monitor and maintain test setups, ensuring they are safe, reliable, and ready for daily use.\n* Contribute to debugging automation scripts and hardware issues as they arise.\n* Participate in creating dashboards and visualizations for test results.\n* Collaborate with cross-functional teams to implement new automation solutions and streamline testing workflows.\n* Learn how to work in a CI/CD and Python-based automation environment.\n\n**Qualification**\n\n* Currently pursuing a Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Electrical Engineering, Mechanical Engineering, or a related field.\n* Strong interest in automation, embedded systems, or vehicle technologies.\n* Basic programming experience in Python (bonus if you’ve used C/C++ or object-oriented concepts).\n* Curiosity about hardware-software integration and hands-on problem solving.\n* A proactive mindset with the ability to work both independently and collaboratively in a fast-paced environment.\n* Clear communication skills and a willingness to learn from feedback.\n* Prior experience with hardware interfacing, robotics, or automation projects (academic or personal).\n* Exposure to version control tools (like Git) or CI/CD systems.\n* Familiarity with data visualization tools (e.g., Allure, Grafana, or custom dashboards).\n\n**Total Rewards**\n-----------------\n\nWe build the exceptional — and we believe the people doing that work should be rewarded accordingly. In addition to a competitive base salary, full-time positions may be is eligible to participate in our annual company performance bonus program.\n\nPayments are discretionary and not guaranteed; actual amounts depend on company results and the terms of the plan in effect, and require active employment at the time of payout. This role is also eligible for equity in the form of Restricted Stock Units (RSUs), subject to board approval and the terms of our equity incentive plans, including applicable vesting requirements.\n\nIn addition to our compensation programs, we invest in our people with a comprehensive benefits package designed to support the health, wellbeing, and financial future for full-time employees — including health coverage, retirement savings, time off, and family planning programs. Offerings vary by country. **Learn more about our global ",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.3,
+   "raw_score": 3.9,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai, python",
+    "reputable employer",
+    "skills asked: python, git",
+    "start date matches spring 2027"
+   ],
+   "flags": [],
+   "key": "0cc03214819dbe74"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Vertragsmanagement Erneuerbare Energien dezentral (w/m/d)",
+   "company": "EnBW Energie Baden-Württemberg AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503237026",
+   "posted": "2026-12-16",
+   "description": "Über das Unternehmen\n  \n  \nWir suchen Menschen, die an die positive Kraft von Energie glauben und an ihre eigene Stärke, Dinge voranzubringen. Die wissen, wie wichtig Energie und Infrastruktur sind und wie groß die Möglichkeiten, mit ihnen Zukunft für alle zu gestalten. Denn wir sind genauso: Ein großes, tatkräftiges Unternehmen, das die Tür weit aufmacht für Menschen, die mit uns gemeinsam aus Ideen echte Veränderungen machen.\n  \n  \nUnser Angebot\n  \n  \n\n* Spannende und anspruchsvolle Aufgaben eröffnen vielfältige Perspektiven zur persönlichen Entwicklung\n* Kollegiale Zusammenarbeit im Team und moderne Arbeitsplätze zeichnen uns aus\n* Vielfältige Events bieten Austausch- und Netzwerkoptionen für unsere Studierenden im Rahmen des Studi-Energy-Programms\n* Flexible Arbeitszeitmodelle ermöglichen die Vereinbarkeit von Job und Studium\n* Attraktive Vergütungen eröffnen Möglichkeiten: 2.289,00 € mtl. brutto bei allen Praktika und Abschlussarbeiten und ab 16,- € je Stunde brutto bei Werkstudierendentätigkeiten im Bachelorstudium bzw. ab 18,- € brutto im Masterstudium\n\nVielfältige Aufgaben\n  \n  \n\n* Du übernimmst an unserem Standort in Berlin eigenständig administrative Kernaufgaben im Vertragsmanagement, insbesondere Postbearbeitung, Dokumentenablage und strukturierte Organisation\n* Administrative Tätigkeiten im Vertragsmanagement gehören zu deinem Aufgabengebiet. Zudem pflegst du Vertragsdaten sorgfältig in unseren Systemen und bereitest Unterlagen korrekt auf\n* Fristenüberwachung, Recherche zu Eigentumsverhältnissen sowie die gewissenhafte Mitarbeit bei Grundbuch- und Vertragsthemen übernimmst du zuverlässig\n* Die eigenständige Korrespondenz mit Grundstückseigentümerinnen sowie internen und externen Ansprechpartner\\*innen zählt zu deinen Aufgaben. Dabei kommunizierst du professionell und serviceorientiert\n* Du bringst dich aktiv in die Weiterentwicklung von Prozessen und Tools ein und testest neue Anwendungen im Tagesgeschäft\n\nÜberzeugendes Profil\n  \n  \nDu bist eingeschriebene\\*r Student\\*in in Fachrichtung Wirtschaftsrecht, Betriebswirtschaftslehre, Wirtschaftswissenschaften, Public Management, Verwaltungswissenschaften oder vergleichbares\n  \nDu bist an mindestens zwei festen Tagen pro Woche vor Ort in Berlin einsetzbar\n  \nFreude an wiederkehrenden administrativen Aufgaben verbindest du mit einer sehr genauen, gewissenhaften und verlässlichen Arbeitsweise\n  \nEigenständiges, strukturiertes und verantwortungsbewusstes Arbeiten ist für dich selbstverständlich\n  \nDu bist sicher im Umgang mit Microsoft Office und offen für neue digitale Tools\n  \nDu verfügst über sehr gute Deutschkenntnisse (mind. C1-Niveau)und kommunizierst adressatengerecht, auch bei komplexen Texten und Verträgen\n  \n  \nÜber den Bereich\n  \n  \nGemeinsam packen wir Dinge an, die uns auch morgen begleiten. Wir entwickeln intelligente Energieprodukte, machen unsere Städte nachhaltiger und treiben den Ausbau erneuerbarer Energien voran. Hier bei EnBW gibt es Raum für Gestaltung und Entfaltung.\n  \nDu möchtest die Transformation unseres Energiesystems aktiv mitgestalten? Nicht nur zuschauen, sondern selbst etwas gegen den Klimawandel tun und einen entscheidenden Beitrag zu einer nachhaltigen Zukunft leisten? Dann haben wir genau das Richtige für Dich!\n  \nWir suchen Dich, wenn du Spaß daran hast mit uns die Flächen für die Energiewende zu sichern. Im Exzellenzcenter Erneuerbare Energien dezentral schenken wir den Fachkompetenzen und deren Weiterentwicklung umfassende Aufmerksamkeit. Wir arbeiten kooperativ und flexibel zusammen, um unsere Projekte zum Erfolg zu führen.\n  \n  \nKontakt\n  \n  \nInteressiert? Jetzt online bewerben! Ein Anschreiben ist dafür nicht erforderlich, gegebenenfalls stellen wir ein paar jobspezifische Fragen in unserem Bewerbungsformular.Unser Recruitingteam stellt neben der EnBW für weitere Konzerngesellschaften ein. Bei Fragen steht Martin, Celine | celine.martin@netze-bw.de gerne zur Verfügung.Alle Menschen sind bei uns willkommen, egal welchen Geschlechts",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, erneuerbar",
+    "on your watchlist"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "0b486f2deff2a6f8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (f/m/d) in our Business Excellence team",
+   "company": "Vattenfall",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502162639",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.7,
+   "raw_score": 2.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, renewable, wind",
+    "reputable employer",
+    "skills asked: optimisation"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c7b6a108cae69578"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Werkstudent Data Analytics (m/w/d)",
+   "company": "Telefónica Germany GmbH & Co. OHG",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44636055-1216-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data analy, analytics"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a5866c8962d783ac"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Data Analytics (m/w/d)",
+   "company": "Telefónica Germany",
+   "location": "Teltow, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502141834",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data analy, analytics"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d8c811363426c19c"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Automatisierung SPS (m/w/d) Berlin",
+   "company": "ORmatiC GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=4afd658780ddd3d2",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, co2",
+    "AI/data: python, algorithm",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b60a5227b031f2e9"
+  },
+  {
+   "source": "Indeed",
+   "title": "Software Engineering Intern – Infotainment HMI Systems (April - September 2027)",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.4,
+   "raw_score": 1.9,
+   "tier": "other",
+   "reasons": [
+    "reputable employer",
+    "skills asked: git"
+   ],
+   "flags": [],
+   "key": "ca7d1b1a078919a9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (all genders) in der Managementberatung - Transport & Infrastruktur",
+   "company": "Porsche Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503085481",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "9daa3b29575d6199"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Agile Softwareentwicklung (w/m/d)",
+   "company": "Deutsche Bahn",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503043242",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "2f9ddb64d3645d84"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent (m/w/d) Banksteuerung Risikomanagement",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209455",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "af41819941ad7360"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Mechanical Engineer (Junior/ Intern) - Hands-on Prototyping and Test Rigs",
+   "company": "NeoCarbon",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501181465",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: climate, carbon, emission"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (mechanical)",
+    "may require 6+ months"
+   ],
+   "key": "51ced17749b46cb3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student - Government Relations (f/m/d)",
+   "company": "Focused Energy",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503211257",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "cc62e23c4d12107f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Themenfeld Umweltpsychologie und Transformationskonflikte (m/w/d)",
+   "company": "Institut für ökologische Wirtschaftsforschung (IÖW)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501180627",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "e033a8f744ee0531"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Strategic Finance & Strategy (all genders) – Universal Music Central Europe (‘UM CE’) – Universal Music GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490478519",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "346944c0b1c627c6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Strategic Partnerships & Digital Product Intern (m/f/d)",
+   "company": "Start2 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502136593",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "99658181b0a81079"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Legal Trainee (m/w/d), DE Legal",
+   "company": "Amazon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503234910",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (legal)"
+   ],
+   "key": "9a2bd0a9cfef7f49"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Social Media Management (all genders) – SPARKD – Universal Music GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493025910",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media)"
+   ],
+   "key": "996897f642a692ce"
+  }
+ ]
+}
