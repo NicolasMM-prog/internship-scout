@@ -6,7 +6,8 @@
   "raw": 1240,
   "kept": 303,
   "merged": 238,
-  "new": 19
+  "new": 21,
+  "web_search_added": 2
  },
  "health": [
   {
@@ -224,9 +225,63 @@
    "ok": true,
    "count": 119,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 2,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "Working Student / Intern - Energy Trading (all genders)",
+   "company": "Elli (Volkswagen Group Charging)",
+   "location": "Berlin",
+   "url": "https://jobs.volkswagen-group.com/Elli/job/Berlin-Working-Student-Intern-Energy-Trading-%28all-genders%29-BE-10178/1291735901",
+   "posted": "2026-02-09",
+   "description": "VW Group Charging GmbH (Elli brand). Working Student / Intern in the power trading team, part-time, fixed-term, Berlin or Munich. Tasks: support the power trading team on projects and daily operations; help develop and maintain analytical tools and quantitative models; market research and data analyses for trading strategies and risk; operational and analytical support; learn about power markets and suggest improvements. Requirements: enrolled in a Bachelor's or Master's in a quantitative field such as mathematics, computer science, engineering, statistics or economics (CQF candidates welcome). Solid Python and SQL; Git, DevOps or CI/CD a plus. Analytical thinking, attention to detail with large datasets, teamwork. Machine learning and time-series experience highly desirable; prior exposure to energy markets or quantitative finance a strong advantage. No German requirement mentioned.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 8.2,
+   "raw_score": 12.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, trading",
+    "energy business role: trading",
+    "AI/data: machine learning, data analy, python",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: python, sql, git, energy market"
+   ],
+   "flags": [],
+   "key": "0fef9a1ec44ebd82"
+  },
+  {
+   "source": "Web search",
+   "title": "Intern - AI & Automation, Commercial (m/f/d)",
+   "company": "ecoplanet",
+   "location": "Berlin or Munich",
+   "url": "https://ecoplanet-green-operations-gmbh.jobs.personio.de/job/2652918",
+   "posted": "",
+   "description": "ecoplanet builds an AI-powered energy management platform for European manufacturers to cut energy costs (backed by EQT Ventures, HV Capital). Full-time 40h/week internship, minimum 3 months (longer preferred), start ASAP, Berlin or Munich office, hybrid after onboarding. Tasks: prototype AI tools for the commercial team (briefing generators, SDR call coaching, pipeline monitoring, lead scoring agents); build and maintain HubSpot workflows, Clay tables and n8n automations across Marketing, Sales and Customer Success; own Customer Success automations incl. alerts, ticketing and agents; help Marketing with multichannel outreach; analyses and ad-hoc reports. Requirements: current Bachelor's or Master's student (any field) in a mandatory internship, gap year or voluntary practical phase; experience with or interest in Zapier, Make or n8n; clear English. Nice to have: HubSpot, Clay, LLM prompting, startup experience. Working language mixed English/German; German a plus, not a requirement.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "skills asked: llm"
+   ],
+   "flags": [],
+   "key": "80af3d16316d3836"
+  },
   {
    "source": "Linkedin",
    "title": "DevXP Intern (April - September 2027)",
