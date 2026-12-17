@@ -1,97 +1,96 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T11:59:31+01:00",
- "hours_old": 72,
+ "generated_at": "2026-12-17T17:46:01+01:00",
+ "hours_old": 1440,
  "counts": {
-  "raw": 1285,
-  "kept": 317,
-  "merged": 214,
-  "new": 27,
-  "web_search_added": -1
+  "raw": 1606,
+  "kept": 576,
+  "merged": 350,
+  "new": 98
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 6,
+   "count": 42,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 7,
+   "count": 88,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 22,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 14,
+   "count": 80,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 21,
+   "count": 46,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 1,
+   "count": 42,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 4,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 31,
+   "count": 28,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 8,
+   "count": 60,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 41,
+   "count": 42,
    "error": ""
   },
   {
@@ -109,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 261,
+   "count": 271,
    "error": ""
   },
   {
@@ -121,7 +120,7 @@
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 108,
+   "count": 111,
    "error": ""
   },
   {
@@ -133,20 +132,20 @@
   {
    "source": "Tibber (teamtailor)",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": ""
   },
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 336,
+   "count": 335,
    "error": ""
   },
   {
    "source": "Montel (teamtailor)",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://montel.teamtailor.com/jobs.rss?per_page=200"
+   "error": ""
   },
   {
    "source": "Scale Energy (personio)",
@@ -157,7 +156,7 @@
   {
    "source": "Merantix (personio)",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": ""
   },
   {
@@ -175,7 +174,7 @@
   {
    "source": "Node Energy (personio)",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
@@ -187,13 +186,13 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 157,
+   "count": 154,
    "error": ""
   },
   {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": ""
   },
   {
@@ -223,11 +222,59 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 120,
+   "count": 118,
    "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (all genders) in der Managementberatung - Data Analytics and Artificial Intelligence",
+   "company": "Porsche Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4461243378",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: artificial intelligence",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "2b333b3c4fe49196"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Prozessoptimierung, Energie - & Umweltmanagement",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Prozessoptimierung-Energie-Umweltmanagement/308437",
+   "posted": "2026-12-17",
+   "description": "**Standort:** BLN P 26\n\n**Art der Anstellung:** Fixed Term / Part-time\n\n**Wie du etwas bewirken kannst**\n\n* Analyse und Weiterentwicklung von EHS-, Umwelt- und Nachhaltigkeitsprozessen\n* Mitarbeit im Energiemanagement, insbesondere bei der Auswertung von Energiekennzahlen und Identifikation von Verbesserungspotenzialen\n* Unterstützung im Abfallmanagement durch Analyse von Abfallströmen, Mengenentwicklungen und Kostenstrukturen\n* Mitwirkung bei der Digitalisierung und Automatisierung von EHS-Prozessen und Arbeitsabläufen\n* Entwicklung und Umsetzung innovativer sowie unkonventioneller Lösungsansätze zur Prozessoptimierung\n* Unterstützung des EHS-Teams bei der Identifikation, Bewertung und Realisierung von Effizienz- und Nachhaltigkeitsmaßnahmen\n\n**Was du mitbringst**\n\n* Derzeitiges Studium im Bereich Umwelttechnik, Nachhaltigkeitsmanagement, Wirtschaftsingenieurwesen, Verfahrenstechnik, Energie- und Umweltmanagement oder einer vergleichbaren Fachrichtung\n* Interesse an Umweltschutz, Energieeffizienz und Kreislaufwirtschaft\n* Begeisterung für Digitalisierung, digitale Anwendungen und innovative Technologien\n* Analytische Denkweise sowie Interesse an der Analyse, Optimierung und Weiterentwicklung von Prozessen\n* Sicherer Umgang mit digitalen Tools, idealerweise mit Microsoft 365, Excel, Power BI oder Power Automate\n* Eigeninitiative, Offenheit für Veränderungen sowie selbstständige Arbeitsweise und ausgeprägte Teamfähigkeit\n\n**Über das Team**\n\nUnser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie.\n\n**Wer ist Omterra?**\n\nWir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung.\n\nUnser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen.\n\nHier erfährst Du, wie du bei Omterra etwas bewirken können**:** **https://www.omterra.com/employeevideo**\n\n**Unser Engagement für Vielfalt**\n\nGut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminieren nicht aufgrund von Unterschieden, die zwischen uns bestehen.\n\n**Benefits**\n\n* Spannende Einblicke in ein internationales Unternehmen\n* Lege mit uns den Grundstein für deine Karriere\n\nWir legen Wert auf Chancengleichheit und freuen uns über Bewerbungen von Menschen mit Behinderung.\n\nOmterra - Careers Marketplace\n\n#RPO",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energie",
+    "AI/data: optimi",
+    "energy x AI crossover",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "dd2b13fe13c17477"
+  },
   {
    "source": "Linkedin",
    "title": "Praktikum Associate Consultant Healthcare & Life Sciences – Data Science (m/w/d)",
@@ -273,6 +320,149 @@
    "key": "80af3d16316d3836"
   },
   {
+   "source": "Linkedin",
+   "title": "Praktikum AI Software Engineer im eCommerce (m/w/d)",
+   "company": "Epic Brands",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493010827",
+   "posted": "2026-11-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "bf047006791aecaf"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Data Science (m/w/d)",
+   "company": "Materna",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.materna.de/stellenmarkt/Werkstudent-Data-Science-mwd-de-j2273.html",
+   "posted": "2026-12-17",
+   "description": "* Materna Information & Communications SE\n* Berlin\n* Dortmund\n* Düsseldorf\n\nDu begeisterst dich für Künstliche Intelligenz und möchtest nicht nur verstehen, wie innovative Technologien funktionieren, sondern auch selbst an ihrer Entwicklung mitwirken? Dann werde Teil unseres Teams bei Materna! Als **Werkstudent Data Science** unterstützt du uns dabei, KI-basierte Lösungen zu entwickeln und in spannende Projekte einzubringen. Dabei verbindest du technisches Know-how mit wirtschaftlichen Fragestellungen und sammelst wertvolle Praxiserfahrung.\n\n**Als Werkstudent Data Science**\n--------------------------------\n\n* unterstützt du bei der Konzeption und Entwicklung innovativer KI-basierter Lösungen und wirkst an der technischen Umsetzung einzelner Module mit.\n* arbeitest du an spannenden Projekten und erhältst Einblicke in die Entwicklung und Umsetzung technologischer Lösungsansätze.\n* bringst du dich bei der Anwendung moderner KI-Technologien wie analytische Modelle, Large Language Models (LLMs), Software Entwicklung mit Claude, OpenAI & Co. ein.\n* unterstützt du bei Business- und Marketingaktivitäten und hilfst dabei, technische Lösungen mit wirtschaftlichen Anforderungen zu verbinden.\n* wirkst du bei der Vorbereitung und Durchführung von Kampagnen sowie bei der Organisation von Kongressen und Veranstaltungen mit.\n\n**Dein Profil**\n---------------\n\n**Das bringst du mit**\n\n* Laufendes Bachelor- oder Masterstudium der Wirtschaftsinformatik, Informatik, , Data Science oder einer vergleichbaren Fachrichtung\n* Erste praktische Erfahrungen in der Softwareentwicklung, Datenanalyse oder in IT-Projekten von Vorteil\n* Idealerweise erste Kenntnisse in Python und im Umgang mit Large Language Models (LLMs) oder die Bereitschaft, dich in diese Technologien einzuarbeiten\n* Kenntnisse in Microsoft 365 sowie Affinität zu KI-Tools wie ChatGPT, Microsoft Copilot oder Claude\n* Sehr gute Deutschkenntnisse (C1) und gute Englischkenntnisse (B2)\n\n**Das zeichnet dich persönlich aus**\n\n* Du bringst eine hohe Lernbereitschaft und Neugier für neue Technologien mit. Dabei arbeitest du dich gerne in neue Themen ein, nimmst Feedback offen an und nutzt dieses, um dich fachlich und persönlich weiterzuentwickeln.\n* Du verfügst über ein gutes technologisches Grundverständnis und hast Freude daran, dich mit technischen Zusammenhängen und neuen Lösungsansätzen auseinanderzusetzen. Dabei gehst du Herausforderungen offen und lösungsorientiert an.\n* Du arbeitest gerne im Team und überzeugst durch deine offene und verständliche Kommunikation. Gleichzeitig gehst du Aufgaben selbstständig und eigenverantwortlich an und bringst dich aktiv in die gemeinsame Zusammenarbeit ein.\n\n**Benefits**\n------------\n\n* **Uni first, Job second – mit sinnvoller Flexibilität**: Du arbeitest überwiegend vor Ort im Office, damit du nah am Team und am Geschehen bist. Wenn es dein Studium oder deine Aufgabenlage erfordern, kannst du in Abstimmung auch mal aus dem Homeoffice arbeiten.\n* **Praxis statt grauer Theorie**: Tauche in echte Unternehmensprozesse ein und sammle wertvolle Praxiserfahrung in unseren internen Services für die gesamte Materna‑Gruppe.\n* **Buddy-Programm – dein perfekter Start:** Ab Tag eins steht dir eine erfahrene Kollegin oder ein erfahrener Kollege zur Seite. Dein Buddy hilft dir beim Ankommen, zeigt dir die wichtigsten Wege und sorgt dafür, dass du dich direkt sicher und wohlfühlst.\n* **Lerne von echten Experts**: Arbeite eng mit Experten und Expertinnen zusammen, die ihr Wissen gerne teilen. So sammelst du Skills, die dich im Studium UND später im Job weiterbringen.\n* **NETWORKING Deluxe – fachlich & entspannt:** Ob Austausch-Sessions, interne Events oder gemeinsame Feiern – hier knüpfst du Kontakte, die bleiben.\n* **Come as you are!:** Wir stehen auf Authentizität. Bei uns ist Duz-Kultur Standard, flache Hierarchien sorgen für eine entspannte Atmosphäre und du kannst einfach du selbst sein.\n\n**Interessiert? Werde Teil der Materna-Story!**\n--------------------------------",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.9,
+   "raw_score": 6.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: data scien",
+    "skills asked: python, llms"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "d80eebf64c3a9cdd"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) AI & Automation – Customer Experience",
+   "company": "ifa Berlin",
+   "location": "Berlin, BE, Germany",
+   "url": "https://ifa-berlin.jobs.personio.de/job/2873945?language=de",
+   "posted": "2026-11-12",
+   "description": "Berlin\n\nTeilzeit\n\nPraktikum/Werkstudium\n\n  \n\n**Details zum Jobangebot**\n--------------------------\n\n**KI ausprobieren. Prozesse automatisieren. Customer Experience mitgestalten.**\n\nDu interessierst dich für künstliche Intelligenz, experimentierst gerne mit neuen Technologien und möchtest dein Wissen aus dem Studium in der Praxis einsetzen?\n  \nDann werde Teil unseres Teams als **Werkstudent KI & Automatisierung im Bereich Customer Experience (m/w/d)**!\n  \nBei der IFA unterstützt du uns dabei, den Kundenservice für Besucher und Aussteller durch KI und intelligente Automatisierung einfacher, schneller und effizienter zu gestalten.\n  \nGemeinsam mit unserem Team entwickelst und testest du KI-gestützte Lösungen, optimierst digitale Abläufe und sammelst praktische Erfahrungen mit modernen Technologien.\n  \n**Das Besondere:** Du arbeitest nicht im klassischen Kundensupport, sondern hilfst uns dabei, den Kundenservice von morgen zu gestalten.\n\n**Deine Aufgaben**\n------------------\n\n* **KI & Prozessoptimierung:** Du unterstützt uns dabei, bestehende Serviceprozesse zu analysieren und Möglichkeiten für den Einsatz von KI und Automatisierung zu identifizieren.\n* **KI-Agenten & Chatbots:** Du hilfst bei der Entwicklung, Einrichtung und dem Testen von KI-gestützten Lösungen, beispielsweise für häufige Fragen rund um Tickets, Rechnungen oder Ausstellerzugänge.\n* **Workflow Automation:** Du wirkst bei der Automatisierung wiederkehrender Aufgaben mit, etwa bei der Kategorisierung von Anfragen, automatischen Weiterleitungen oder KI-gestützten Antwortvorschlägen.\n* **Systeme & Schnittstellen:** Du unterstützt bei der Verknüpfung unserer KI-Lösungen mit bestehenden digitalen Tools und Plattformen wie Ticketsystemen, CRM und Aussteller-Portal.\n* **Knowledge Base & KI-Content:** Du hilfst dabei, unsere Wissensdatenbank aufzubauen, Inhalte zu strukturieren und Informationen für KI-Anwendungen aufzubereiten.\n* **Testing & Optimierung:** Du testest neue Funktionen, wertest Ergebnisse aus und bringst Ideen ein, wie wir unsere digitalen Services weiter verbessern können.\n* **KI-Trends & Innovation:** Du recherchierst neue KI-Tools, probierst Anwendungen aus und unterstützt uns dabei, spannende Technologien für den praktischen Einsatz zu bewerten.\n* **Dokumentation & Team Support:** Du dokumentierst deine Arbeit und unterstützt das Team bei der Einführung und Nutzung neuer digitaler Lösungen.\n\n**Dein Profil**\n---------------\n\nDu bist eingeschriebener Student (m/w/d), interessierst dich für KI, digitale Technologien und Automatisierung und hast Lust, eigene Ideen in einem innovativen Umfeld einzubringen.\n\nDu musst noch kein KI-Experte sein – wichtiger sind uns deine Neugier, deine Motivation und deine Bereitschaft, Neues zu lernen.  \n  \n  \n  \n**Idealerweise bringst du außerdem mit:**\n\n* Du studierst Informatik, Wirtschaftsinformatik, Data Science, Digital Business oder einen vergleichbaren Studiengang.\n* Du interessierst dich für generative KI, ChatGPT, Large Language Models (LLMs) und KI-Agenten und hast idealerweise bereits erste Anwendungen ausprobiert.\n* Erste Erfahrungen mit Python, JavaScript, APIs oder Automatisierungstools sind von Vorteil, aber kein Muss.\n* Du hast Spaß daran, digitale Prozesse zu verstehen, technische Probleme zu lösen und neue Tools auszuprobieren.\n* Du interessierst dich dafür, wie Technologie den Kundenservice und die Customer Experience verbessern kann.\n* Du arbeitest strukturiert, zuverlässig und selbstständig und bringst gerne eigene Ideen ein.\n* Du verfügst über sehr gute Deutsch- und gute Englischkenntnisse.\n\n**Warum wir?**\n--------------\n\n**Bei uns wird aus KI-Theorie echte Praxis.**\n\nBei der IFA kannst du erleben, wie künstliche Intelligenz und Automatisierung in einem internationalen Unternehmen eingesetzt werden – und selbst daran mitarbeiten.\n  \nDu bekommst die Möglichkeit, mit modernen KI-Tools zu experimentieren, eigene Ideen einzubringen und gemeinsam mit unserem Team Lösungen zu entwickeln, die den Service für Be",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai",
+    "skills asked: python, llms"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "ae1619e0bee41856"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum Tech Venture Development (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/enpal/9a7314e8-4669-4491-b401-a66ed2854d0b?utm_source=Nx4ZyDr1OW",
+   "posted": "2026-11-11",
+   "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One+, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert.\n\nOmniwatt Energy ist die Strom-Unit von Enpal und macht saubere Energie für jeden Haushalt zugänglich – vom günstigsten Stromtarif Deutschlands bis hin zu intelligenten Energielösungen, die Erzeugung, Speicherung und Verbrauch optimal vernetzen.\n\nMit ambitionierten Wachstumszielen und einem schnell wachsenden Kundenstamm bauen wir ein Team, das den deutschen Energiemarkt aktiv mitgestaltet. Dabei verbinden wir Startup-Geschwindigkeit mit der Skalierung eines Marktführers – über alle Bereiche hinweg, von Operations und Technologie über Finance und Customer Support bis hin zu Produktentwicklung.\n\n### **Deine Aufgaben**\n\nAls Praktikant:in im Tech Venture Development bei Enpal Energy arbeitest du an einer zentralen Frage: Wie können wir unser Geschäft mit smarter Technologie skalieren? Im Mittelpunkt steht unser Virtual Power Plant. Wir vernetzen Haushalte mit ihren Solaranlagen, Speichern und Wärmepumpen zu einem intelligenten Kraftwerk und handeln ihren Strom smart am Energiemarkt. Du arbeitest an der Schnittstelle von Business, Ops und Tech. Dabei bringst du AI-Lösungen, die unser virtuelles Kraftwerk skalierbar machen, vom Prototyp in den echten Betrieb.\n\n* **Eigene Projekte:** Du übernimmst End-to-End-Verantwortung für eigene Projekte, von der Problemanalyse über die Lösungsfindung bis zum Go-live.\n* **AI Agents & Automatisierung:** Du übersetzt Business Needs in konkrete Lösungen. Du baust Agents, Workflows und Automatisierungen mit No-Code-, Low-Code- und AI-Tools und bringst sie in den Betrieb.\n* **Impact messbar machen:** Du bereitest Daten auf, baust Dashboards und lieferst damit die Grundlage für Entscheidungen.\n* **Zusammenarbeit:** Du arbeitest eng mit verschiedenen Abteilungen zusammen, unter anderem Ops und Tech, und treibst Initiativen über Teamgrenzen hinweg voran.\n\n### **Dein Profil**\n\n* Du studierst an der Schnittstelle von Business und Tech, z. B. Wirtschaftsinformatik oder Wirtschaftsingenieurwesen, oder hast in Studium und Praktika beide Welten kennengelernt.\n* Du hast mindestens ein relevantes Praktikum abgeschlossen, z. B. in einem Start-up, in der Beratung oder im Venture Building.\n* Du arbeitest gern mit Tools wie Claude, Cursor, Airtable, Make, n8n, Power BI, Snowflake oder SQL oder arbeitest dich schnell in neue Technologien ein.\n* Du denkst analytisch und findest pragmatische Lösungen, die auf Fakten beruhen.\n* Du übernimmst Ownership und wartest nicht auf perfekte Rahmenbedingungen.\n* Du kommunizierst sicher auf Deutsch und Englisch.\n* Du bist mindestens 4 Monate verfügbar.\n\nDu bist interessiert, auch wenn du nicht alle Anforderungen erfüllst? Bewirb dich trotzdem! Wir freuen uns darauf, dein Potenzial zu entdecken - unabhängig davon, ob deine Erfahrung jede einzelne Voraussetzung erfüllt.\n\n### **Darauf kannst Du Dich freuen**\n\n* **Arbeite in Deutschlands erstem grünen Unicorn** - Gestalte aktiv die solare Energiewende mit.\n* **Die Sonne scheint auf der ganzen Welt** - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten.\n* **Grown-up Business & Startup Spirit** - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt.\n* **Dein Kick-start bei Enpal** - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt.\n* **Bleib auf dem Laufenden & gestalte mit** -Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es ke",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.5,
+   "raw_score": 5.7,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "AI/data: ai, ki, optimi, ai agent",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: sql"
+   ],
+   "flags": [],
+   "key": "4ffbc46def36cdfc"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf",
+   "company": "Materna Information & Communications SE",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: data scien"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "439f3b0ec4a44c8c"
+  },
+  {
+   "source": "Indeed",
+   "title": "Investment Team Intern (m/w/d) - AI Roll-up",
+   "company": "Taxforce Services",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/taxforceai/16941220-investment-team-intern-m-w-d-ai-roll-up?pid=a13795120131dbe48464",
+   "posted": "2026-11-11",
+   "description": "We are building Germany's leading tax advisory firm. Many business owners want a tax advisor who acts as a true sparring partner: proactive, responsive and strategic. What they often get is a service provider that books receipts and files returns, with little real advice. We're building the alternative.\n\nFounded in 2025, Taxforce rethinks tax advisory from the ground up: AI-powered and highly automated, yet personal. We're starting with healthcare professionals, a complex and underserved segment, and we grow both organically and through M&A.\n\nThis is a €40B market in Germany alone, with processes that have barely changed in decades. AI now enables a fundamental shift, and there are no playbooks yet. We're writing them. We're a small, highly ambitious team in Berlin, backed by €5M from Tenet VC and founded by alumni of Goldman Sachs, Harvard Business School, Bain & Company, Y Combinator and the former Klarna Head of Engineering.\n\n**The role**\n------------\n\nYou join the team that finds, evaluates, finances and integrates the tax firms that join Taxforce. You work directly with our founders on live deals and own your workstreams from first screening to closing and beyond.\n\n**Tasks**\n---------\n\n* **Deal sourcing.** Build and maintain a pipeline of tax firms that fit our focus, from research and screening to first outreach.\n* **Firm analysis.** Turn DATEV reports, business analyses, annual accounts and payroll data into a clear picture of revenue, clients, team capacity and profitability.\n* **Models and valuation.** Build and maintain valuation and financing models in Excel.\n* **Due diligence.** Prepare and run due diligence workstreams, from data room to question lists.\n* **Financing.** Prepare materials for banks and financing partners and keep the process on track.\n* **Decision papers.** Write investment memos and presentations for founders and investors.\n* **Post-merger integration.** Support the onboarding of acquired firms, from process documentation to cross-firm coordination.\n\n**Requirements**\n----------------\n\n* **Strong academic background.** You have a very good Bachelor’s degree or are enrolled in a Master’s in business, economics, finance or a related field.\n* **First deal experience.** You’ve interned in M&A, transaction services, private equity, investment banking, corporate finance or consulting.\n* **Financial fluency.** You understand P&Ls, balance sheets and cash flows and quickly spot what doesn’t add up.\n* **Analytical mindset.** You turn incomplete information into a clear recommendation.\n* **AI-native.** You use AI tools to build analyses and models faster.\n* **German language skills.** Sellers and banks speak German, so we require fluent German (C2) and English.\n\n**Benefits**\n------------\n\n* **Work directly with experienced founders.** Learn first-hand from a team with backgrounds at Goldman Sachs, Harvard Business School, Bain & Company and Klarna, and from a former Y Combinator founder.\n* **Buy-and-build from the inside.** See how a group of tax firms is built at an early stage.\n* **At the table.** Meet sellers, banks and investors and present your own analysis.\n* **Ownership from day one.** Take on real responsibility early, on live clients, deals and projects.\n* **Front-row seat to AI in the real world.** See how AI transforms a traditional industry and help build it.\n* **Steep learning curve.** Work on real problems, ship quickly and build skills that prepare you to start your own company.\n* **A path to stay.** Strong interns get an offer to continue as working student or full-time.\n\n**The details**\n---------------\n\nFull-time internship for 3 to 6 months, start any time of the year, on-site in our Berlin office five days a week.\n\n**How to apply**\n----------------\n\nSend us your CV and a few lines on why this role fits you. Our process has three steps: a 30-minute intro call, a short live case from our day-to-day work, and a conversation with the founders.",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "69e522652cd9a805"
+  },
+  {
    "source": "career page (1KOMMA5°)",
    "title": "Praktikant:in Central Operations (m/w/d)",
    "company": "1KOMMA5°",
@@ -298,6 +488,29 @@
     "may require 6+ months"
    ],
    "key": "c3fd66752e628062"
+  },
+  {
+   "source": "Indeed",
+   "title": "Intern for the Greix Research Team (m/f/div)",
+   "company": "Kiel Institut für Weltwirtschaft",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.kielinstitut.de/institute/career/job-vacancies/intern-for-the-greix-research-team-m/f/div/",
+   "posted": "2026-11-27",
+   "description": "#### **Real estate markets and economic policy**\n\nThe Kiel Institute for the World Economy is Germany’s leading research institute for international economic affairs and ranks among the most highly regarded institutions in Europe and worldwide. It combines research at the level of leading universities with a visible and lasting influence on international economic policy.\n\n**The Kiel Institute for the World Economy is seeking an intern to support research on German and international real estate markets, starting as soon as possible. The internship can take place in the GREIX team in either Berlin or Kiel, comprises 38.7 hours per week and is limited to a maximum of three months. Working from home is also possible by arrangement.**\n\nHow are property prices and rents changing? What determines housing affordability, and how do regulation, energy efficiency and climate risks affect real estate markets? Our team investigates these and other questions relating to German and international real estate markets. Through the German Real Estate Index (GREIX) project, we develop and publish property price and rental indices for the German real estate market. We also work on empirical research projects and economic policy analyses.\n\n### **Your contribution**\n\nYou will generally be involved in a defined research topic, with guidance from the research team. We will agree on the topic and scope in line with your prior knowledge, interests and the duration of your internship. You will gain experience of the process from formulating a research question and conducting empirical analysis to preparing findings for academic and economic policy audiences.\n\n* You will help reviewing academic literature and identify and compile suitable data for a specific research question.\n* You will help preparing data, conduct statistical and econometric analyses, and document your work transparently.\n* You will support to present findings in text, figures and tables, and contribute to policy papers, GREIX Insights or academic work.\n* You will participate discussing your findings with the research team and help prepare them for presentations where needed.\n* Depending on the project’s focus, you will also support updates to real estate market indices or the development of new indicators.\n\n### **Your profile**\n\n* You are enrolled in a bachelor’s degree programme in economics or a related field, or in a master’s programme following a relevant bachelor’s degree.\n* You are interested in empirical economic research and questions relating to real estate and housing markets.\n* You have experience working with datasets and can program statistical analyses, preferably in Stata, or alternatively in R and/or Python. You document your results transparently.\n* You have good written and spoken German and English, both at a minimum of B2 level under the Common European Framework of Reference for Languages. C1-level proficiency is desirable.\n* You work carefully, reliably and independently, show initiative, and enjoy discussing research questions with colleagues.\n* If you use AI for programming, you can critically assess the generated code and validate the results. Experience with AI-assisted programming tools, particularly command-line tools, is an advantage.\n\n### **What we offer**\n\nYou will have the opportunity to work on your own research topic and apply your knowledge of data analysis and empirical methods in practice. You will work closely with the research team, receive feedback and learn how research findings are prepared for economic policy debates.\n\nThe internship starts as soon as possible and lasts for a maximum of three months. It is a full-time position that can be based in either Berlin or Kiel, comprising 38.7 hours per week. Working from home is also possible by arrangement. Monthly remuneration is up to EUR 850 for students enrolled in a bachelor’s programme and up to EUR 1,200 for those who have completed a bachelor’s degree. The exact amount will be agreed individ",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.6,
+   "raw_score": 4.2,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, climate",
+    "AI/data: research",
+    "skills asked: python"
+   ],
+   "flags": [],
+   "key": "8273547ac5399940"
   },
   {
    "source": "Linkedin",
@@ -397,6 +610,52 @@
   },
   {
    "source": "Indeed",
+   "title": "Cell Abuse Testing Engineer Internship, Berlin Tesla Engineering Center (m/w/d)",
+   "company": "Tesla",
+   "location": "BE, Germany",
+   "url": "https://www.tesla.com/careers/search/job/289583?source=Indeed",
+   "posted": "2026-11-11",
+   "description": "**What to Expect**\n\nThe Abuse Test team is seeking a highly motivated intern to support validation and testing of next-generation cells and batteries. You will focus on hands-on cell abuse testing and design of test equipment. You will work closely with senior engineers to execute complex abuse tests, build fixtures, and analyze data in a fast-paced environment. At Tesla, scope and complexity of your assignments are limited by your aptitude, not seniority or title.\n\n  \n**What You'll Do**\n\n* Gain experience in cross-disciplinary teams by applying first-principles thinking to analyze heat and mass transfer in cell abuse testing, and use this knowledge to design, set up, and improve test equipment\n* Support the execution of cell abuse tests using specialized equipment, test chambers, and data loggers according to Standard Operating Procedures (SOPs)\n* Process raw test data to help draw meaningful conclusions and assist in preparing high-quality reports for internal technical teams\n* Participate in destructive teardowns for root-cause analysis, meticulously documenting findings and observations\n* Gain exposure to and learn about full battery pack testing methodologies.\n* Collaborate with test technicians to achieve test objectives.\n* Contribute to organizational tasks & responsibilities like creation & maintenance of procedures, SOPs, standards, equipment, inspections, lab commissioning, facilities, maintenance and staff trainings.\n* Acquire knowledge about relevant industry standards, testing guidelines, and norms.\n* Tasks require work with hazardous materials using mandated PPE and to set up and perform tests in person and in lab environments.\n* Tasks require working with high-voltage (live batteries) and other hazardous energy using mandated PPE and procedures.\n* 25% travel to test locations is expected if required for the project.\n* Other tasks as required.\n\n  \n**What You'll Bring**\n\n* Pursuing a degree in a relevant field (Mechanical, Electrical, Automotive, Chemical Engineering, Physics, or similar).\n* 3D Design/CAD skills and creation of fundamental wiring and hydraulics diagrams are required.\n* Foundational understanding of thermodynamics, heat transfer, or combustion reactions, and an interest in connecting these to cell abuse behavior.\n* A strong hands-on mindset with experience or keen interest in building, assembling, and troubleshooting mechanical or electrical equipment\n* Initial experience in MATLAB/Python or other software for data processing is required.\n* Fluency in English; German is a plus.\n* Analytical and problem-solving oriented mindset.\n* A proactive, safety-first attitude with the ability to work effectively in a dynamic, fast-paced lab environment.\n* Excellent communication and teamwork skills.\n* Ability to work independently in a safely critical environment.\n\nAdditional Preferred Skills\n\n* Initial experience in an OEM or equipment/machine manufacturer is a plus\n* Experience with Labview and Data acquisition systems is a plus\n* Experience with PIDs is a plus\n* Project management experience or foundations are a plus\n\n  \nTesla is an Equal Opportunity / Affirmative Action employer committed to diversity in the workplace. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state or local laws.  \n  \nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.1,
+   "raw_score": 3.7,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, battery, batterie",
+    "reputable employer",
+    "skills asked: python, matlab"
+   ],
+   "flags": [],
+   "key": "5e7c41adb447b6da"
+  },
+  {
+   "source": "Indeed",
+   "title": "2027 Software Dev Engineer Internship, AWS EC2",
+   "company": "Amazon Web Services",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.amazon.jobs/jobs/10615428/-software-dev-engineer-internship-aws-ec?cmpid=DA_INAD200785B",
+   "posted": "2026-11-26",
+   "description": "**DESCRIPTION**\n---------------\n\nDo you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?\n  \n  \nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands.\n  \n  \nOur Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDE interns solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years.\n  \n  \nAt Amazon, we believe in ownership at every level. As an SDE intern, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers.\n  \n  \nWe're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.\n  \n  \nAmazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon work-day. Applicants should have a minimum of one quarter/semester/trimester remaining in their studies after their internship concludes.\n  \n  \nWe have roles available in Berlin. Please note that interns must be flexible and willing to relocate to Berlin for the duration of the internship.  \n  \nKey job responsibilities  \n\n* Design and develop embedded software for Ring devices and AWS infrastructure\n* Create and optimize firmware for new product features and performance improvements\n* Implement solutions for complex distributed computing challenges\n* Contribute to hypervisor development and virtualization technologies\n* Develop low-latency streaming solutions and real-time applications\n* Write efficient, maintainable code in languages such as C, C++, Rust, or Python\n* Participate in code reviews and technical design discussions\n* Debug complex system-level issues across hardware and software\n* Collaborate with cross-functional teams to deliver innovative solutions\n\n  \nA day in the life  \nAs an intern, you will be matched to a manager and a mentor and will have the opportunity to influence the evolution of Amazon technology and lead critical projects early in your career.\n  \n  \nIn addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in activities with other interns throughout your internship. No matter the location of your internship, we give you the tools to own your project and learn in a real-world setting.  \n  \nAbout the team  \nYou'll be joining a team that works at the very core of AWS, building and operating technology that powers EC2 at massive scale. Our engineers tackle some of the most complex challenges, working at the lowest layers of the software stack using cutting-edge technology. It's a collaborative, high-impact environment where you'll learn from world-class engineers and contribute to systems trusted by millions of customers worldwide.\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* Currently pursuing a Ba",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.1,
+   "raw_score": 3.7,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: machine learning, ai, optimi, python",
+    "reputable employer",
+    "skills asked: python, optimization, git"
+   ],
+   "flags": [],
+   "key": "1471194cf2789d2d"
+  },
+  {
+   "source": "Indeed",
    "title": "Werkstudent (w/m/d) Cost Value Engineering",
    "company": "Omterra",
    "location": "Berlin, BE, Germany",
@@ -421,6 +680,143 @@
     "working student (part-time) role"
    ],
    "key": "40b8e3c8ec436840"
+  },
+  {
+   "source": "Indeed",
+   "title": "Software Dev Engineer Intern",
+   "company": "Amazon Web Services",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.amazon.jobs/jobs/10631867/software-dev-engineer-intern?cmpid=DA_INAD200785B",
+   "posted": "2026-12-17",
+   "description": "**DESCRIPTION**\n---------------\n\nDo you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?  \nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands.  \nOur Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDE interns solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years.\n  \nAt Amazon, we believe in ownership at every level. As an SDE intern, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers.  \nWe're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.  \nAmazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon workday.  \n  \nKey job responsibilities  \n\n* Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward.\n* Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment.\n* Participate in code reviews and contribute to technical documentation.\n* Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective.\n* Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity while staying current with emerging technologies.\n* Write clean, maintainable code following best practices and design patterns.\n* Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties.\n* Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues.\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* Are enrolled in a Bachelor's degree or above in Computer Science, Computer Engineering, or related fields at time of application\n* Knowledge of computer science fundamentals such as object-oriented design, operating systems, algorithms, data structures, and complexity analysis\n* Knowledge of programming languages such as C/C++, Python, Java or Perl\n\n**PREFERRED QUALIFICATIONS**\n----------------------------\n\n* Previous technical internship(s) or demonstrated project experience\n* Experience with one or more of the following: AI tools for development productivity, Cloud platforms (preferably AWS), Database systems (SQL and NoSQL), Contributing to open-source projects, Version control systems, Debugging and troubleshooting complex systems\n* Strong problem-solving and analytical skills\n* Excellent written and verbal communication skills\n* Demonstrated ability to learn and adapt to new technologies quickly\n* Basic understanding of software development lifecy",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.6,
+   "raw_score": 3.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai, genai, python, algorithm",
+    "reputable employer",
+    "skills asked: python, sql"
+   ],
+   "flags": [],
+   "key": "b602a4b9dc35980e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant*in\nTechnik, Energie, Verwaltung (m/w/d)",
+   "company": "Fernwärme Teltow GmbH",
+   "location": "Schöneiche, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487862903",
+   "posted": "2026-11-11",
+   "description": "**Sie Befinden Sich Hier**\n\n* Home\n\n/\n  \n  \n\n* Stellenangebote\n\n/\n  \n  \n\n* Praktikant\\*in\n\nWerde Teil unseres Teams\n  \n  \n**Wir Suchen**\nPraktikant\\*in\n  \n  \nTechnik, Energie, Verwaltung (m/w/d)\n  \n  \n**Dein Schul- oder Hochschulpraktikum bei der Fernwärme Teltow.**\nDu möchtest erste Erfahrungen im Bereich Energieversorgung sammeln?\n  \n  \nDann bewirb dich für ein Praktikum bei uns – in Technik, Verwaltung oder im Projektumfeld.\n  \n  \n**Mögliche Einsatzfelder**\n\n* Technischer Bereich: Heizwerke, Fernwärmenetz, Übergabestationen\n* Verwaltung: Kundenservice, Abrechnung, Projektbegleitung\n* Je nach Interesse auch Einblicke in Digitalisierung oder Kommunikation möglich\n\n**Das Bringst Du Mit**\n\n* Guter Schulabschluss (mind. mittlere Reife)\n* Interesse an Technik und Energie\n* Sorgfalt, Teamgeist und Lernbereitschaft\n\n**Das Bieten Wir Dir**\n\n* Praktikumsdauer: ab einer Woche (nach Absprache)\n* Engagierte Begleitung und praxisnahe Einblicke\n* Sinnvolle Aufgaben – keine Kaffeefahrten\n* Bescheinigung für Schule oder Hochschule\n\n**Interesse?\n  \n  \nDann sende uns eine kurze Nachricht mit deinem Wunschzeitraum.**\n**Ihre Anschrift**\nVorname \\*\n  \n  \nName \\*\n  \n  \nStraße, Hausnummer \\*\n  \n  \n\n* Adresszeile\n\nPLZ \\*\n  \n  \nOrt \\*\n  \n  \nBundesland\n  \n  \nBitte wählenBayernNiedersachsenBaden-WürttembergNordrhein-WestfalenBrandenburgMecklenburg-VorpommernHessenSachsen-AnhaltRheinland-PfalzSachsenThüringenSchleswig-HolsteinSaarlandBerlinHamburgBremen\n  \n  \n**Ihre Angaben**\nE-Mail \\*\n  \n  \nTelefon\n  \n  \n**Sie Bewerben Sich Auf**\nStellenangebot\n  \n  \nFrühestes Startdatum\n  \n  \n**Ihre Nachricht**\nIhre Nachricht\n  \n  \n**Sie Wünschen Einen Rückruf**\nBitte rufen Sie mich zurück\n  \n  \n**Datenschutz**\nIch habe die Datenschutzerklärung gelesen und erkläre mich damit einverstanden. \\*\n  \n  \n**Dateiupload Unterlagen**\nBitte laden Sie hier die zugehörigen Unterlagen hoch. Dabei müssen Sie zuerst der Verarbeitung der personenbezogenen Daten über die Auswahlbox zustimmen. Anschließend bitte auf „Datei wählen“ klicken, um das betreffende PDF auszuwählen und hochzuladen.\n  \n  \n0%\n  \n  \nBitte nur PDFs hochladen, max. 5 Dateien, max. 2 MB pro Datei.\n  \n  \nDie mit einem Stern (\\*) gekennzeichneten Felder sind Pflichtfelder und müssen ausgefüllt werden.\n  \n  \nWenn Sie ein Mensch sind und dieses Feld sehen, lassen Sie es bitte leer.\n  \n  \n**Bewerbung Per Post**\n**Download**\nHier kannst du dir die oben beschriebene Stellenanzeige als PDF herunterladen:\n  \n  \nFWT Stellenausschreibung herunterladen\n  \n  \n**Postanschrift**\n**Fernwärme Teltow GmbH\n  \n  \nInes Zeidler**\nMahlower Straße 118\n  \n  \n14513 Teltow\n  \n  \n****Über uns****\nDie Fernwärme Teltow GmbH versorgt seit über 30 Jahren Haushalte, Unternehmen und öffentliche Einrichtungen mit Wärme. Unser Fernwärmenetz erstreckt sich über 54 Kilometer und umfasst rund 1.100 Anschlussstationen in Teltow.\n  \n  \nUnser Anspruch: wirtschaftlich arbeiten und die Wärmeversorgung in Teltow kontinuierlich weiterentwickeln. Dafür setzen wir auf moderne Technik und ein starkes Team. Wir verbinden kommunale Verantwortung mit technischem Fortschritt und gestalten die weitere Entwicklung der Wärmeversorgung mit.\n  \n  \n**Wer bei uns arbeitet, übernimmt Verantwortung – für Teltow und für morgen.**\nZurück zur Übersicht\n  \n  \nTeamwork\n  \n  \n**Unsere Benefits**\nBei FWT stehen unsere Mitarbeitenden im Mittelpunkt – deshalb bieten wir nicht nur spannende Aufgaben in einem zukunftsorientierten Umfeld, sondern auch eine Vielzahl an attraktiven Benefits. Von individuellen Entwicklungsmöglichkeiten über flexible Arbeitsmodelle bis hin zu zusätzlichen Leistungen, die den Alltag erleichtern: Entdecken Sie, was uns als Arbeitgeber besonders macht und wie wir Ihre Arbeit noch wertvoller gestalten.\n  \n  \n**Work-Life-Balance**\n37-Stundenwoche\n  \n  \n30 Urlaubstage\n  \n  \nArbeitsfreie Tage\n  \n  \nAttraktives Gehalt\n  \n  \nWeiterbildungsmöglichkeiten\n  \n  \nCoachings\n  \n  \nWorkshops\n  \n  \nTeambuilding-Aktivitäten\n  \n  \nUrlaubs- und Weihnachtsgeld\n  \n  \nBetriebl",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie"
+   ],
+   "flags": [],
+   "key": "1486e50c07c98f6b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Research Intern (m/f/d) in Plant Breeding and Related Fields",
+   "company": "KWS Group",
+   "location": "Petkus, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4344465869",
+   "posted": "2026-11-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: research"
+   ],
+   "flags": [],
+   "key": "6134628159b98940"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Analytics Engineer",
+   "company": "Peec AI",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495202730",
+   "posted": "2026-11-25",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: analytics"
+   ],
+   "flags": [],
+   "key": "f2ca3431094076ed"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent / Praktikant Revenue Operations (f/m/d)",
+   "company": "encentive GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4484377018",
+   "posted": "2026-11-02",
+   "description": "#### **Über uns**\n\nBei encentive bauen wir die Plattform flexOn – ein intelligentes Energiemanagement-System, das industrielle Anlagen mithilfe von KI steuert. Wir holen Daten von Assets in Echtzeit, prognostizieren deren Verhalten, kombinieren sie mit externen Faktoren wie Wetter- und Energiepreisen und optimieren so Kosten und CO₂-Emissionen.\n  \n  \nHeute ist flexOn ein Tool von IngenieurInnen für IngenieurInnen. Morgen – mit dir – wird es ein Produkt, das KundInnen begeistert, echten Wert vermittelt und Standards in der Energiebranche neu definiert.\n\n#### **Deine Aufgaben**\n\n**Datenqualität**\n\n* Du stellst die Qualität unserer Salesforce-Daten sicher und prüfst sie regelmäßig auf Vollständigkeit, Richtigkeit und Duplikate.\n* Du bereinigst veraltete oder inkonsistente Datensätze und pflegst relevante Referenzdaten wie Preis- und Auswahllisten.\n\n**Reporting**\n\n* Du pflegst und optimierst Berichte und Dashboards.\n* Du identifizierst Datenlücken und Unregelmäßigkeiten und erstellst bei Bedarf individuelle Auswertungen.\n\n**Vertriebsmaterialien**\n\n* Du hältst Verkaufspräsentationen, Angebotsvorlagen und Referenzmaterialien aktuell und konsistent.\n* Du pflegst unsere zentrale Bibliothek für Vertriebsdokumente.\n\n**Prozesse & Tools**\n\n* Du unterstützt bei der Einhaltung und Weiterentwicklung unserer Vertriebsprozesse und dokumentierst Prozesse, Tools und Änderungen.\n* Als First-Level-Support hilfst du bei Fragen zu Tools wie Aircall oder Lemlist.\n* Du erstellst und testest CRM-Automatisierungen und holst Feedback von Nutzer:innen ein.\n* Du unterstützt bei internen administrativen und koordinativen Aufgaben.\n\n#### **Dein Profil**\n\n* Du denkst analytisch und datenorientiert\n* Du arbeitest strukturiert und präzise und bist gern bereit wiederkehrende Aufgaben zu übernehmen\n* Du kommunizierst klar und sprichst fließend Deutsch und Englisch\n* Du bist als WerkstudentIn bereits uns 15-20 Std. / Woche zu unterstützen und studierst mindestens noch ein Jahr lang\n* Als PraktikantIn kannst du uns mind. 5-6 Monate lang unterstützen\n\n  \n**Nice To Have:**  \n\n* Erfahrung mit einem CRM-Tool, idealerweise Salesforce\n* Erfahrung mit (Agenten-)Automatisierungen\n* Sicherer Umgang mit PowerPoint und Excel\n* Offen für die Arbeit mit KI-Tools\n\n#### **Warum wir?**\n\n* **AI meets Industry** – das nächste große Ding.\n* **Echter Impact:** Du leistest ab Tag eins einen spürbaren Beitrag im Kampf gegen den Klimawandel.\n* **Unternehmerischer Freiraum:** Flache Hierarchien, maximale Verantwortung und Gestaltungsfreiheit – deine Ideen sind nicht nur willkommen, sondern entscheidend für die Weiterentwicklung von encentive.\n* **Modernes Arbeitsumfeld:** Inspirierende Büros im Herzen von Berlin-Mitte und in der Hamburger Sternschanze – zentral gelegen, bestens angebunden und voller Leben.\n* **Flexibilität: Hybrides Arbeiten & flexible Arbeitszeiten** – du entscheidest, wie du deine Produktivität am besten entfaltest.\n* **Nachhaltige Mobilität:** Wir übernehmen die Kosten für dein Semesterticket, damit du bequem und klimafreundlich unterwegs bist.\n* **Teamgeist:** Mehrere Offsites pro Jahr an spannenden europäischen Locations – für Inspiration, Strategie und echten Teamzusammenhalt.\n* **Lern- & Entwicklungskultur:** Wir unterstützen dich durch Mentoring, Weiterbildungen und den Zugang zu einem starken Gründer- und Investorennetzwerk.\n\n#### **Außerdem**\n\nWenn du die Zukunft der Energiebranche mitgestalten und ein Produkt auf das nächste Level bringen möchtest, freuen wir uns auf deine Bewerbung.  \n  \nSolltest du dich nicht in allen Anforderungen wiederfinden, aber trotzdem die maximale Motivation mitbringen, melde dich gern bei uns und wir finden gemeinsam heraus, ob die Position zu dir passt.  \n  \n\\_\\_\\_\\_  \n  \n*Bei encentive sind Diversität, Chancengleichheit und Inklusion keine Schlagworte, sondern gelebte Praxis. Wir freuen uns über Bewerbungen von Menschen aller Geschlechter, Altersgruppen, Hintergründe, Religionen, sexuellen Orientierungen und Identitäten sowie von M",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, flexibilit, klima, nachhaltig",
+    "AI/data: ai, ki, optimi",
+    "energy x AI crossover"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "e78cb056fca4b5d0"
+  },
+  {
+   "source": "Indeed",
+   "title": "EU-Expansion & Business Analytics (m/w/d) Werkstudent:in",
+   "company": "ELMI Power GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/elmipowerde/16742529-eu-expansion-und-business-analytics-m-w-d-werkstudent-in?pid=a13795120131dbe48464",
+   "posted": "2026-10-25",
+   "description": "**Über ELMI:**\n\nELMI ist ein Technologieunternehmen  \nfür batteriegestützte Ultra-Schnellladestationen. Unsere Mission ist  \nes, weit mehr als klassische Ladesäulen zu entwickeln: Wir schaffen intelligente Energielösungen, die flexibel mit den Anforderungen von morgen mitwachsen, Ressourcen schonen und Netze entlasten – und so die Energiewende Schritt für Schritt in die Praxis bringen.  \nAn welchem unserer Standorte du arbeiten möchtest, entscheidest du selbst,\n  \nob in **Frankfurt am Main oder in Berlin.**\n\n**Aufgaben**\n------------\n\n**Deine Rolle**  \nAls Werkstudent:in im Bereich Business Development & Expansion bist du eine zentrale Unterstützung bei der Vorbereitung unseres Markteintritts in den europäischen Raum. Dein Fokus liegt auf der fundierten Analyse und Bewertung neuer europäischer Märkte sowie der Erstellung von Business Cases, die als Entscheidungsgrundlage für die geplante Expansion dienen. Du begleitest den Aufbau der Europa-Expansion von den ersten Marktanalysen und Business Cases bis hin zur Entwicklung konkreter Umsetzungsschritte, erhältst dabei tiefe Einblicke in strategische Entscheidungsprozesse und hast die Möglichkeit, dich fachlich wie persönlich stark weiterzuentwickeln.\n\n* Erstellung und Weiterentwicklung von Business Cases zur Bewertung neuer Märkte und Expansionsmöglichkeiten in Europa\n* Durchführung von Markt- und Wettbewerbsanalysen zur Identifikation vielversprechender europäischer Zielmärkte\n* Erstellung von Präsentationen und Entscheidungsvorlagen für das Management\n* Mitarbeit bei der Automatisierung und Optimierung von Prozessen\n* Recherche zu regulatorischen, wirtschaftlichen und kulturellen Rahmenbedingungen einzelner europäischer Länder\n* Unterstützung bei der Zusammenarbeit mit internationalen Fachabteilungen und externen Partnern\n* Pflege und Weiterentwicklung interner Tools/Datenbanken (z. B. in Odoo) zur Unterstützung der Expansionsplanung\n* Eigenständige Bearbeitung kleinerer Projekte oder Teilaufgaben im Rahmen der Europa-Strategie\n\n**Qualifikation**\n-----------------\n\n* Eingeschriebene:r Student:in der Betriebswirtschaftslehre (BWL), Wirtschaftsingenieurwesen oder eines vergleichbaren Studiengangs\n* Erste Erfahrung oder ausgeprägtes Interesse an Business-Case-Analysen und wirtschaftlichen Bewertungen neuer Marktchancen\n* Sicherer Umgang mit MS Excel und PowerPoint, insbesondere für Finanzmodelle und Präsentationen\n* Analytisches und strukturiertes Denkvermögen sowie eine zahlenaffine Arbeitsweise\n* Grundkenntnisse oder Interesse an Coding/Vibe-Coding\n* Interesse an internationalen Märkten und der Weiterentwicklung von Geschäftsstrategien für den europäischen Raum\n* Selbstständige, eigenverantwortliche Arbeitsweise\n* Gute Deutsch- und Englischkenntnisse in Wort und Schrift\n* Erfahrung mit ERP-, CRM- oder BI-Software (z. B. Odoo, Power BI, Tableau) von Vorteil\n* Von Vorteil: Programmiererfahrung, auch mit Unterstützung von KI\n\n**Benefits**\n------------\n\n* **Entspannte Arbeitsatmosphäre:** Bei uns geht es professionell, aber unkompliziert zu – wir pflegen einen offenen und lockeren Umgang miteinander.\n* **Kurze Wege & flache Hierarchien:** Egal, ob Kolleg:in oder Geschäftsführung – bei uns zählt die Idee, nicht die Position.\n* **Eigenverantwortung & Vertrauen:** Du bekommst den Freiraum, deine Themen selbstständig voranzutreiben und eigene Ideen einzubringen.\n* **Gemeinsam statt nebeneinander:** Wir arbeiten eng zusammen, unterstützen uns gegenseitig und lösen Herausforderungen als Team.\n* **Direkter Austausch:** Fragen, Feedback und neue Ideen werden offen angesprochen – ohne unnötige Abstimmungswege.\n* **Start-up-Mentalität:** Wir geben Raum für neue Ideen, mutige Entscheidungen und eigene Lösungen. Nicht alles muss auf Anhieb perfekt sein – wir lernen aus unseren Erfahrungen und entwickeln uns gemeinsam weiter.\n* **Technologie mit Sinn:** Du arbeitest an innovativen, batteriegestützten Ladelösungen und gestaltest aktiv die Zukunft der Elektromobilität mit.\n\nKlingt nach dir?\n\nDann ",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, batterie",
+    "AI/data: analytics"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0c90db4fddd46c7d"
   },
   {
    "source": "Linkedin",
@@ -472,6 +868,54 @@
     "working student (part-time) role"
    ],
    "key": "c7b6a108cae69578"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student – Quantitative Research (m/f/d)",
+   "company": "YUKKA",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4485068971",
+   "posted": "2026-11-04",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: research",
+    "skills asked: python, git"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "aa5d163bca5804a6"
+  },
+  {
+   "source": "Indeed",
+   "title": "Festangestellte(r) Gebäude-Energieberatung (m/w/d) oder ambitionierter Werkstudent (m/w/d)",
+   "company": "ENERDOMO Berlin, Potsdam, Falkensee, Bernau und Königs Wusterhausen",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/enerdomo1/10247245-festangestellte-r-gebaeude-energieberatung-m-w-d-oder-ambitionierter-werkstudent-m-w-d?pid=a13795120131dbe48464",
+   "posted": "2026-10-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "51ba6503fd99393c"
   },
   {
    "source": "Arbeitsagentur",
@@ -567,6 +1011,303 @@
    "key": "ca7d1b1a078919a9"
   },
   {
+   "source": "Indeed",
+   "title": "Working Student Full Stack Developer (w/m/d)",
+   "company": "Project Lary",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.project-lary.com/jobs/8632192-working-student-full-stack-developer-w-m-d",
+   "posted": "2026-10-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, python",
+    "skills asked: python, docker, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ae55401cbdc6438b"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Automatisierung und Daten (m/w/d)",
+   "company": "Vimerox Real Estate Management GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/eb-immo/16968068-werkstudent-automatisierung-und-daten-m-w-d?pid=a13795120131dbe48464",
+   "posted": "2026-11-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data scien, optimi, python",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "15631ecfde94da1a"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudenten",
+   "company": "Steel PRO Maschinenbau GmbH",
+   "location": "Berlin-Tempelhof, BE, Germany",
+   "url": "https://steel-pro-maschinenbau.de/media/files/2026.05.26-ausschreibung-student-2026.pdf",
+   "posted": "2026-11-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, batterie, speicher",
+    "AI/data: optimi, simulation"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a95a3908e6497b8e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Forward Deployed Intern",
+   "company": "Andercore",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4489529572",
+   "posted": "2026-11-13",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 1.6,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, trading",
+    "AI/data: ai, python",
+    "skills asked: python"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "accd8930299b6f29"
+  },
+  {
+   "source": "Indeed",
+   "title": "Technical Support Manager | Working Student / Werkstudent (m/w/d)",
+   "company": "Superchat",
+   "location": "Berlin, BE, Germany",
+   "url": "https://grnh.se/5urfzpx2teu",
+   "posted": "2026-11-11",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.6,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit",
+    "AI/data: ai, ki, ai agent"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "228a3754055ec524"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Bereich Pflanzenzüchtung und verwandte Fachgebiete",
+   "company": "KWS Group",
+   "location": "Petkus, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4344485724",
+   "posted": "2026-11-29",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data scien, datenanaly"
+   ],
+   "flags": [],
+   "key": "f5d97ca3c26758b3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern (m/f/d) - Competition Economics (E.CA)",
+   "company": "BRG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4460979815",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: artificial intelligence, data scien, data analy, python",
+    "skills asked: python"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "df29cf9878e9a07b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Forward Deployed Intern (m/f/d)",
+   "company": "A11",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490711323",
+   "posted": "2026-11-13",
+   "description": "",
+   "job_type": "volunteer",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi, python, agentic",
+    "skills asked: python"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "c565835e940aa712"
+  },
+  {
+   "source": "Indeed",
+   "title": "PRAKTIKANT*IN (W*M*D) IN BERLIN AB SOFORT",
+   "company": "navos - Public Dialogue Consultants",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/2ab4a72687ce05c6c679111ca4e9a43302222687e709c747e9da02016a938b4d?source=Indeed",
+   "posted": "2026-11-24",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit"
+   ],
+   "flags": [],
+   "key": "eda8ebb64f53533d"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum Kfz Fahrzeugprüfung",
+   "company": "DEKRA",
+   "location": "Berlin, BE, Germany",
+   "url": "https://careers.dekra.com/job/Berlin-Praktikum-Kfz-Fahrzeugpr%C3%BCfung-12109/1373811755/",
+   "posted": "2026-11-20",
+   "description": "",
+   "job_type": "fulltime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [],
+   "key": "76f980b6fa4ec887"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikant/-in",
+   "company": "ZD Ingenieure GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://zd-ingb.de/karriere/#",
+   "posted": "2026-10-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, klima"
+   ],
+   "flags": [],
+   "key": "13a25be4f32d796b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Associate (w/m/d), BCG Deutschland & Österreich",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4409946938",
+   "posted": "2026-12-09",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "2a915efea07b198f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum (w/m/d) - Gestaltung bedarfsgerechter Verkehrsmittel",
+   "company": "German Aerospace Center (DLR)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487280981",
+   "posted": "2026-11-08",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "a1a901010731b7c4"
+  },
+  {
    "source": "Linkedin",
    "title": "Praktikum Associate Consultant Healthcare & Life Sciences – Strategy & Transformation (m/w/d)",
    "company": "Simon-Kucher",
@@ -630,6 +1371,192 @@
    "key": "2f9ddb64d3645d84"
   },
   {
+   "source": "Linkedin",
+   "title": "Intern at Economics Consultancy (m/f/d)",
+   "company": "E.CA Economics",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493031102",
+   "posted": "2026-11-24",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data analy, python",
+    "skills asked: python"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "971d8e22c55390fe"
+  },
+  {
+   "source": "Indeed",
+   "title": "Go-to-Market Operator (internship)",
+   "company": "Consultport",
+   "location": "Berlin, BE, Germany",
+   "url": "https://consultport.recruitee.com/o/go-to-market-operator-internship?source=Indeed",
+   "posted": "2026-10-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, artificial intelligence, data scien, data analy"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "0ffb3bab005336fa"
+  },
+  {
+   "source": "Indeed",
+   "title": "Founder's Associate Intern (m/f/d) – New Venture",
+   "company": "Sovendus GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://sovendus.onlyfy.jobs/job/bhlbz6xpfcerqo8ftl7jkqdefe9z6y",
+   "posted": "2026-11-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b7232edf8b90d54f"
+  },
+  {
+   "source": "Indeed",
+   "title": "Associate Intern",
+   "company": "Prophet Brand Strategy",
+   "location": "Berlin, BE, Germany",
+   "url": "https://prophet.com/careers/associate-intern-12/?gh_jid=4745104005",
+   "posted": "2026-10-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, genai"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "f8f689a1c447a98a"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) Automatisierung & Tool-Entwicklung",
+   "company": "Trocknerheld Wasserschadensanierung GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.trocknerheld.de/jobs/8763302-werkstudent-m-w-d-automatisierung-tool-entwicklung",
+   "posted": "2026-11-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, data scien",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "20d738faade1a093"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent*in (m/w/d) Back Office – Schwerpunkt Accounting & Finance",
+   "company": "Charge&Co",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=e86d487ca41e5899",
+   "posted": "2026-11-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, emission",
+    "energy business role: finance, financ"
+   ],
+   "flags": [
+    "off-target function (accounting)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "2ff5852faac21a26"
+  },
+  {
+   "source": "Indeed",
+   "title": "Back Office Werkstudent (m/w/d)",
+   "company": "Charge&Co",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=ccbb88f4a0bde77e",
+   "posted": "2026-11-20",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, ladeinfrastruktur, emission"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0d16bf49807dae27"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent CAD-Planung Lüftung & Klimatechnik (m/w/d)",
+   "company": "Wärme + Wasser GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=35f1d0c2a9aa3fac",
+   "posted": "2026-11-19",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: klima"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "working student (part-time) role"
+   ],
+   "key": "8aa2a3e8b484f403"
+  },
+  {
    "source": "TU Berlin Stellenticket",
    "title": "Werkstudent (m/w/d) Banksteuerung Risikomanagement",
    "company": "",
@@ -651,6 +1578,699 @@
     "working student (part-time) role"
    ],
    "key": "af41819941ad7360"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working Student - Learning & Development",
+   "company": "Boston Consulting Group",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3493&rx_jobId=62786&rx_url=https%3A%2F%2Fcareers.bcg.com%2Fglobal%2Fen%2Fjob%2FBCG1US62786EXTERNALENGLOBAL%2FWorking-Student-Learning-Development%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D129838%26rx_id%3Db68a058a-dc5a-11f1-b61d-43a0ced31fd8%26rx_job%3D62786%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T160457Z%26rx_vp%3Dcpc%26utm_campaign%3Dglobal_other-jobs%26utm_medium%3Dglobal_organic%26utm_source%3Djobboard_indeed",
+   "posted": "2026-11-10",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.6,
+   "raw_score": 0.4,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "f06ae5b4ee49934e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent TGA HLSK (Gebäudetechnik) (m/w/d)",
+   "company": "FC-Gruppe GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.fc-gruppe.de/o/werkstudent-tga-hlsk-gebaudetechnik-mwd?source=Indeed",
+   "posted": "2026-11-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.4,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit, klima, nachhaltig"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c4c575ffb80b1217"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Venture Development (m/f/d)",
+   "company": "metrify smart metering",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4490106322",
+   "posted": "2026-11-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "48500743204798c5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Technische Planung / Methoden & Digitalisierung (w/m/x)",
+   "company": "BMW Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493423014",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)"
+   ],
+   "key": "6e92c18d98d4b771"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern Venture Building (m/w/d)",
+   "company": "suhm ventures GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487278318",
+   "posted": "2026-12-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "61208cf8d175dfe1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Inventory & Strategic Operations (m/w/d)",
+   "company": "CarOnSale",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495029319",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "7a085d0152e38af2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Strategy & Operations Logistik (m/w/d)",
+   "company": "CarOnSale",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495012910",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (logistik)"
+   ],
+   "key": "b8c6efd1697a0714"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Business Analyst Intern (6 months) - 2027",
+   "company": "ACCA Careers",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4492422568",
+   "posted": "2026-11-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "0f5b27025011d780"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Consulting (m/w/d) - Pricing & Sales",
+   "company": "hy Consulting Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4485771385",
+   "posted": "2026-11-02",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "AI/data: machine learning, ml, ai, ki",
+    "skills asked: python"
+   ],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "ddbada0fe1fdaad4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Junior Consultant (m/w/d) - Praktikum",
+   "company": "Bridgemaker",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4478239965",
+   "posted": "2026-10-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "36f4bff1fd6a44e3"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working Student IT Solutions Management (m/f/x)",
+   "company": "Scalable",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000161476998-working-student-it-solutions-management-m-f-x-",
+   "posted": "2026-11-09",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "working student (part-time) role"
+   ],
+   "key": "9a68cd90369aa041"
+  },
+  {
+   "source": "Indeed",
+   "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
+   "company": "Amazon.com",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.amazon.jobs/jobs/10554575/operations-human-resources-partner-intern--months--?cmpid=DA_INAD200785B",
+   "posted": "2026-10-20",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.6,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (human resources)",
+    "may require 6+ months"
+   ],
+   "key": "cf74904414445ae7"
+  },
+  {
+   "source": "Indeed",
+   "title": "(unpaid Internship) Sales Interns (m/f/w): Mandatory or Voluntary Internship",
+   "company": "INDIEKIDZ",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/indiekidzeu/16989293-unpaid-internship-sales-interns-m-f-w-mandatory-or-voluntary-internship?pid=a13795120131dbe48464",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "may require 6+ months",
+    "unpaid"
+   ],
+   "key": "66a06e722b6fb604"
+  },
+  {
+   "source": "Indeed",
+   "title": "Field Marketing Intern (f/m/x)",
+   "company": "LiveEO GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/3dc5b9a1b0aa5d06f13cb38d8b94ff0eee847f95dd189c55106a2e75d712a9e7?source=Indeed",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, artificial intelligence, modelling, analytics"
+   ],
+   "flags": [
+    "off-target function (marketing)",
+    "may require 6+ months"
+   ],
+   "key": "ca4f6eb9e83f7eca"
+  },
+  {
+   "source": "Indeed",
+   "title": "Business Development Intern (m/f/x) - DACH",
+   "company": "Applause",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/applausejobs/49433bc3-a6ab-42db-8003-9633af8d122f?utm_source=OnenBA1XP5",
+   "posted": "2026-11-19",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "3fe41cd2b691990e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Web Designer Intern (m/f/d)",
+   "company": "Cloud Studios",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/cloudstudiosonline/16959312-web-designer-intern-m-f-d?pid=a13795120131dbe48464",
+   "posted": "2026-11-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (designer, design)",
+    "may require 6+ months"
+   ],
+   "key": "1bcb920dae0cb21a"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum (m/w/d) Marketing & Product",
+   "company": "Careloop",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/02574a99404fed02a9eb206b6a25dcb1d4b8eb2dedf090f97079663435dece8d?source=Indeed",
+   "posted": "2026-11-26",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "off-target function (marketing)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "a303706ef88f0d56"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working Student Accounting / Werkstudent Finanzbuchhaltung (m/w/d)",
+   "company": "TAWO",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/81b204e29fecbb36279339c161df79db00aaf9febbb0d91199b1c0a5d7be0f0e?source=Indeed",
+   "posted": "2026-11-24",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (accounting, buchhaltung)",
+    "working student (part-time) role"
+   ],
+   "key": "4f21dc904cffd491"
+  },
+  {
+   "source": "Indeed",
+   "title": "Pflichtpraktikum Marketing & Sales Startup",
+   "company": "FILL THE GAP",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/fillthegapde/16966791-pflichtpraktikum-marketing-und-sales-startup?pid=a13795120131dbe48464",
+   "posted": "2026-11-20",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales, marketing)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "448e04f64b2f2225"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikant*in im Bereich People and Culture [all genders]",
+   "company": "Health & Safety Experts GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://hs-experts.factorialhr.de/job_posting/praktikant-in-im-bereich-people-and-culture-all-genders-316470",
+   "posted": "2026-10-27",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "9f525c08f23282bc"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum E-Commerce Operations (all genders)",
+   "company": "saint sass",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/saintsass/15036212-praktikum-e-commerce-operations-all-genders?pid=a13795120131dbe48464",
+   "posted": "2026-10-24",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "40e5ce554bab82fb"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) Data, Controlling & KPI-Reporting",
+   "company": "Pflegia GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/pflegia/16947957-werkstudent-m-w-d-data-controlling-und-kpi-reporting?pid=a13795120131dbe48464",
+   "posted": "2026-11-13",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data scien, datenanaly, optimi",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "working student (part-time) role"
+   ],
+   "key": "19d2a6338902aa24"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d) Bau- und Qualitätsüberwachung",
+   "company": "Dornier Group GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/14045f2231f74f293d530fac89600790ff8583fdfc981180877f03b34d1145c4?source=Indeed",
+   "posted": "2026-11-24",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, renewable, nachhaltig"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "b10c0ac5e07d7825"
+  },
+  {
+   "source": "Indeed",
+   "title": "WERKSTUDENT | TECHNISCHES DEVELOPMENT (ab sofort) m/w/d",
+   "company": "ACCUMULATA Real Estate Group GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://www.accumulata.de/jobs/werkstudent-technisches-development-ab-sofort-m-w-d/",
+   "posted": "2026-11-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "aae31e93a1a42110"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent TGA Elektrotechnik (m/w/d)",
+   "company": "FC-Gruppe GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.fc-gruppe.de/o/werkstudent-tga-elektrotechnik-mwd?source=Indeed",
+   "posted": "2026-11-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, flexibilit, nachhaltig"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (elektro)",
+    "working student (part-time) role"
+   ],
+   "key": "89ac2ae77f474b1d"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (m/w/d)",
+   "company": "Swiss Life Asset Managers",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.swisslife-am.com/offene-stellen/werkstudent-m-w-d/a31d5e1c-31a7-4e8c-a8d3-15d05855a1fa",
+   "posted": "2026-11-19",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit, nachhaltig",
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "7670259c3f51f9c3"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent / Praktikant (m/w/d) Hochbau",
+   "company": "GOLDBECK",
+   "location": "Berlin, BE, Germany",
+   "url": "https://goldbeck.wd103.myworkdayjobs.com/en-US/goldbeck-jobs/job/Berlin-Schnefeld/Werkstudent---Praktikant--m-w-d--Hochbau_JobReq_005655-1",
+   "posted": "2026-11-11",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit, nachhaltig"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)"
+   ],
+   "key": "7b7d88c579ec3926"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in Design (m/d/w)",
+   "company": "fairment",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/749805c6356f3a814ca05ac10ce19447513535a0bebdebf960319e6d705f857b?source=Indeed",
+   "posted": "2026-11-03",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (design)",
+    "working student (part-time) role"
+   ],
+   "key": "05d61714a9c56ca7"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "2 Stellen – Studentische Beschäftigung mit 40 Monatsstunden",
+   "company": "Fakultät V - Verkehrs- und Maschinensysteme, Institut für Strömungsmechanik und Technische Akustik - FG Experimentelle Strömungsmechanik",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209490",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "9adaba255548756c"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Student assistant (80 hours per month)",
+   "company": "Faculty IV - Electrical Engineering and Computer Science, Institut für Technische Informatik und Mikroelektronik - FG Robotics and Biology Laboratory",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209485",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "fd9cf20df2fbcb7d"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Hilfskraft Innerer Dienst (m/w/d)",
+   "company": "Wissenschaft",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209486",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6618b82da7dac06b"
   },
   {
    "source": "Linkedin",
