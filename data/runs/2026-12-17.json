@@ -1,12 +1,12 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T08:47:10+01:00",
+ "generated_at": "2026-12-17T11:59:31+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1271,
-  "kept": 314,
-  "merged": 216,
-  "new": 23
+  "raw": 1285,
+  "kept": 317,
+  "merged": 214,
+  "new": 28
  },
  "health": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
@@ -30,13 +30,13 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 15,
+   "count": 14,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": ""
   },
   {
@@ -54,13 +54,13 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 16,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 11,
+   "count": 21,
    "error": ""
   },
   {
@@ -78,13 +78,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 21,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 12,
+   "count": 8,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 252,
+   "count": 261,
    "error": ""
   },
   {
@@ -138,14 +138,14 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 337,
+   "count": 336,
    "error": ""
   },
   {
    "source": "Montel (teamtailor)",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://montel.teamtailor.com/jobs.rss?per_page=200"
   },
   {
    "source": "Scale Energy (personio)",
@@ -186,7 +186,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 158,
+   "count": 157,
    "error": ""
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 119,
+   "count": 120,
    "error": ""
   }
  ],
@@ -252,6 +252,28 @@
    ],
    "flags": [],
    "key": "0fef9a1ec44ebd82"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Associate Consultant Healthcare & Life Sciences – Data Science (m/w/d)",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4459298464",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: data scien",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "17da8f357bfe2125"
   },
   {
    "source": "Web search",
@@ -301,6 +323,30 @@
     "may require 6+ months"
    ],
    "key": "c3fd66752e628062"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Werkstudent Decision Modelling & Economics (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320179337",
+   "posted": "2026-12-16",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.4,
+   "raw_score": 4.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: modelling",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "986ff0d76ff499cc"
   },
   {
    "source": "Linkedin",
@@ -373,6 +419,33 @@
    ],
    "flags": [],
    "key": "0cc03214819dbe74"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Cost Value Engineering",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Cost-Value-Engineering/309271",
+   "posted": "2026-12-17",
+   "description": "### **Standort:** BLN P 26 **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent im Bereich Cost Value Engineering bei Grid Technologies Switchgears unterstützt du die Umsetzung des globalen Produktivitätsprogramms (MCP) sowie verschiedener Lieferanteninitiativen. Dabei analysierst du Einkaufs- und technische Daten, unterstützt die Vor- und Nachbereitung von Workshops und wirkst an der Automatisierung von Tracking-Prozessen mit. So trägst du zur Kostenoptimierung, Effizienzsteigerung und datenbasierten Entscheidungsfindung bei. **Wie du etwas bewirken kannst** * Analyse globaler Einkaufs-, Technik- und Prozessdaten zur Identifizierung von Kosteneinsparpotenzialen und Vorbereitung von Workshops * Optimierung und Automatisierung von Datenanalysevorlagen sowie Tracking-Mechanismen zur Überwachung von Produktivitätsmaßnahmen * Erstellung strukturierter Auswertungen und entscheidungsrelevanter Unterlagen für Management- und Statusbesprechungen * Unterstützung bei der Vorbereitung, Durchführung und Nachbereitung von Cost Value Engineering Workshops mit internen und externen Partnern * Nachverfolgung der Umsetzung und des Fortschritts von Maßnahmen aus dem MCP-Programm und Lieferanteninitiativen * Bereichsübergreifende Zusammenarbeit zur Erfassung und Abstimmung relevanter technischer und kaufmännischer Informationen **Was du mitbringst** * Derzeitiges Studium im Bereich Wirtschaftsingenieurwesen, Maschinenbau, Betriebswirtschaftslehre oder einer vergleichbaren Fachrichtung * Erste praktische Erfahrungen im Einkauf, in der Datenanalyse oder im Cost Engineering, beispielsweise durch Praktika oder Projekte, von Vorteil * Sehr gute MS-Office-Kenntnisse, insbesondere in Excel und PowerPoint, sowie Erfahrung mit Datenvisualisierungstools wie Power BI * Kenntnisse in der Prozessautomatisierung und -optimierung sowie im Umgang mit KI-Anwendungen, Copilot, SAP und Snowflake * Grundverständnis von Cost Value Engineering (CVE), Einkaufsprozessen und technischen Zusammenhängen * Strukturierte, analytische und eigenverantwortliche Arbeitsweise sowie ausgeprägte Kommunikations- und Organisationsfähigkeiten und sehr gute Deutsch- und Englischkenntnisse **Über das Team** Unser Geschäftsbereich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Hier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und wir diskriminie",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.1,
+   "raw_score": 3.7,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: ki, datenanaly, optimi",
+    "energy x AI crossover",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "40b8e3c8ec436840"
   },
   {
    "source": "Linkedin",
@@ -520,6 +593,27 @@
   },
   {
    "source": "Linkedin",
+   "title": "Praktikum Associate Consultant Healthcare & Life Sciences – Strategy & Transformation (m/w/d)",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4459532348",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "57e6745502f73fdf"
+  },
+  {
+   "source": "Linkedin",
    "title": "Praktikant (all genders) in der Managementberatung - Transport & Infrastruktur",
    "company": "Porsche Consulting",
    "location": "Berlin, Berlin, Germany",
@@ -582,6 +676,28 @@
     "working student (part-time) role"
    ],
    "key": "af41819941ad7360"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Sales & Market Intelligence (M/W/D)",
+   "company": "IQ Technologies for Earth and Space GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501656491",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "cdb75854ceb4f7fc"
   },
   {
    "source": "Linkedin",
