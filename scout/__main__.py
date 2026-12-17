@@ -67,6 +67,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--config", default=str(ROOT / "config" / "search.yaml"))
     p.add_argument("--data", default=str(ROOT / "data"))
     p.add_argument("--briefings", default=str(ROOT / "briefings"))
+    p.add_argument("--results", type=int, default=None,
+                   help="results per JobSpy search term (default from config; raise it for a backlog sweep)")
     p.add_argument("--only", nargs="*", help="only run sources whose name contains one of these")
     p.add_argument("--dry-run", action="store_true", help="do not update the seen-store")
     p.add_argument("-v", "--verbose", action="store_true")
@@ -74,6 +76,8 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.DEBUG if a.verbose else logging.INFO, format="%(message)s")
 
     cfg = yaml.safe_load(Path(a.config).read_text())
+    if a.results:
+        cfg.setdefault("jobspy", {})["results_per_term"] = a.results
     hours = a.hours or cfg.get("default_hours_old", 72)
     now = datetime.now(ZoneInfo("Europe/Berlin"))
     today = now.date().isoformat()

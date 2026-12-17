@@ -132,13 +132,66 @@ def test_add_web_search_results(tmp_path):
          "location": "Berlin", "description": "Build LLM agents for energy trading with Python."},
         {"title": "Senior Data Scientist", "company": "X", "url": "https://ex.com/jobs/2", "location": "Berlin"},
         {"title": "Praktikum Data Science", "company": "Y", "url": "https://ex.com/jobs/3", "location": "Munich"},
+        {"title": "Energy Trading Intern", "company": "Old Co", "url": "https://ex.com/jobs/4", "location": "Berlin",
+         "description": "Power trading with Python and machine learning.", "posted": "2026-02-09"},
+        {"title": "ML Intern", "company": "JS Co", "url": "https://ex.com/jobs/5", "location": "Berlin",
+         "description": "Machine learning with PyTorch."},
     ]
     f = tmp_path / "found.json"
     f.write_text(json.dumps(found))
-    assert add.main(str(f), tmp_path) == {"added": 1, "skipped": 2}
-    assert add.main(str(f), tmp_path) == {"added": 0, "skipped": 3}   # second time: already reported
+    # Step 1 (Claude's container): only queued, nothing reported yet.
+    assert add.main(str(f), tmp_path) == {"queued": 3, "skipped": 2}
+    assert add.main(str(f), tmp_path)["queued"] == 0                      # already queued
+    assert not (tmp_path / "briefings").exists()
+    # Step 2 (GitHub Actions): links are checked; the closed one is dropped, the unreadable one is demoted.
+    fake = {"https://ex.com/jobs/1": ("live", "ok"), "https://ex.com/jobs/4": ("dead", "page says: 'expired'"),
+            "https://ex.com/jobs/5": ("unverified", "JavaScript page")}
+    res = add.process_pending(tmp_path, check=lambda url, title: fake[url])
+    assert res == {"added": 2, "skipped": 0, "dead": 1}
+    run = json.loads(next((tmp_path / "data" / "runs").glob("*.json")).read_text())
+    by_title = {d["title"]: d for d in run["new"]}
+    assert "Energy Trading Intern" not in by_title
+    assert by_title["ML Intern"]["tier"] != "top" and add.UNVERIFIED_FLAG in by_title["ML Intern"]["flags"]
     md = next((tmp_path / "briefings").glob("*.md")).read_text()
     assert "AI Engineering Intern" in md and "Web search (Claude)" in md
+    assert json.loads((tmp_path / "data" / "pending.json").read_text()) == []
+    # A closed link is never queued again; a reported one counts as already reported.
+    assert add.main(str(f), tmp_path) == {"queued": 0, "skipped": 5}
+
+
+def test_liveness_page_checks(monkeypatch):
+    from scout import liveness
+
+    class R:
+        def __init__(self, status, text, url):
+            self.status_code, self.text, self.url, self.content = status, text, url, text.encode()
+
+    pages = {
+        "https://a.com/job/12345": R(200, "<h1>Energy Trading Intern</h1>" + "x " * 400, "https://a.com/job/12345"),
+        "https://b.com/job/23456": R(200, "<p>This job is no longer accepting applications</p>", "https://b.com/job/23456"),
+        "https://c.com/job/34567": R(200, "<h1>Search jobs</h1>" + "y " * 400, "https://c.com/search"),
+        "https://d.com/job/45678": R(404, "", "https://d.com/job/45678"),
+        "https://e.com/job/56789": R(200, "<div id=root></div>", "https://e.com/job/56789"),
+        "https://f.com/job/67890": R(403, "", "https://f.com/job/67890"),
+    }
+    monkeypatch.setattr(liveness, "_fetch", lambda url: pages[url])
+    assert liveness.check("https://a.com/job/12345", "Energy Trading Intern (m/w/d)")[0] == "live"
+    assert liveness.check("https://b.com/job/23456", "X")[0] == "dead"
+    assert liveness.check("https://c.com/job/34567", "Energy Trading Intern")[0] == "dead"
+    assert liveness.check("https://d.com/job/45678", "X")[0] == "dead"
+    assert liveness.check("https://e.com/job/56789", "Energy Trading Intern")[0] == "unverified"
+    assert liveness.check("https://f.com/job/67890", "X")[0] == "unverified"
+
+
+def test_liveness_personio_feed(monkeypatch):
+    from scout import liveness
+
+    class R:
+        status_code, url, text = 200, "", ""
+        content = b"<workzag-jobs><position><id>111</id></position></workzag-jobs>"
+    monkeypatch.setattr(liveness, "_fetch", lambda url: R())
+    assert liveness.check("https://acme.jobs.personio.de/job/111", "X")[0] == "live"
+    assert liveness.check("https://acme.jobs.personio.de/job/222", "X")[0] == "dead"
 
 
 def test_atom_feed():

@@ -10,6 +10,14 @@ on:
         description: "Look-back window in hours for job boards (e.g. 336 = two weeks)"
         required: false
         default: "72"
+      task:
+        description: "scout = full run; verify = only check links of queued web finds; recheck = re-check links of web finds from the last 30 days"
+        required: false
+        default: "scout"
+      results:
+        description: "Results per JobSpy search term (empty = config default; e.g. 100 for a backlog sweep)"
+        required: false
+        default: ""
       args:
         description: "Extra arguments for debugging, e.g. --only Arbeitsagentur --dry-run -v (nothing is committed when set)"
         required: false
@@ -41,7 +49,19 @@ jobs:
         run: python -m pytest -q
 
       - name: Scout
-        run: python -m scout --hours "${{ github.event.inputs.hours || '72' }}" ${{ github.event.inputs.args }}
+        if: ${{ (github.event.inputs.task || 'scout') == 'scout' }}
+        run: >-
+          python -m scout --hours "${{ github.event.inputs.hours || '72' }}"
+          ${{ github.event.inputs.results && format('--results {0}', github.event.inputs.results) || '' }}
+          ${{ github.event.inputs.args }}
+
+      - name: Check links of queued web finds
+        if: ${{ !github.event.inputs.args && (github.event.inputs.task || 'scout') != 'recheck' }}
+        run: python -m scout.add --process-pending
+
+      - name: Re-check links of recent web finds
+        if: ${{ github.event.inputs.task == 'recheck' }}
+        run: python -m scout.recheck 30
 
       - name: Commit briefing
         if: ${{ !github.event.inputs.args }}
