@@ -69,6 +69,16 @@ def test_benefit_boilerplate_is_not_energy_context():
     assert any("energy business" in r for r in power.reasons)
 
 
+def test_long_identical_titles_merge_across_company_spellings():
+    a = Listing("Linkedin", "Pflichtpraktikum im Bereich KI und Semantische Technologien", "Fraunhofer IPK", "Berlin", "https://li/9")
+    b = Listing("Indeed", "Pflichtpraktikum im Bereich KI und Semantische Technologien", "Produktionsanlagen und Konstruktionstechnik", "Berlin", "https://in/9")
+    c = Listing("Linkedin", "Working Student Data Science", "A", "Berlin", "https://li/10")
+    d = Listing("Indeed", "Working Student Data Science", "B", "Berlin", "https://in/10")
+    merged = merge_duplicates([a, b, c, d])
+    assert len(merged) == 3
+    assert [m.company for m in merged if "Semantische" in m.title] == ["Fraunhofer IPK"]
+
+
 def test_remote_abroad_is_dropped():
     s = Scorer(CFG)
     assert not s.keep(Listing("x", "ML Engineer Intern", "Doctolib", "Paris, remote"))[0]

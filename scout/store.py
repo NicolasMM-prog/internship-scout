@@ -5,7 +5,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
-from .models import Listing
+from .models import Listing, norm_title
 
 SOURCE_RANK = ("career page", "Arbeitsagentur", "Berlin Startup Jobs", "Linkedin", "Indeed")
 
@@ -30,7 +30,22 @@ def merge_duplicates(listings: list[Listing]) -> list[Listing]:
             kept.location = kept.location or l.location
         else:
             by_key[l.key] = l
-    return list(by_key.values())
+    # Job boards sometimes truncate the employer (Indeed lists Fraunhofer IPK as "Produktionsanlagen und
+    # Konstruktionstechnik"). A long, specific title seen twice on the same day is the same job.
+    by_title: dict[str, Listing] = {}
+    out: list[Listing] = []
+    for l in sorted(by_key.values(), key=lambda x: _rank(x.source)):
+        t = norm_title(l.title)
+        if len(t) >= 40 and t in by_title:
+            kept = by_title[t]
+            kept.sources = list(dict.fromkeys(kept.sources + l.sources))
+            if len(l.description) > len(kept.description):
+                kept.description = l.description
+            continue
+        if len(t) >= 40:
+            by_title[t] = l
+        out.append(l)
+    return out
 
 
 class SeenStore:
