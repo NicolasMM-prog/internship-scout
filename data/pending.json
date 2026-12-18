@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "title": "AI Engineering Intern (Stealth AI Venture)",
+  "company": "Merantix (stealth AI energy venture)",
+  "url": "https://merantix-capital.jobs.personio.com/job/2410759",
+  "location": "Berlin",
+  "posted": "",
+  "description": "Stealth AI venture at AI Campus Berlin (Merantix) building an AI-native energy company: a system that thinks, decides and runs energy operations autonomously, rebuilding Europe's energy industry with agentic AI trained on live market and operational data. Full-time intern/student, 3-6 months. Tasks: work with the founders on data pipelines, inference layers and reasoning agents for energy decisions. For people who have shipped models and are comfortable building where no playbook exists. No German requirement mentioned.",
+  "queued": "2026-12-18"
+ },
+ {
+  "title": "Working Student Computer Vision Systems",
+  "company": "QuantPi",
+  "url": "https://quantpi.jobs.personio.com/job/2043068",
+  "location": "Saarbrücken or Berlin",
+  "posted": "",
+  "description": "QuantPi is an AI auditing company spun off from CISPA and Saarland University, helping organisations assess and reduce risks from AI systems. Working student, part-time, Saarbrücken or Berlin. Tasks: support CI, testing and deployment for research prototypes; implement, review and document code; design and run data-quality experiments; turn research ideas into maintainable code. Requirements: Master's student in data science, AI, ML, software engineering, computer science or similar; Python (NumPy, PyTorch, Pandas); a visualisation library; computer vision experience a plus; Git; math and statistics. Working language English.",
+  "queued": "2026-12-18"
+ },
+ {
+  "title": "European Energy Markets - Working Student / Intern (m/f/x)",
+  "company": "enervis energy advisors",
+  "url": "https://enervis.de/en/european-energy-markets-working-student/",
+  "location": "Berlin",
+  "posted": "",
+  "description": "enervis energy advisors, Berlin, flexible remote work within the EEA. Working students at least 6 months, interns at least 4 months. Tasks: analyse European energy markets, especially power markets: policy, regulation and economics; track renewable energy pipelines and policies, commodity and CO2 markets, hydrogen and grid expansion; turn data into insights for the European Power Market Outlook; help develop in-house energy market models. Requirements: engineering, natural science or economics degree with strong grades; some energy industry experience; analytical skills; fluent English plus another EU language; Excel and PowerPoint. German a plus, not required.",
+  "queued": "2026-12-18"
+ }
+]
