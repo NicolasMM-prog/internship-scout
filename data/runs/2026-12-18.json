@@ -1,36 +1,36 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T08:13:55+01:00",
+ "generated_at": "2026-12-18T11:36:05+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1254,
-  "kept": 313,
-  "merged": 216,
+  "raw": 1271,
+  "kept": 328,
+  "merged": 217,
   "new": 16
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 2,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 4,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 22,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": ""
   },
   {
@@ -60,13 +60,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 2,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 11,
+   "count": 1,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 269,
+   "count": 276,
    "error": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 111,
+   "count": 112,
    "error": ""
   },
   {
@@ -186,13 +186,13 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 153,
+   "count": 154,
    "error": ""
   },
   {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
-   "count": 5,
+   "count": 0,
    "error": ""
   },
   {
