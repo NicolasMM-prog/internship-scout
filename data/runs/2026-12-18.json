@@ -239,9 +239,9 @@
    "sources": [
     "Indeed"
    ],
-   "score": 7.0,
-   "raw_score": 8.5,
-   "tier": "top",
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
    "reasons": [
     "energy: energie, energiewirtschaft",
     "energy business role: finance, financ, energiewirtschaft",
@@ -250,6 +250,7 @@
     "reputable employer"
    ],
    "flags": [
+    "off-target function (tax)",
     "asks for C1/fluent German (you have B2)",
     "working student (part-time) role"
    ],
@@ -257,32 +258,27 @@
   },
   {
    "source": "Indeed",
-   "title": "Studentische Mitarbeiterin (w/m/d) als Teamassistenz",
+   "title": "Studentische Mitarbeiterin (w/m/d) Energy Sharing für Bürgerenergiegemeinschaften",
    "company": "Reiner Lemoine Institut gGmbH",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.rl-institut.de/de?id=dfb110",
+   "url": "https://jobs.rl-institut.de/de?id=0327a2",
    "posted": "2026-12-17",
-   "description": "**Kurzbeschreibung**\n--------------------\n\nDas Team des Forschungsbereichs Transformation von Energiesystemen befasst sich mit verschiedenen Forschungsfragen zur Umsetzung der Energiewende. Diese umfassen Themen zum Ausbau der Erneuerbaren Energien und des Stromnetzes, der Kopplung der elektrischen Energieversorgung mit dem Wärmesektor, Erzeugungszeitreihen von Erneuerbare-Energie-Anlagen und das Einbinden und Vernetzen von Akteuren. Für unsere Analysen haben wir in Kooperation mit verschiedenen Partnern Simulationstools und Datenbanken entwickelt. Diese sind Open Source und werden kontinuierlich weiterentwickelt. Für verschiedene Aufgaben in laufenden Projekten und der Projektentwicklung benötigen wir Unterstützung. Dabei steht die Unterstützung der Bereichsleitung bei der Erstellung von neuen Projektanträgen zunächst im Fokus (Recherchen, Texte erstellen). Je nach Fähigkeiten (Umgang mit Datenbanken, Python-Programmieren) ist ein Übergang zu den inhaltlichen Projektteams möglich.\n\n**Deine Aufgaben**\n------------------\n\n* Unterstützung der Bereichsleitung\n* Literaturrecherchen zum Stand der Forschung und Technik\n* Recherche von Fördermöglichkeiten\n* Unterstützung beim Schreiben von Skizzen und Anträgen für Forschungsprojekte und Erstellen von Angeboten\n* Vorbereiten von Präsentationen\n* Unterstützung bei interner Teamorganisation\n* Recherche und Aufbereitung von Energiedaten ggf. mit Datenbanken\n\n**Dein Profil**\n---------------\n\n* Immatrikulation an einer (Fach-)Hochschule idealerweise studierst du eine relevante Fachrichtung wie (Regenerative) Energietechnik, (Geo-/Umwelt-) Informatik, Elektrotechnik oder Wirtschaftsingenieurwesen.\n* Sprachkenntnisse in Deutsch und Englisch auf mindestens B1-Level\n* Großes Interesse und Verständnis für die Themen der Energiewende\n* Erfahrung im Umgang mit den gängigen Office Programmen\n* Identifikation mit den Werten des RLI\n* Eine eigenständige, systematische und sorgfältige Arbeitsweise sowie die Fähigkeit zur Kommunikation und Dokumentation der Arbeitsergebnisse setzen wir voraus\n\n**Was wir bieten**\n------------------\n\n* Freundliches und offenes Arbeitsklima in einem jungen, interdisziplinären Team (am RLI arbeiten aktuell etwa 100 Personen, davon ca. 25 Studierende)\n* Eine transparente und partizipative Unternehmenskultur\n* Lage auf dem Wissenschaftscampus Adlershof mit ausgezeichneter ÖPNV Anbindung\n* Möglichkeit zum Mobilen Arbeiten / flexible Arbeitszeiten ohne Kernzeit und flexible Arbeitsorte innerhalb Deutschlands nach Absprache\n* Urlaubstage laut gesetzlichem Urlaubsanspruch\n* RLI Weihnachtsfeier / Jahresendfeier ein Highlight für alle Mitarbeitenden\n* Interne Weiterbildungsmöglichkeiten und fachliche Betreuung / Weiterentwicklung\n* Regelmäßige RLI Tage auf dem Tempelhofer Feld oder anderen Locations mit einem großen Angebot an Workshops\n* Teilnahme am Gesundheitsnetzwerk Adlershof kostenfreie Impulse im Rahmen eines betrieblichen Gesundheitsmanagements\n\n**Rahmenbedingungen**\n---------------------\n\n* Arbeitsbeginn zum 01.04.2027 oder nach Vereinbarung\n* Zunächst befristet auf 6 Monate\n* Nach Absprache zwischen 40 und 60 Stunden im Monat möglich\n* Vergütung mit einem Stundensatz von 15,90€ pro Stunde brutto\n\n  \n**Bist du interessiert an dieser Stelle? Dann lade deine vollständigen Bewerbungsunterlagen (Anschreiben, Lebenslauf, Zeugnisse, etc.) in einer PDF Datei über den Button Bewerben hoch. Wir freuen uns auf deine Bewerbung!**\n\n###### **Tätigkeitsbereich**\n\nForschung und Entwicklung\n\n###### **Karrierestufe**\n\nStudium/Praktikum/Ausbildung\n\n###### **Arbeitszeit**\n\nTeilzeit\n\n###### **Standorte**\n\nRudower Chaussee 12, 12489 Berlin, Deutschland\n  \nHybrides Arbeiten\n\n###### **Arbeitsverhältnis**\n\nWerkstudent\n\n### **Unser Institut**\n\nDas Reiner Lemoine Institut ist ein unabhängiges, gemeinnütziges Forschungsinstitut, das sich für eine Zukunft mit 100 % Erneuerbaren Energien einsetzt. Unsere drei Forschungsbereiche sind Transformation von Energiesystemen, Mobilität mit Erneuerbaren Ener",
-   "job_type": "parttime",
+   "description": "",
+   "job_type": "",
    "sources": [
     "Indeed"
    ],
-   "score": 4.7,
-   "raw_score": 4.5,
+   "score": 3.9,
+   "raw_score": 3.5,
    "tier": "worth",
    "reasons": [
-    "energy: energy, energie, renewable, erneuerbar",
-    "AI/data: generative, simulation, python",
-    "energy x AI crossover",
-    "on your watchlist",
-    "skills asked: python",
-    "start date matches spring 2027"
+    "energy: energy, energie",
+    "on your watchlist"
    ],
    "flags": [
-    "may require 6+ months",
     "working student (part-time) role"
    ],
-   "key": "38a7c75a1f8d4f21"
+   "key": "e03d81ac55c423fb"
   },
   {
    "source": "Linkedin",
@@ -332,13 +328,13 @@
   },
   {
    "source": "Indeed",
-   "title": "Studentische Mitarbeiterin (w/m/d) Energy Sharing für Bürgerenergiegemeinschaften",
+   "title": "Studentische Mitarbeiterin (w/m/d) als Teamassistenz",
    "company": "Reiner Lemoine Institut gGmbH",
    "location": "Berlin, BE, Germany",
-   "url": "https://jobs.rl-institut.de/de?id=0327a2",
+   "url": "https://jobs.rl-institut.de/de?id=dfb110",
    "posted": "2026-12-17",
-   "description": "",
-   "job_type": "",
+   "description": "**Kurzbeschreibung**\n--------------------\n\nDas Team des Forschungsbereichs Transformation von Energiesystemen befasst sich mit verschiedenen Forschungsfragen zur Umsetzung der Energiewende. Diese umfassen Themen zum Ausbau der Erneuerbaren Energien und des Stromnetzes, der Kopplung der elektrischen Energieversorgung mit dem Wärmesektor, Erzeugungszeitreihen von Erneuerbare-Energie-Anlagen und das Einbinden und Vernetzen von Akteuren. Für unsere Analysen haben wir in Kooperation mit verschiedenen Partnern Simulationstools und Datenbanken entwickelt. Diese sind Open Source und werden kontinuierlich weiterentwickelt. Für verschiedene Aufgaben in laufenden Projekten und der Projektentwicklung benötigen wir Unterstützung. Dabei steht die Unterstützung der Bereichsleitung bei der Erstellung von neuen Projektanträgen zunächst im Fokus (Recherchen, Texte erstellen). Je nach Fähigkeiten (Umgang mit Datenbanken, Python-Programmieren) ist ein Übergang zu den inhaltlichen Projektteams möglich.\n\n**Deine Aufgaben**\n------------------\n\n* Unterstützung der Bereichsleitung\n* Literaturrecherchen zum Stand der Forschung und Technik\n* Recherche von Fördermöglichkeiten\n* Unterstützung beim Schreiben von Skizzen und Anträgen für Forschungsprojekte und Erstellen von Angeboten\n* Vorbereiten von Präsentationen\n* Unterstützung bei interner Teamorganisation\n* Recherche und Aufbereitung von Energiedaten ggf. mit Datenbanken\n\n**Dein Profil**\n---------------\n\n* Immatrikulation an einer (Fach-)Hochschule idealerweise studierst du eine relevante Fachrichtung wie (Regenerative) Energietechnik, (Geo-/Umwelt-) Informatik, Elektrotechnik oder Wirtschaftsingenieurwesen.\n* Sprachkenntnisse in Deutsch und Englisch auf mindestens B1-Level\n* Großes Interesse und Verständnis für die Themen der Energiewende\n* Erfahrung im Umgang mit den gängigen Office Programmen\n* Identifikation mit den Werten des RLI\n* Eine eigenständige, systematische und sorgfältige Arbeitsweise sowie die Fähigkeit zur Kommunikation und Dokumentation der Arbeitsergebnisse setzen wir voraus\n\n**Was wir bieten**\n------------------\n\n* Freundliches und offenes Arbeitsklima in einem jungen, interdisziplinären Team (am RLI arbeiten aktuell etwa 100 Personen, davon ca. 25 Studierende)\n* Eine transparente und partizipative Unternehmenskultur\n* Lage auf dem Wissenschaftscampus Adlershof mit ausgezeichneter ÖPNV Anbindung\n* Möglichkeit zum Mobilen Arbeiten / flexible Arbeitszeiten ohne Kernzeit und flexible Arbeitsorte innerhalb Deutschlands nach Absprache\n* Urlaubstage laut gesetzlichem Urlaubsanspruch\n* RLI Weihnachtsfeier / Jahresendfeier ein Highlight für alle Mitarbeitenden\n* Interne Weiterbildungsmöglichkeiten und fachliche Betreuung / Weiterentwicklung\n* Regelmäßige RLI Tage auf dem Tempelhofer Feld oder anderen Locations mit einem großen Angebot an Workshops\n* Teilnahme am Gesundheitsnetzwerk Adlershof kostenfreie Impulse im Rahmen eines betrieblichen Gesundheitsmanagements\n\n**Rahmenbedingungen**\n---------------------\n\n* Arbeitsbeginn zum 01.04.2027 oder nach Vereinbarung\n* Zunächst befristet auf 6 Monate\n* Nach Absprache zwischen 40 und 60 Stunden im Monat möglich\n* Vergütung mit einem Stundensatz von 15,90€ pro Stunde brutto\n\n  \n**Bist du interessiert an dieser Stelle? Dann lade deine vollständigen Bewerbungsunterlagen (Anschreiben, Lebenslauf, Zeugnisse, etc.) in einer PDF Datei über den Button Bewerben hoch. Wir freuen uns auf deine Bewerbung!**\n\n###### **Tätigkeitsbereich**\n\nForschung und Entwicklung\n\n###### **Karrierestufe**\n\nStudium/Praktikum/Ausbildung\n\n###### **Arbeitszeit**\n\nTeilzeit\n\n###### **Standorte**\n\nRudower Chaussee 12, 12489 Berlin, Deutschland\n  \nHybrides Arbeiten\n\n###### **Arbeitsverhältnis**\n\nWerkstudent\n\n### **Unser Institut**\n\nDas Reiner Lemoine Institut ist ein unabhängiges, gemeinnütziges Forschungsinstitut, das sich für eine Zukunft mit 100 % Erneuerbaren Energien einsetzt. Unsere drei Forschungsbereiche sind Transformation von Energiesystemen, Mobilität mit Erneuerbaren Ener",
+   "job_type": "parttime",
    "sources": [
     "Indeed"
    ],
@@ -346,16 +342,19 @@
    "raw_score": 1.5,
    "tier": "other",
    "reasons": [
-    "energy: energy, energie",
+    "energy: energie, erneuerbar, stromnetz, strom",
+    "AI/data: generative, simulation, python",
+    "energy x AI crossover",
     "on your watchlist",
-    "skills asked: python"
+    "skills asked: python",
+    "start date matches spring 2027"
    ],
    "flags": [
-    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "off-target function (teamassistenz, assistenz)",
     "may require 6+ months",
     "working student (part-time) role"
    ],
-   "key": "e03d81ac55c423fb"
+   "key": "38a7c75a1f8d4f21"
   },
   {
    "source": "Linkedin",
@@ -369,8 +368,8 @@
    "sources": [
     "Linkedin"
    ],
-   "score": 1.2,
-   "raw_score": 0.9,
+   "score": 0.9,
+   "raw_score": 0.7,
    "tier": "other",
    "reasons": [
     "reputable employer"
@@ -411,15 +410,13 @@
    "sources": [
     "Indeed"
    ],
-   "score": 0.9,
-   "raw_score": 0.7,
+   "score": 0.0,
+   "raw_score": -0.3,
    "tier": "other",
    "reasons": [
-    "energy: energie, strom, nachhaltig, emission",
     "reputable employer"
    ],
    "flags": [
-    "asks for C1/fluent German (you have B2)",
     "working student (part-time) role"
    ],
    "key": "2ebccda43a558387"
@@ -436,8 +433,8 @@
    "sources": [
     "Indeed"
    ],
-   "score": 0.7,
-   "raw_score": 0.5,
+   "score": 0.0,
+   "raw_score": 0.0,
    "tier": "other",
    "reasons": [],
    "flags": [],
@@ -455,19 +452,14 @@
    "sources": [
     "Indeed"
    ],
-   "score": 0.7,
-   "raw_score": 0.5,
+   "score": 0.0,
+   "raw_score": -2.5,
    "tier": "other",
    "reasons": [
-    "energy: energy, energie, renewable, erneuerbar",
-    "AI/data: generative, python",
-    "on your watchlist",
-    "skills asked: python",
-    "start date matches spring 2027"
+    "on your watchlist"
    ],
    "flags": [
     "hands-on engineering/coordination role (planung)",
-    "may require 6+ months",
     "working student (part-time) role"
    ],
    "key": "9ae02c86ce8a4875"
@@ -544,16 +536,11 @@
     "Indeed"
    ],
    "score": 0.0,
-   "raw_score": -3.8,
+   "raw_score": -3.0,
    "tier": "other",
-   "reasons": [
-    "energy: energie, nachhaltig",
-    "start date matches spring 2027"
-   ],
+   "reasons": [],
    "flags": [
-    "off-target function (hr)",
-    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
-    "asks for C1/fluent German (you have B2)"
+    "off-target function (hr)"
    ],
    "key": "c70b8770a20583dd"
   },
@@ -570,15 +557,13 @@
     "Indeed"
    ],
    "score": 0.0,
-   "raw_score": -0.8,
+   "raw_score": -3.3,
    "tier": "other",
    "reasons": [
-    "energy: energie, energiewirtschaft, netzbetreib, nachhaltig",
-    "AI/data: ai, optimi",
     "reputable employer"
    ],
    "flags": [
-    "off-target function (legal)",
+    "off-target function (legal, tax)",
     "working student (part-time) role"
    ],
    "key": "1f4b08ef34096f90"
@@ -596,7 +581,7 @@
     "TU Berlin Stellenticket"
    ],
    "score": 0.0,
-   "raw_score": -0.2,
+   "raw_score": -0.5,
    "tier": "other",
    "reasons": [
     "on your watchlist"
