@@ -1,36 +1,36 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T07:45:39+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-18T08:13:55+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1243,
-  "kept": 304,
-  "merged": 198,
+  "raw": 1254,
+  "kept": 313,
+  "merged": 216,
   "new": 16
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 21,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 8,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 12,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 8,
+   "count": 13,
    "error": ""
   },
   {
@@ -42,7 +42,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 9,
+   "count": 20,
    "error": ""
   },
   {
@@ -54,37 +54,37 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 8,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 5,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 1,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 12,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 7,
+   "count": 13,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 268,
+   "count": 269,
    "error": ""
   },
   {
@@ -212,6 +212,12 @@
    "ok": true,
    "count": 3,
    "error": ""
+  },
+  {
+   "source": "Merantix Capital (personio)",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://merantix-capital.jobs.personio.com/xml?language=en"
   },
   {
    "source": "terralayr (personio)",
@@ -333,7 +339,7 @@
    "location": "Berlin, BE, Germany",
    "url": "https://jobs.rl-institut.de/de?id=dfb110",
    "posted": "2026-12-17",
-   "description": "**Kurzbeschreibung**\n--------------------\n\nDas Team des Forschungsbereichs Transformation von Energiesystemen befasst sich mit verschiedenen Forschungsfragen zur Umsetzung der Energiewende. Diese umfassen Themen zum Ausbau der Erneuerbaren Energien und des Stromnetzes, der Kopplung der elektrischen Energieversorgung mit dem Wärmesektor, Erzeugungszeitreihen von Erneuerbare-Energie-Anlagen und das Einbinden und Vernetzen von Akteuren. Für unsere Analysen haben wir in Kooperation mit verschiedenen Partnern Simulationstools und Datenbanken entwickelt. Diese sind Open Source und werden kontinuierlich weiterentwickelt. Für verschiedene Aufgaben in laufenden Projekten und der Projektentwicklung benötigen wir Unterstützung. Dabei steht die Unterstützung der Bereichsleitung bei der Erstellung von neuen Projektanträgen zunächst im Fokus (Recherchen, Texte erstellen). Je nach Fähigkeiten (Umgang mit Datenbanken, Python-Programmieren) ist ein Übergang zu den inhaltlichen Projektteams möglich.\n\n**Deine Aufgaben**\n------------------\n\n* Unterstützung der Bereichsleitung\n* Literaturrecherchen zum Stand der Forschung und Technik\n* Recherche von Fördermöglichkeiten\n* Unterstützung beim Schreiben von Skizzen und Anträgen für Forschungsprojekte und Erstellen von Angeboten\n* Vorbereiten von Präsentationen\n* Unterstützung bei interner Teamorganisation\n* Recherche und Aufbereitung von Energiedaten ggf. mit Datenbanken\n\n**Dein Profil**\n---------------\n\n* Immatrikulation an einer (Fach-)Hochschule idealerweise studierst du eine relevante Fachrichtung wie (Regenerative) Energietechnik, (Geo-/Umwelt-) Informatik, Elektrotechnik oder Wirtschaftsingenieurwesen.\n* Sprachkenntnisse in Deutsch und Englisch auf mindestens B1-Level\n* Großes Interesse und Verständnis für die Themen der Energiewende\n* Erfahrung im Umgang mit den gängigen Office Programmen\n* Identifikation mit den Werten des RLI\n* Eine eigenständige, systematische und sorgfältige Arbeitsweise sowie die Fähigkeit zur Kommunikation und Dokumentation der Arbeitsergebnisse setzen wir voraus\n\n**Was wir bieten**\n------------------\n\n* Freundliches und offenes Arbeitsklima in einem jungen, interdisziplinären Team (am RLI arbeiten aktuell etwa 100 Personen, davon ca. 25 Studierende)\n* Eine transparente und partizipative Unternehmenskultur\n* Lage auf dem Wissenschaftscampus Adlershof mit ausgezeichneter ÖPNV Anbindung\n* Möglichkeit zum Mobilen Arbeiten / flexible Arbeitszeiten ohne Kernzeit und flexible Arbeitsorte innerhalb Deutschlands nach Absprache\n* Urlaubstage laut gesetzlichem Urlaubsanspruch\n* RLI Weihnachtsfeier / Jahresendfeier ein Highlight für alle Mitarbeitenden\n* Interne Weiterbildungsmöglichkeiten und fachliche Betreuung / Weiterentwicklung\n* Regelmäßige RLI Tage auf dem Tempelhofer Feld oder anderen Locations mit einem großen Angebot an Workshops\n* Teilnahme am Gesundheitsnetzwerk Adlershof kostenfreie Impulse im Rahmen eines betrieblichen Gesundheitsmanagements\n\n**Rahmenbedingungen**\n---------------------\n\n* Arbeitsbeginn zum 01.04.2027 oder nach Vereinbarung\n* Zunächst befristet auf 6 Monate\n* Nach Absprache zwischen 40 und 60 Stunden im Monat möglich\n* Vergütung mit einem Stundensatz von 15,90€ pro Stunde brutto\n\n  \n**Bist du interessiert an dieser Stelle? Dann lade deine vollständigen Bewerbungsunterlagen (Anschreiben, Lebenslauf, Zeugnisse, etc.) in einer PDF Datei über den Button Bewerben hoch. Wir freuen uns auf deine Bewerbung!**\n\n###### **Tätigkeitsbereich**\n\nForschung und Entwicklung\n\n###### **Karrierestufe**\n\nStudium/Praktikum/Ausbildung\n\n###### **Arbeitszeit**\n\nTeilzeit\n\n###### **Standorte**\n\nRudower Chaussee 12, 12489 Berlin, Deutschland\n  \nHybrides Arbeiten\n\n###### **Arbeitsverhältnis**\n\nWerkstudent\n\n### **Unser Institut**\n\nDas Reiner Lemoine Institut ist ein unabhängiges, gemeinnütziges Forschungsinstitut, das sich für eine Zukunft mit 100 % Erneuerbaren Energien einsetzt. Unsere drei Forschungsbereiche sind Transformation von Energiesystemen, Mobilität mit Erneuerbaren Ener",
+   "description": "",
    "job_type": "parttime",
    "sources": [
     "Indeed"
