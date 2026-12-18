@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:45:39+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1243,
+  "kept": 304,
+  "merged": 198,
+  "new": 16
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 21,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 268,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 111,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 335,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 119,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Finance & Tax in der Energiewirtschaft mit Schwerpunkt Technologie (m/w/d)",
+   "company": "Deloitte",
+   "location": "Berlin, BE, Germany",
+   "url": "https://job.deloitte.com/job-werkstudent-finance-tax-in-der-energiewirtschaft-mit-schwerpunkt-technologie-mwd-_50628?utm_source=indeed&utm_medium=organic&utm_campaign=9&utm_content=ad::1247162__k::9__p::category_d__b::9__j::50628__ex::0__pid::0",
+   "posted": "2026-12-17",
+   "description": "Deloitte bietet führende Prüfungs- und Beratungsleistungen in Audit & Assurance, Tax & Legal, Consulting und Advisory – für nahezu 90 % der Fortune Global 500® und zahlreiche private Unternehmen. Wir liefern innovative Denkansätze, lösen komplexe Herausforderungen und fördern nachhaltiges Wachstum. Mit rund 470.000 Mitarbeitenden weltweit eröffnen wir hervorragende Karrierechancen – getragen von einem starken „Wir“ und einer Vielfalt an Perspektiven und Fähigkeiten.\n\nDu möchtest Unternehmen, insbesondere aus der Energiewirtschaft, dabei unterstützen, Finance und Tax neu zu denken und Freiräume für echte Wertschöpfung zu schaffen? In unserem Team optimierst du Prozesse in Accounting, Controlling und Tax und arbeitest an der Schnittstelle von digitaler Transformation, Data Analytics, Prozessoptimierung und innovativen Technologien. Sichere unseren gemeinsamen Erfolg und mach mit uns den Unterschied: als **Werkstudent Finance & Tax in der Energiewirtschaft mit Schwerpunkt Technologie (m/w/d)**.\n\nStandorte: **Berlin****, Dresden****, Düsseldorf****, Frankfurt (Main)****, Hamburg****, Hannover****, Köln****, Leipzig****, Mannheim****, München****, Nürnberg** **und Stuttgart**.\n\n**Dein Impact:**\n----------------\n\nAls **Werkstudent Finance & Tax in der Energiewirtschaft mit Schwerpunkt Technologie (m/w/d)** unterstützt du dein Team bei Transformationsprojekten und wirkst an der Entwicklung innovativer Lösungen für unsere Kunden aus der Energiewirtschaft mit.\n\n* **Projektarbeit:** Du unterstützt bei nationalen und internationalen Projekten für Energieversorger und Netzbetreiber. Dabei arbeitest du an Analysen, Recherchen und der Erstellung von Entscheidungsgrundlagen für unsere Mandanten mit.\n* **Energiewirtschaft:** Du beschäftigst dich mit aktuellen Entwicklungen der Energiewende und erhältst Einblicke in die Herausforderungen und Chancen von Energieversorgern, Netzbetreibern und weiteren Marktakteuren.\n* **Digitalisierung:** Du unterstützt bei der Analyse und Digitalisierung von Geschäftsprozessen in der Energiewirtschaft. Dabei identifizierst du Optimierungs- und Automatisierungspotenziale und wirkst an der Entwicklung effizienter, digitaler Abläufe mit.\n* **Technologie:** Du erhältst Einblicke in moderne IT-Systeme und Technologien wie SAP S/4HANA und Data Analytics. Dabei unterstützt du bei der Analyse technischer Anforderungen, der Konzeption technologischer Lösungen und deren Umsetzung im Rahmen von Transformationsprojekten.\n\n**Dein Skillset:**\n------------------\n\n* **Student:in** Wirtschaftswissenschaften, Informatik, Ingenieurwesen oder eines vergleichbaren Studiengangs\n* **Interesse an Energiewirtschaft, Digitalisierung und innovativen Technologien**. Idealerweise erste Praxiserfahrung in den Bereichen Data Analytics, ERP-Systeme (z. B. SAP S/4HANA), digitale Transformation oder in der Energiewirtschaft durch Praktika\n* **Strukturierte, analytische und konzeptionelle Denkweise** sowie die Fähigkeit, komplexe Inhalte verständlich aufzubereiten und sicher mit MS Office zu arbeiten\n* **Deutsch und Englisch** verhandlungssicher in Wort und Schrift\n\n**Deine Chance:**\n-----------------\n\n* **Echte Verantwortung** für eigene Aufgabenpakete innerhalb unserer Projekte, die du selbständig bearbeitest\n* **Persönliche:r Mentor:in** in deinem Team, der/die dir mit Rat und Tat zur Seite steht und dich mit umfassendem Know-how unterstützt\n* **Ein chancenreiches und internationales Umfeld,** das dir einmalige Einblicke in die Arbeit des weltweit größten Prüfungs- und Beratungsunternehmens bietet\n* **Work-Life-Balance** in einem innovativen Unternehmensumfeld, das dir Gesundheitstage, Mitarbeiter:innen-Events und vieles mehr bietet\n* **Bereichsübergreifendes Networking** im Deloitte Student Network mit exklusiven Vorträgen und regelmäßigem Austausch beim Praktikant:innen-Stammtisch\n* **Vielfältige Gestaltungsspielräume und aktive Förderung einer inklusiven Unternehmenskultur** – u. a. durch unsere Diversity & Inclusion Mitarbeiter:innen-Netz",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, energiewirtschaft",
+    "energy business role: finance, financ, energiewirtschaft",
+    "AI/data: data analy, optimi, analytics",
+    "energy x AI crossover",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "b5074f2cb8e6291e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Studentische Mitarbeiterin (w/m/d) als Teamassistenz",
+   "company": "Reiner Lemoine Institut gGmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.rl-institut.de/de?id=dfb110",
+   "posted": "2026-12-17",
+   "description": "**Kurzbeschreibung**\n--------------------\n\nDas Team des Forschungsbereichs Transformation von Energiesystemen befasst sich mit verschiedenen Forschungsfragen zur Umsetzung der Energiewende. Diese umfassen Themen zum Ausbau der Erneuerbaren Energien und des Stromnetzes, der Kopplung der elektrischen Energieversorgung mit dem Wärmesektor, Erzeugungszeitreihen von Erneuerbare-Energie-Anlagen und das Einbinden und Vernetzen von Akteuren. Für unsere Analysen haben wir in Kooperation mit verschiedenen Partnern Simulationstools und Datenbanken entwickelt. Diese sind Open Source und werden kontinuierlich weiterentwickelt. Für verschiedene Aufgaben in laufenden Projekten und der Projektentwicklung benötigen wir Unterstützung. Dabei steht die Unterstützung der Bereichsleitung bei der Erstellung von neuen Projektanträgen zunächst im Fokus (Recherchen, Texte erstellen). Je nach Fähigkeiten (Umgang mit Datenbanken, Python-Programmieren) ist ein Übergang zu den inhaltlichen Projektteams möglich.\n\n**Deine Aufgaben**\n------------------\n\n* Unterstützung der Bereichsleitung\n* Literaturrecherchen zum Stand der Forschung und Technik\n* Recherche von Fördermöglichkeiten\n* Unterstützung beim Schreiben von Skizzen und Anträgen für Forschungsprojekte und Erstellen von Angeboten\n* Vorbereiten von Präsentationen\n* Unterstützung bei interner Teamorganisation\n* Recherche und Aufbereitung von Energiedaten ggf. mit Datenbanken\n\n**Dein Profil**\n---------------\n\n* Immatrikulation an einer (Fach-)Hochschule idealerweise studierst du eine relevante Fachrichtung wie (Regenerative) Energietechnik, (Geo-/Umwelt-) Informatik, Elektrotechnik oder Wirtschaftsingenieurwesen.\n* Sprachkenntnisse in Deutsch und Englisch auf mindestens B1-Level\n* Großes Interesse und Verständnis für die Themen der Energiewende\n* Erfahrung im Umgang mit den gängigen Office Programmen\n* Identifikation mit den Werten des RLI\n* Eine eigenständige, systematische und sorgfältige Arbeitsweise sowie die Fähigkeit zur Kommunikation und Dokumentation der Arbeitsergebnisse setzen wir voraus\n\n**Was wir bieten**\n------------------\n\n* Freundliches und offenes Arbeitsklima in einem jungen, interdisziplinären Team (am RLI arbeiten aktuell etwa 100 Personen, davon ca. 25 Studierende)\n* Eine transparente und partizipative Unternehmenskultur\n* Lage auf dem Wissenschaftscampus Adlershof mit ausgezeichneter ÖPNV Anbindung\n* Möglichkeit zum Mobilen Arbeiten / flexible Arbeitszeiten ohne Kernzeit und flexible Arbeitsorte innerhalb Deutschlands nach Absprache\n* Urlaubstage laut gesetzlichem Urlaubsanspruch\n* RLI Weihnachtsfeier / Jahresendfeier ein Highlight für alle Mitarbeitenden\n* Interne Weiterbildungsmöglichkeiten und fachliche Betreuung / Weiterentwicklung\n* Regelmäßige RLI Tage auf dem Tempelhofer Feld oder anderen Locations mit einem großen Angebot an Workshops\n* Teilnahme am Gesundheitsnetzwerk Adlershof kostenfreie Impulse im Rahmen eines betrieblichen Gesundheitsmanagements\n\n**Rahmenbedingungen**\n---------------------\n\n* Arbeitsbeginn zum 01.04.2027 oder nach Vereinbarung\n* Zunächst befristet auf 6 Monate\n* Nach Absprache zwischen 40 und 60 Stunden im Monat möglich\n* Vergütung mit einem Stundensatz von 15,90€ pro Stunde brutto\n\n  \n**Bist du interessiert an dieser Stelle? Dann lade deine vollständigen Bewerbungsunterlagen (Anschreiben, Lebenslauf, Zeugnisse, etc.) in einer PDF Datei über den Button Bewerben hoch. Wir freuen uns auf deine Bewerbung!**\n\n###### **Tätigkeitsbereich**\n\nForschung und Entwicklung\n\n###### **Karrierestufe**\n\nStudium/Praktikum/Ausbildung\n\n###### **Arbeitszeit**\n\nTeilzeit\n\n###### **Standorte**\n\nRudower Chaussee 12, 12489 Berlin, Deutschland\n  \nHybrides Arbeiten\n\n###### **Arbeitsverhältnis**\n\nWerkstudent\n\n### **Unser Institut**\n\nDas Reiner Lemoine Institut ist ein unabhängiges, gemeinnütziges Forschungsinstitut, das sich für eine Zukunft mit 100 % Erneuerbaren Energien einsetzt. Unsere drei Forschungsbereiche sind Transformation von Energiesystemen, Mobilität mit Erneuerbaren Ener",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, energie, renewable, erneuerbar",
+    "AI/data: generative, simulation, python",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "38a7c75a1f8d4f21"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in im Team Energy Projects",
+   "company": "greenventory",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502002335",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energy"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "4a862adef2c2432a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) Gremienarbeit Wasserstoff",
+   "company": "German Hydrogen Association",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501679239",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: wasserstoff"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "673d32c748bec798"
+  },
+  {
+   "source": "Indeed",
+   "title": "Studentische Mitarbeiterin (w/m/d) Energy Sharing für Bürgerenergiegemeinschaften",
+   "company": "Reiner Lemoine Institut gGmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.rl-institut.de/de?id=0327a2",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie",
+    "on your watchlist",
+    "skills asked: python"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "e03d81ac55c423fb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Praktikant  Corporate Real Estate, ESG (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320109306",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.2,
+   "raw_score": 0.9,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "d082c42f3c085e83"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Software Dev Engineer Intern",
+   "company": "Amazon Web Services (AWS)",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503751449",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "0dde963e689a7b6f"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) Konfigurationsmanagement Turbinenschaufeln für Gasturbinen",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Konfigurationsmanagement-Turbinenschaufeln-f-r-Gasturbinen/309568",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, nachhaltig, emission",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "2ebccda43a558387"
+  },
+  {
+   "source": "Indeed",
+   "title": "Talent Partner Internship (m/f/d)",
+   "company": "BUENA",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/buena/35420bca-6185-4ac1-8b73-a523c9d6173a?utm_source=xm0pnpl3eA",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "18c280b56502829e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Studentische Mitarbeiterin (w/m/d) im Bereich kommunale Wärmeplanung",
+   "company": "Reiner Lemoine Institut gGmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.rl-institut.de/de?id=3f1054",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, renewable, erneuerbar",
+    "AI/data: generative, python",
+    "on your watchlist",
+    "skills asked: python",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "9ae02c86ce8a4875"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Operations & Vertrieb bei NOVA Reach",
+   "company": "Nova Reach GmbH",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501666406",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb)"
+   ],
+   "key": "10bdc27ee566d2c9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Internship Accounts Payable with Spanish (m/f/d)",
+   "company": "BASF",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493801611",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "66d2ea55d497dc1b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Volontär/Praktikant (d/m/w) im Bereich Europäische Projekte",
+   "company": "Prognos AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502012446",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "d3b0dd5859114795"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum (m/w/d) HR Operations & Global Mobility",
+   "company": "Careloop",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/88b2bccf68896f27b0c6017155a8cbe01ec9bdfb85178b508595376bc3d12174?source=Indeed",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (hr)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "c70b8770a20583dd"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Tax & Legal mit Schwerpunkt organisationsbezogene Transformation (m/w/d)",
+   "company": "Deloitte",
+   "location": "Berlin, BE, Germany",
+   "url": "https://job.deloitte.com/job-werkstudent-tax-legal-mit-schwerpunkt-organisationsbezogene-transformation-mwd-_50629?utm_source=indeed&utm_medium=organic&utm_campaign=9&utm_content=ad::1247183__k::9__p::category_d__b::9__j::50629__ex::0__pid::0",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft, netzbetreib, nachhaltig",
+    "AI/data: ai, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (legal)",
+    "working student (part-time) role"
+   ],
+   "key": "1f4b08ef34096f90"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Beschäftigung mit 40 Monatsstunden",
+   "company": "Fakultät VI - Planen Bauen Umwelt, Institut für Bauingenieurwesen - FG Wasserwirtschaft und Hydrosystemmodellierung",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209493",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.2,
+   "tier": "other",
+   "reasons": [
+    "on your watchlist"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b0f1907729736a98"
+  }
+ ]
+}
