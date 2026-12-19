@@ -1,30 +1,30 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T07:58:38+01:00",
+ "generated_at": "2026-12-19T11:05:03+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1463,
-  "kept": 493,
-  "merged": 260,
+  "raw": 1448,
+  "kept": 472,
+  "merged": 248,
   "new": 57
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 32,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 38,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 21,
+   "count": 12,
    "error": ""
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 31,
+   "count": 21,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 0,
+   "count": 16,
    "error": ""
   },
   {
@@ -72,19 +72,19 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 14,
+   "count": 33,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 42,
+   "count": 33,
    "error": ""
   },
   {
@@ -186,7 +186,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 155,
+   "count": 153,
    "error": ""
   },
   {
