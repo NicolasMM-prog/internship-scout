@@ -71,10 +71,11 @@ def _ats(url: str) -> tuple[str, str] | None:
             return "live", "open on Greenhouse"
         return None
 
-    if host == "jobs.lever.co":
+    if host in ("jobs.lever.co", "jobs.eu.lever.co"):
         parts = [p for p in path.split("/") if p]
+        api = "api.eu.lever.co" if ".eu." in host else "api.lever.co"
         if len(parts) >= 2:
-            r = _fetch(f"https://api.lever.co/v0/postings/{parts[0]}/{parts[1]}")
+            r = _fetch(f"https://{api}/v0/postings/{parts[0]}/{parts[1]}")
             if r.status_code == 404:
                 return "dead", "Lever says the job no longer exists"
             if r.status_code == 200:
