@@ -57,11 +57,6 @@ career_pages:
     urls: ["https://career.50hertz.com/search", "https://career.50hertz.com/students"]
     link_pattern: 'offer-redirect|/offer/'
     location: "Berlin"
-  - name: "Merantix Capital"   # AI venture studio incl. AI energy ventures; its Personio XML feed is switched off
-    urls: ["https://merantix-capital.jobs.personio.com/"]
-    link_pattern: '/job/\d+'
-    location: "Berlin"
-    title_cut: '(Berlin|Munich|München|Hamburg|Remote)(Full-time|Part-time|,).*$'
   # Vattenfall: careers.vattenfall.com timed out from GitHub (Dec 2026). Covered by LinkedIn and the web search.
 
 arbeitsagentur:            # Bundesagentur für Arbeit Jobbörse (public, official, very complete for Germany)
@@ -94,7 +89,7 @@ companies:
   - {name: "1KOMMA5°", kind: personio, slug: "1komma5grad", tier: priority}
   - {name: "Montel", kind: teamtailor, url: "https://montel.teamtailor.com", tier: watch}
   - {name: "Scale Energy", kind: personio, slug: "scale-energy-gmbh", tier: watch}
-  - {name: "Merantix", kind: personio, slug: "merantix", tier: watch}
+  - {name: "Merantix", kind: personio, slug: "merantix", tier: watch}   # also lists Merantix Capital and its AI ventures
   - {name: "Amperecloud", kind: recruitee, slug: "amperecloud", tier: watch}
   - {name: "Enpal", kind: smartrecruiters, slug: "EnpalBV", tier: watch}
   - {name: "Node Energy", kind: personio, slug: "node-energy", tier: watch}   
