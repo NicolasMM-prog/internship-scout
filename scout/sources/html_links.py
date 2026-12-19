@@ -37,7 +37,7 @@ class _Links(HTMLParser):
 
 
 def parse(html_text: str, base_url: str, company: str, source: str, location: str = "",
-          link_pattern: str | None = None) -> list[Listing]:
+          link_pattern: str | None = None, title_cut: str | None = None) -> list[Listing]:
     p = _Links()
     p.feed(html_text)
     rx = re.compile(link_pattern) if link_pattern else None
@@ -51,6 +51,8 @@ def parse(html_text: str, base_url: str, company: str, source: str, location: st
         if url in seen:
             continue
         seen.add(url)
+        if title_cut:  # e.g. Personio boards glue "BerlinFull-timeIntern / Student" onto the title
+            text = re.sub(title_cut, "", text).strip()
         out.append(Listing(source=source, title=text, company=company, location=location, url=url))
     return out
 
@@ -60,7 +62,7 @@ def fetch(cfg: dict) -> list[Listing]:
     for url in cfg["urls"]:
         r = get(url)
         out += parse(r.text, url, cfg["name"], f"career page ({cfg['name']})", cfg.get("location", ""),
-                     cfg.get("link_pattern"))
+                     cfg.get("link_pattern"), cfg.get("title_cut"))
     if not out:
         # A page that loads but has no job links usually means it is built with JavaScript or changed layout.
         raise ValueError("page loaded but no job links found (JavaScript-only page or layout changed)")

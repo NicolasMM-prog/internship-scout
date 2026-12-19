@@ -6,7 +6,7 @@ import yaml
 
 from scout.models import Listing
 from scout.scoring import Scorer
-from scout.sources import arbeitsagentur, ats, jobspy_source, rss
+from scout.sources import arbeitsagentur, ats, html_links, jobspy_source, rss
 from scout.store import SeenStore, merge_duplicates
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -120,6 +120,13 @@ def test_html_links_parse_and_filter():
                                    "https://jobs.fraunhofer.de/job/Berlin-Werkstudent/456/"]
     s = Scorer(CFG)
     assert all(s.keep(l)[0] for l in ls)
+
+
+def test_html_links_title_cut():
+    html = '<a href="/job/2923829">Visiting Analyst (March 2027 and onwards)BerlinFull-timeIntern / Student</a>'
+    out = html_links.parse(html, "https://x.jobs.personio.com/", "Merantix Capital", "career page", "Berlin",
+                           r"/job/\d+", r"(Berlin|Munich|München|Hamburg|Remote)(Full-time|Part-time|,).*$")
+    assert out[0].title == "Visiting Analyst (March 2027 and onwards)"
 
 
 def test_add_web_search_results(tmp_path):
