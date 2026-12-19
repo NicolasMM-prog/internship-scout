@@ -16,5 +16,23 @@
   "company": "enervis energy advisors",
   "reason": "page returns 404",
   "checked": "2026-12-18"
+ },
+ "https://digitalchargingsolutions.career.softgarden.de/jobs/57871518/-AI-Transformation-Intern-f-d-m-": {
+  "title": "AI Transformation Intern (f/d/m)",
+  "company": "Digital Charging Solutions",
+  "reason": "page returns 404",
+  "checked": "2026-12-19"
+ },
+ "https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8003287002": {
+  "title": "AI & Automation Working Student (m/w/d)",
+  "company": "Project A",
+  "reason": "Greenhouse says the job no longer exists",
+  "checked": "2026-12-19"
+ },
+ "https://jobs.eu.lever.co/tomtom/dba729ad-020b-4fde-8529-06b1d1af1b6c": {
+  "title": "Data Analyst Internship - Berlin",
+  "company": "TomTom",
+  "reason": "Lever says the job no longer exists",
+  "checked": "2026-12-19"
  }
 }
