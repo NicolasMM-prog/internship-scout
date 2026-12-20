@@ -1,48 +1,48 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T07:46:19+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-20T08:06:47+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1300,
-  "kept": 346,
-  "merged": 224,
-  "new": 24
+  "raw": 1341,
+  "kept": 378,
+  "merged": 231,
+  "new": 29
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 1,
+   "count": 13,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 10,
+   "count": 17,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 3,
+   "count": 36,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 18,
    "error": ""
   },
   {
@@ -60,31 +60,31 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 31,
+   "count": 26,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 30,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 11,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 32,
+   "count": 41,
    "error": ""
   },
   {
@@ -190,6 +190,12 @@
    "error": ""
   },
   {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
    "count": 0,
@@ -227,6 +233,29 @@
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Digitalisierung & KI (m/w/d)",
+   "company": "MANSKE Rechtsanwälte Steuerberater",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502588666",
+   "posted": "2026-12-19",
+   "description": "**Gestalte mit uns den Rollout unserer KI-Projekte**\n\nKein Ticket-Abarbeiten, kein Rädchen im Getriebe: Bei uns hast du echten Gestaltungsspielraum. Du bringst deine Ideen ein, probierst aus, setzt um – und zwar direkt mit der Geschäftsleitung.\n\nWir sind eine Rechtsanwalts- und Steuerkanzlei in Berlin mit rund 40 Mitarbeitenden und einem klaren Fokus auf anspruchsvolle Steuerberatung. Unsere Mandanten erwarten Spitzenniveau, auch technisch. Genau da kommst du ins Spiel. Steuerrecht musst du nicht können. Du solltest aber Lust haben, zu verstehen, wie eine Kanzlei tickt. Den fachlichen Rahmen geben wir dir. Du bringst den Code, wir den Kontext: Zusammen machen wir aus einer guten Kanzlei eine noch bessere. Wir arbeiten schon heute intensiv mit KI und sind technisch auf der Höhe der Zeit. Mit dir bauen wir diesen Vorsprung weiter aus.\n\n**Was du bewegst**\n\n* Du bringst unsere KI-Anwendungen in die ganze Kanzlei: unterstützt Entwicklung, Rollout und Pflege unserer Use Cases\n* Du holst aus Microsoft 365 raus, was drinsteckt (SharePoint, Teams, Power Automate)\n* Du verbindest unsere Tools mit der DATEV-Welt, in der unsere Kernprozesse laufen. DATEV-Profis mit langjähriger Erfahrung sitzen im Haus und haben deinen Rücken.\n* Du bist für die Kolleginnen und Kollegen erste Anlaufstelle, wenn Neues an den Start geht\n\n**Was du mitbringst**\n\n* Du studierst (Wirtschafts-)Informatik oder ein vergleichbares Fach\n* Du hast sehr gute IT-Skills und echte Begeisterung für KI und Automatisierung\n* Du gehst offen auf Menschen zu und erklärst Technik so, dass sie ankommt\n* Du packst selbst an und bringst Dinge ins Ziel\n\n**Was du bekommst**\n\n* Impact statt Nebenrolle\n* Direkter Draht zur Geschäftsleitung, kurze Wege, schnelle Entscheidungen\n* 20 Std./Woche, flexibel neben dem Studium, in Berlin\n* Eine Perspektive, die über das Studium hinausgeht\n\nKlingt nach dir?\n\nStart: frühestmöglich. Bewirb dich direkt hier. Ein kurzer Lebenslauf und ein paar Sätze dazu, was dich an der Rolle reizt, reichen völlig. Alles Weitere, auch die Vergütung, besprechen wir persönlich.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "072e2b2543277ced"
+  },
   {
    "source": "Linkedin",
    "title": "Growth Associate (Intern)",
@@ -336,6 +365,29 @@
   },
   {
    "source": "Linkedin",
+   "title": "Working Student Purchasing Germany",
+   "company": "Prysmian",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4479084172",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, sustainab, nachhaltig"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "1f45aeee61a4dfec"
+  },
+  {
+   "source": "Linkedin",
    "title": "Founders Associate (Intern)",
    "company": "Melotech",
    "location": "Berlin, Berlin, Germany",
@@ -371,6 +423,72 @@
    "reasons": [],
    "flags": [],
    "key": "367193980723202e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Projektmanagement (m/w/d)",
+   "company": "Dassbach Küchen Werksverkauf",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4501671753",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0218cf048f9d7a27"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Vergütung / Steuerberatung (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320229216",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.1,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (steuer)",
+    "working student (part-time) role"
+   ],
+   "key": "ae6ae2ed3ba264d9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in / studentische Aushilfe (m/w/d) im Labor – Zentrale Probeneinwaage",
+   "company": "Eurofins",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503474460",
+   "posted": "2026-12-17",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d485a3ad7aa5a59a"
   },
   {
    "source": "Linkedin",
