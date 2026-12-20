@@ -1,0 +1,756 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:46:19+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1300,
+  "kept": 346,
+  "merged": 224,
+  "new": 24
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 32,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 275,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 108,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 338,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 122,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Growth Associate (Intern)",
+   "company": "Melotech",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4480492830",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, python",
+    "skills asked: python, sql"
+   ],
+   "flags": [],
+   "key": "6c9e74a9221d94a0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Business Analytics",
+   "company": "Thales",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4471877758",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "f9b77566e4d6a9d6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Praktikant Real Estate, Transaction Advisory (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320259114",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.4,
+   "raw_score": 1.9,
+   "tier": "other",
+   "reasons": [
+    "reputable employer",
+    "start date matches spring 2027"
+   ],
+   "flags": [],
+   "key": "25714d4bf5982326"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Entrepreneur in Residence (Intern)",
+   "company": "Melotech",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4480715032",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "61e74bfd609bf8e5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Verrechnungspreise / Transfer Pricing (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320299145",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "3dce5a4034359e09"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate (Intern)",
+   "company": "Melotech",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4480702542",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "a25a74a6f04a25e3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder‘s Associate Intern (m/w/d) | Praktikum",
+   "company": "PALU",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504109163",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "367193980723202e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Regionalexploration (m/w/d)",
+   "company": "ENGIE Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4453094630",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "510baddb02e85600"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Online Marketing",
+   "company": "Lebepur GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502579874",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "46d27e67ef8dd2ef"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Steuerberatung / TAX (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320279043",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (tax, steuer)"
+   ],
+   "key": "88bb1be5981f1a81"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student – Research for Content (m/f/d)",
+   "company": "Hypofriend",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502806045",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: research"
+   ],
+   "flags": [
+    "off-target function (content)",
+    "working student (part-time) role"
+   ],
+   "key": "5fdb12cfc1d28666"
+  },
+  {
+   "source": "Linkedin",
+   "title": "FY27 Intern - Product Security - 6 months, Germany",
+   "company": "Qualcomm",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502950808",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "2ecde2933e77c465"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent - Saisonal (alle Geschlechter)",
+   "company": "Studydrive",
+   "location": "Zehdenick, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503331117",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "1dc8b37a093f5cb6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Legal Operations (m/w/d)",
+   "company": "KWS Group",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495817896",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (legal)",
+    "working student (part-time) role"
+   ],
+   "key": "07833838af46deb1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) HR Excellence & Projects",
+   "company": "Omterra",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502929400",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (hr)",
+    "working student (part-time) role"
+   ],
+   "key": "992adf762c2e819c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) Interne Kommunikation & Wirtschaftspsychologie",
+   "company": "Omterra",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502926602",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (kommunikation)"
+   ],
+   "key": "2a0ee4df229cba05"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Customer Success (m/w/d)",
+   "company": "EGYM Wellpass DE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504102990",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (customer)",
+    "working student (part-time) role"
+   ],
+   "key": "2cce99db3ced3195"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Steuerberatung / TAX (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320199235",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (tax, steuer)",
+    "working student (part-time) role"
+   ],
+   "key": "c962e987db757c0b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Sales & Customer Success – ucm Direct (m/w/d)",
+   "company": "ucm",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502532608",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki, simulation"
+   ],
+   "flags": [
+    "off-target function (sales, customer)",
+    "working student (part-time) role"
+   ],
+   "key": "b15a0931106e7ce2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Marketing & Content (m/w/d)",
+   "company": "BUG Verkehrsbau SE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502529331",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, content)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "35e9d936042c2aba"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Produktinnovation & Digitale Services",
+   "company": "Toll Collect GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502097708",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "7ceabce9fda6d309"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Qualitätsmanagement (w/m/d)",
+   "company": "HiSolutions AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504117704",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "73ac34ac2b6bdaa4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Marketing (m/w/d) – Generalist für Kampagnen und Content",
+   "company": "SALUFAST",
+   "location": "Friedrichshain-Kreuzberg, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502546484",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, content)",
+    "working student (part-time) role"
+   ],
+   "key": "42ddd89f3ead2fbd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Recht",
+   "company": "Toll Collect GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502530358",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "3854186bcd8150d0"
+  }
+ ]
+}

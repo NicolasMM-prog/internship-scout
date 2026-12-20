@@ -1,11 +1,11 @@
 {
- "date": "2026-12-19",
- "briefing": "briefings/2026-12-19.md",
- "run": "data/runs/2026-12-19.json",
+ "date": "2026-12-20",
+ "briefing": "briefings/2026-12-20.md",
+ "run": "data/runs/2026-12-20.json",
  "counts": {
-  "raw": 1448,
-  "kept": 472,
-  "merged": 248,
-  "new": 57
+  "raw": 1300,
+  "kept": 346,
+  "merged": 224,
+  "new": 24
  }
 }
