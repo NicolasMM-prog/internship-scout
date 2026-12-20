@@ -3,9 +3,9 @@
  "briefing": "briefings/2026-12-20.md",
  "run": "data/runs/2026-12-20.json",
  "counts": {
-  "raw": 1341,
-  "kept": 378,
-  "merged": 231,
-  "new": 29
+  "raw": 1371,
+  "kept": 411,
+  "merged": 232,
+  "new": 33
  }
 }
