@@ -1,25 +1,24 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T07:45:42+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-21T08:55:03+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1239,
-  "kept": 287,
-  "merged": 184,
-  "new": 10,
-  "web_search_added": 1
+  "raw": 1328,
+  "kept": 364,
+  "merged": 227,
+  "new": 15
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 12,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 9,
+   "count": 21,
    "error": ""
   },
   {
@@ -31,7 +30,7 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 11,
+   "count": 23,
    "error": ""
   },
   {
@@ -43,55 +42,55 @@
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 7,
+   "count": 14,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 30,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 0,
+   "count": 32,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 41,
+   "count": 39,
    "error": ""
   },
   {
@@ -187,7 +186,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 153,
+   "count": 152,
    "error": ""
   },
   {
@@ -231,15 +230,34 @@
    "ok": true,
    "count": 122,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 1,
-   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Finance (m/w/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4427006422",
+   "posted": "2026-12-20",
+   "description": "**Über uns**\n\nBei\n**VREY**\nbauen wir das\n**EnergyOS für Mehrfamilienhäuser**\n.\n\nIn Deutschland stehen über\n**3,3 Millionen Mehrparteienhäuser**\n– und sie sind das schwarze Loch der Energiewende. <1% Solardurchdringung. <2% Smart Metering. Kaum Flexibilität oder intelligentes Energiemanagement.\n\nGleichzeitig zwingt die Regulierung Eigentümer zu massiven Investitionen: Solar wird zur Pflicht, Smart Meter müssen in den nächsten 5 Jahren flächendeckend ausgerollt werden, Heizung und Mobilität elektrifizieren sich. Das Mehrfamilienhaus wird vom Betongold zum aktiven Teil der dezentralen Energieinfrastruktur.\n\nWas fehlt, ist ein integriertes System, das diesen Wandel wirtschaftlich und operativ beherrschbar macht.\n\n**VREY kombiniert zertifizierten Messstellenbetrieb mit eigener Software**\nund ermöglicht Eigentümern erstmals, ihren selbst erzeugten Solarstrom direkt an ihre Mieter zu verkaufen – einfach und ohne selbst zum Energieversorger zu werden (§42b EnWG).\n\nDamit wird regulatorischer Zwang zu einer profitablen und planbaren Chance:\n\n* **Zweistellige Renditen und Wertsteigerung für Eigentümer,**\n* **~20 % Stromkostenersparnis für Mieter,**\n  und\n* **digitale Infrastruktur für Speicher, Wärmepumpen und Flexibilität.**\n\nBereits heute betreuen wir eine dreistellige Anzahl an Projekten - darunter die größten Bestandshalter und Wohnungsbaugenossenschaften - in allen 16 Bundesländern. Damit gehören wir nach kürzester Zeit zu den führenden Anbietern im Markt.\n\nIm Zuge unserer Seed-Finanzierung haben wir\n**3,3 Mio. € von führenden Impact- und Energy-VCs**\n(u. a. Rubio Impact Ventures, HTGF, Kopa Ventures) eingesammelt. Mit dem frischen Kapital gehen wir in die nächste Wachstumsphase und bauen unser Team gezielt aus.\n\nWir stehen am Anfang eines strukturellen Marktumbruchs. Wer heute die Energieinfrastruktur im Mehrfamilienhaus definiert, prägt sie für Jahrzehnte. Werde Teil von VREY und baue mit uns das führende EnergyOS.\n\n**Dein Profil**\n\n* Du hast bereits erste Erfahrungen im\n  **Consulting (Tier 1/Tier 2)**\n  ,\n  **High-Growth Start-ups,**\n  oder im\n  **VC/PE**\n  gesammelt\n* Du hast ein abgeschlossenes Studium oder eine vergleichbare Qualifikation in einem relevanten Bereich wie z.B. Wirtschaftsingenieurswesen, Energiewirtschaft oder Betriebswirtschaft\n* Du hast bereits Erfahrung in der Energie- oder Immobilienbranche, oder bringst ein ausgeprägtes Interesse an Start-ups, Energie oder Immobilien mit\n* Du denkst unternehmerisch, triffst eigenständig fundierte Entscheidungen und setzt klare Prioritäten mit Blick auf Impact, Skalierbarkeit und langfristigen Unternehmenserfolg\n* Du suchst bewusst keinen 9-to-5-Job, sondern willst in einem schnelllebigen, gründer-nahen Umfeld Verantwortung übernehmen, Strukturen aufbauen und das Wachstum aktiv mitgestalten\n* Du strebst danach, die beste Version deiner selbst zu werden und suchst Umgebungen, in denen du dein volles Potenzial entfalten kannst\n* Du bist in\n  **Berlin**\n  (oder bereit umzuziehen) - unser Büro ist unser Homebase\n* Du sprichst\n  **Deutsch und Englisch fließend**\n\n**Deine Aufgaben**\n\n**Mission der Rolle**\n\nDu arbeitest als verlängerter operativer Arm und Stabstelle der beiden Gründer. Du stellst sicher, dass Finanzaufgaben klar definiert und operativ sauber umgesetzt werden.\n\nDein Ziel: Strategische Finanz-Projekte mit Fokus, Geschwindigkeit und Struktur in enger Abstimmung mit den Gründern in ein schnell wachsendes Unternehmen operativ zu verantworten.\n\n**1. Hands-on Finance Execution [70%]**\n\n* Du automatisierst unser Cashflow-Management, Belegmanagement und Investoren-Reporting\n* Du identifizierst Engpässe frühzeitig und löst kritische Themen mit hoher Eigenverantwortung\n* Du hilfst beim Aufbau skalierbarer Strukturen, Entscheidungsprozesse und Reporting-Systeme\n\n**2. Steuerung unternehmenskritischer Finance-Initiativen [20%]**\n\n* Du übernimmst Ownership für bereichsübergreifende Schlüsselprojekte (z. B. Finance-Themen, neue Geschäftsmodelle, Finanzierungsmodelle, Fundraising-",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, energie, energiewirtschaft, strom",
+    "energy business role: finance, financ",
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b1ab162f9f0672e5"
+  },
   {
    "source": "Web search",
    "title": "Working Student Market Communication & Balancing Group Management (m/f/d)",
@@ -310,6 +328,94 @@
    ],
    "flags": [],
    "key": "452b73dad53b04e7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Entrepreneur in Residence Intern (m/w/d) | Praktikum",
+   "company": "PALU",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503998547",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b2164d75be774f9b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Sales Operations & Business Analytics (all genders)",
+   "company": "Aroundhome",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502861411",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics"
+   ],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "c7e166415fd5a127"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Einkauf – Humanoide Robotik",
+   "company": "RoboService",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502839132",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (einkauf)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "7163eaa89637d2a0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Plant Engineering (m/w/d)",
+   "company": "A. Menarini Research & Business Service",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4480626348",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "82a1ed0ca7cb87f6"
   },
   {
    "source": "Linkedin",
