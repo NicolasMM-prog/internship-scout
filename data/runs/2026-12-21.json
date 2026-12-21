@@ -1,0 +1,439 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:45:42+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1239,
+  "kept": 287,
+  "merged": 184,
+  "new": 9
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 276,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 108,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 338,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 122,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Intern",
+   "company": "Parloa",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4488421055",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.1,
+   "raw_score": 1.7,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, agentic",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "ccf1f5ca3f458864"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum bei der Volkswagen Automobile Berlin GmbH",
+   "company": "Volkswagen Automobile Berlin GmbH",
+   "location": "Potsdam, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4441067831",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "452b73dad53b04e7"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Student Assistant – Robotic Hardware & Software (m/f/d)",
+   "company": "WhyBrilliant",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502834714",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (hardware)",
+    "working student (part-time) role"
+   ],
+   "key": "b716231f0fc210cf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum bei der VGRB GmbH",
+   "company": "VGRD",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4441073614",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "785f47a236d2f3da"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee im Vertrieb für Finanzberatung (m/w/d)",
+   "company": "tecis Finanzdienstleistungen AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502814825",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (vertrieb)"
+   ],
+   "key": "767c871a926425e9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (d/f/m) - Compliance & Legal Support",
+   "company": "mobile.de",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487730843",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (legal)",
+    "working student (part-time) role"
+   ],
+   "key": "9df7a379ba0fd50b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in im Service Außendienst Medizintechnik im Raum Jena, Dresden, Chemnitz, Erfurt, Leipzig, Magdeburg, Berlin  (m/w/d)",
+   "company": "Roche",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495883987",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, flexibilit",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (außendienst)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "a34512e22e7228ff"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum Booking- und Produktionsassistenz ab September / Oktober 2026",
+   "company": "handshake booking",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502592622",
+   "posted": "2026-12-19",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.5,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (assistenz)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "888d2a9912b335a3"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Student assistant (80 hours per month)",
+   "company": "Faculty IV - Electrical Engineering and Computer Science, Institut für Telekommunikationssysteme - Service-centric Networking",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209481",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ai agent"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a4181fc034c21123"
+  }
+ ]
+}
