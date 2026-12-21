@@ -1,54 +1,54 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T08:55:03+01:00",
+ "generated_at": "2026-12-21T12:52:53+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1328,
-  "kept": 364,
-  "merged": 227,
-  "new": 15
+  "raw": 1410,
+  "kept": 448,
+  "merged": 251,
+  "new": 46
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 21,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 23,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -66,13 +66,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 1,
+   "count": 31,
    "error": ""
   },
   {
@@ -84,13 +84,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 32,
+   "count": 34,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 39,
+   "count": 36,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 276,
+   "count": 281,
    "error": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 108,
+   "count": 111,
    "error": ""
   },
   {
@@ -132,13 +132,13 @@
   {
    "source": "Tibber (teamtailor)",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 338,
+   "count": 334,
    "error": ""
   },
   {
@@ -228,11 +228,83 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 122,
+   "count": 118,
    "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "PhD Internship (f/m/d) - AI Research – Tabular Foundation Models and Neuro-Symbolic AI",
+   "company": "SAP",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502880334",
+   "posted": "2026-12-21",
+   "description": "**Job Description**\n**What you’ll bring**\nYou're ready to deliver in a defined-term role at SAP. You bring curiosity, resilience, and the ability to adapt in a changing environment. You're a strong communicator who solves problems creatively and collaborates well. You have foundational knowledge in business and AI, take initiative, and get things done. You bring emotional intelligence and cultural awareness to every team interaction.\n  \n  \n\n* You are a PhD student at least in your second year or PostDocs, specializing the research area of Foundation Models on Structured Data, Neuro-Symbolic AI, Knowledge Graphs and GenAI Experience in deep learning, transformer architectures, and self-supervised learning.\n* A strong publication record in recognized ML/NLP conferences or journals such as ICLR, ICML, NeurIPS, ISWC, ESWC, KDD\n* Proficient in PyTorch and Python with a good understanding of statistical analysis and shell programming\n* Must be fluent in English.\n\nThe duration of the internship is at least 4 months but ideally 6 months and should take place in 2027\n  \n  \n**What You’ll Build**\nYou'll own a clear scope of work from start to finish. You'll collaborate with experienced SAP professionals and leave a visible mark on the outcomes. The role offers real responsibility — not just support.\n  \n  \n\n* As a PhD Intern you will work with a team of experienced researchers and applied scientists taking on challenges informed by scaling AI methods across and beyond the broad portfolio of SAP’s business software. You will have the chance to work with some of the richest data sets available in the world addressing problems that have impact on our customers.\n* Perform state of the art research on Foundation Models on Structured Data and Semantically Linked Tables, Neuro-Symbolic AI, Knowledge Graphs and GenAI or closely related topics.\n* Publish research results and contribute to research that can be applied to SAP product development.\n* Collaborate with academic researchers and cross-functional partners including communicating research plans, progress, and results.\n\n**Where you belong / Wo du hingehörst**\nYou'll join a team where experience matters and expertise has room to grow. SAP operates at a genuine global scale - across 180+ countries and every major industry. The culture is inclusive, intellectually serious, and built for people who want to keep developing.\n  \n  \nSAP's AI organization is dedicated to seamlessly infusing AI into all enterprise applications, enabling customers, partners, and developers to enhance business processes and generate remarkable business value. Leveraging the cutting-edge developments in AI research along with SAP’s unparalleled enterprise data assets offers a distinctive opportunity to explore an uncharted domain within AI research. As a vital part of this organization, our team is dedicated to pioneering transformative advancements in high-value domains, including Foundation Models for structured data and the development of comprehensive grounding for widespread SAP applications through Knowledge Graphs.\n  \n  \nAdditional Information\n  \n  \nPlease apply initially with your resume in table form. In a later stage we will ask you to upload also school leaving certificates, certificate of enrollment, current university transcript of records, copies of any academic degrees already earned, and if available, references from former employers (including internships).\n  \n  \nThis is a SAP global, strategic, paid, limited placement that provides candidates with opportunities to find purpose in their careers.\n  \n  \n*#SAPNextGen #SAPBusinessAICareers*\n**About SAP**\nWith a global network of customers, partners, employees, and thought leaders, SAP helps the world run better and improves people’s lives.\n  \n  \nAs a leader in enterprise applications and business AI, SAP stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical opera",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "reputable employer",
+    "skills asked: python, pytorch"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "aimed at PhD students: apply anyway, but expect that bar"
+   ],
+   "key": "086b786eee41c7b0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate - Finance & Strategic Projects (m/w/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4427001508",
+   "posted": "2026-12-21",
+   "description": "**Über uns**\n\nBei\n**VREY**\nbauen wir das\n**EnergyOS für Mehrfamilienhäuser**\n.\n\nIn Deutschland stehen über\n**3,3 Millionen Mehrparteienhäuser**\n– und sie sind das schwarze Loch der Energiewende. <1% Solardurchdringung. <2% Smart Metering. Kaum Flexibilität oder intelligentes Energiemanagement.\n\nGleichzeitig zwingt die Regulierung Eigentümer zu massiven Investitionen: Solar wird zur Pflicht, Smart Meter müssen in den nächsten 5 Jahren flächendeckend ausgerollt werden, Heizung und Mobilität elektrifizieren sich. Das Mehrfamilienhaus wird vom Betongold zum aktiven Teil der dezentralen Energieinfrastruktur.\n\nWas fehlt, ist ein integriertes System, das diesen Wandel wirtschaftlich und operativ beherrschbar macht.\n\n**VREY kombiniert zertifizierten Messstellenbetrieb mit eigener Software**\nund ermöglicht Eigentümern erstmals, ihren selbst erzeugten Solarstrom direkt an ihre Mieter zu verkaufen – einfach und ohne selbst zum Energieversorger zu werden (§42b EnWG).\n\nDamit wird regulatorischer Zwang zu einer profitablen und planbaren Chance:\n\n* **Zweistellige Renditen und Wertsteigerung für Eigentümer,**\n* **~20 % Stromkostenersparnis für Mieter,**\n  und\n* **digitale Infrastruktur für Speicher, Wärmepumpen und Flexibilität.**\n\nBereits heute betreuen wir eine dreistellige Anzahl an Projekten - darunter die größten Bestandshalter und Wohnungsbaugenossenschaften - in allen 16 Bundesländern. Damit gehören wir nach kürzester Zeit zu den führenden Anbietern im Markt.\n\nIm Zuge unserer Seed-Finanzierung haben wir\n**3,3 Mio. € von führenden Impact- und Energy-VCs**\n(u. a. Rubio Impact Ventures, HTGF, Kopa Ventures) eingesammelt. Mit dem frischen Kapital gehen wir in die nächste Wachstumsphase und bauen unser Team gezielt aus.\n\nWir stehen am Anfang eines strukturellen Marktumbruchs. Wer heute die Energieinfrastruktur im Mehrfamilienhaus definiert, prägt sie für Jahrzehnte. Werde Teil von VREY und baue mit uns das führende EnergyOS.\n\n**Dein Profil**\n\n* Du hast bereits erste Erfahrungen im\n  **Consulting (Tier 1/Tier 2)**\n  ,\n  **High-Growth Start-ups**\n  (idealerweise\n  **Operations oder Prozessoptimierung**\n  )\n  **,**\n  oder im\n  **Projektmanagement**\n  in Form von Praktika gesammelt\n* Du studierst aktuell im Bachelor oder Master in einem relevanten Bereich wie z.B. Wirtschaftsingenieurswesen, Energiewiertschaft oder Betriebswirtschaft oder befindest dich in deinem Gap-Year\n* Du denkst unternehmerisch, triffst eigenständig fundierte Entscheidungen und setzt klare Prioritäten mit Blick auf Impact, Skalierbarkeit und langfristigen Unternehmenserfolg\n* Du bringst ein ausgeprägtes Interesse an Start-ups, Energie oder Immobilien mit\n* Du suchst bewusst keinen 9-to-5-Job, sondern willst in einem schnelllebigen, gründer-nahen Umfeld Verantwortung übernehmen, Strukturen aufbauen und das Wachstum aktiv mitgestalten\n* Du strebst danach, die beste Version deiner selbst zu werden und suchst Umgebungen, in denen du dein volles Potenzial entfalten kannst\n* Du bist in\n  **Berlin**\n  (oder bereit umzuziehen) - unser Büro ist unser Homebase\n* Du sprichst\n  **Deutsch und Englisch fließend**\n\n**Deine Aufgaben**\n\n**Mission der Rolle**\n\nDu unterstützt unseren COO Cedric bei Finance-Themen, administrativen & strategischen Aufgaben sowie bei der Weiterentwicklung von Prozessen seines Energy Operations Team.\n\nDein Ziel: Strategische und administrative High-Prio Projekte strukturiert voranbringen, interne Prozesse skalierbarer machen und Cedric datenbasierte Entscheidungen ermöglichen. Dabei wirst du ein tiefes Verständnis für Finance, Operations und Start-Up-Strategie entwickeln.\n\n**1. Unterstützung bei Finanz-, Admin- und Strategiethemen**\n\n* Du arbeitest eng mit Cedric und dem Energy Operations Team zusammen und hilfst, reibungslose Projektabläufe sicherzustellen\n* Du übernimmst eigenständig (Finance-)Teilprojekte und sorgst für eine strukturierte Dokumentation und Umsetzung\n* Du hilfst dabei, Entscheidungsprozesse zu strukturieren und operativ sauber aufzusetzen\n\n**2",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "energy business role: finance, financ",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "5599d2049e1c3a92"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee KI Governance",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502871594",
+   "posted": "2026-12-21",
+   "description": "Trainee KI Governance (m/w/d)\n  \n  \nStandort Berlin\n  \n  \nab sofort\n  \n  \nunbefristet\n  \n  \nVollzeit\n  \n  \nDu möchtest nach dem Studium richtig durchstarten und suchst einen Berufseinstieg, der dir von Anfang an eine feste Zielposition, Entwicklungsmöglichkeiten und echte Verantwortung bietet? Dann ist unser 15-monatiges Traineeprogramm (Link auf Unterseite) genau das Richtige für dich! Bei uns lernst du neben deiner Zielposition bis zu 4 weitere Bereiche kennen, arbeitest an spannenden Aufgaben mit und baust dein Know-how so nach und nach auf. Gemeinsam fördern wir dein Potenzial und unterstützen dich bei deinem Weg in die DKB-Welt.\n  \n  \nGestalte mit uns den verantwortungsvollen Einsatz Künstlicher Intelligenz!\n  \n  \nKünstliche Intelligenz verändert die Finanzwelt. Bei der DKB Service GmbH gestalten wir die Rahmenbedingungen für den sicheren und verantwortungsvollen Einsatz von KI aktiv mit. Unser Ziel ist es, Innovation zu ermöglichen, Risiken angemessen zu steuern und regulatorische Anforderungen pragmatisch in die Praxis zu übersetzen.\n  \n  \n**Dein Beitrag auf dem Weg zur Tech-Dienstleisterin**\nDu willst verstehen, wie Künstliche Intelligenz die Finanzwelt verändert – und aktiv mitgestalten, wie KI sicher, verantwortungsvoll und gleichzeitig innovationsfördernd eingesetzt werden kann? Dann bist du bei uns genau richtig.\n  \n  \nBei uns arbeitest du an der Schnittstelle von Technologie, Regulatorik und Risikomanagement. Du begleitest konkrete KI-Anwendungsfälle, entwickelst pragmatische Governance-Lösungen mit und gestaltest die Rahmenbedingungen für die KI-Transformation des DKB-Konzerns aktiv mit.\n  \n  \nDich erwarten vielseitige Aufgaben rund um den verantwortungsvollen Einsatz von KI:\n  \n  \n\n* Du unterstützt bei der Begleitung von KI-Anwendungsfällen, von der ersten Einordnung über die Risikobewertung bis zur Freigabe und Produktivsetzung.\n* Du wirkst bei der Klassifizierung und Bewertung von KI-Anwendungsfällen mit, insbesondere im Hinblick auf den die europäische KI-Verordnung (EU AI Act) und weitere regulatorische Anforderungen.\n* Du unterstützt beim Aufbau, bei der Qualitätssicherung und bei der kontinuierlichen Pflege unseres KI-Anwendungsinventars.\n* Du unterstützt Fachbereiche bei Fragen rund um den Einsatz von KI und hilfst dabei, KI-Governance-Anforderungen verständlich und praxisnah umzusetzen.\n* Du wirkst an Zukunftsthemen wie KI-Risikomanagement, KI-Managementsystemen nach ISO/IEC 42001, KI-Agenten und resilienter KI mit.\n* Du bringst eigene Ideen ein und wirkst an der Weiterentwicklung unserer KI-Governance-Strukturen und -Prozesse mit.\n\n**Das bringst du mit**\n\n* Du hast ein Studium abgeschlossen, beispielsweise in den Bereichen Informatik, Wirtschaftswissenschaften, Rechtswissenschaften oder Philosophie. Alternativ bringst du einen anderen Studienabschluss und erste relevante Erfahrungen mit.\n* Erste relevante Praxiserfahrungen, beispielsweise durch Werkstudententätigkeiten oder Praktika, idealerweise im Umfeld von KI, Risikomanagement, Governance, Compliance oder Regulatorik\n* Du interessierst dich für KI-Technologien und die damit verbundenen regulatorischen, gesellschaftlichen und technologischen Fragestellungen.\n* Du verfügst über ausgeprägte analytische und konzeptionelle Fähigkeiten und arbeitest dich gerne in komplexe Sachverhalte ein.\n* Du arbeitest strukturiert und lösungsorientiert, übernimmst gerne Verantwortung und hast Freude daran, neue Themen mitzugestalten und unterschiedliche Perspektiven einzunehmen.\n* Du kommunizierst klar, arbeitest gerne mit unterschiedlichen Fachbereichen zusammen und bringst eigene Ideen ein.\n* Du verfügst über sehr gute Deutschkenntnisse (mind. C2) und gute Englischkenntnisse.\n\n**Was diese Stelle besonders**\nDu arbeitest an einem Zukunftsthema, dessen regulatorische und technologische Rahmenbedingungen sich dynamisch weiterentwickeln. Dabei geht es nicht darum, Innovation durch Regeln einzuschränken, sondern sie durch verantwortungsvolle und praxisnahe Governance zu e",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "c76ede5cf4bb5171"
+  },
   {
    "source": "Linkedin",
    "title": "Werkstudent:in Finance (m/w/d)",
@@ -288,6 +360,101 @@
   },
   {
    "source": "Linkedin",
+   "title": "Trainee Immobilienbewertung - Fachliche Steuerung, Prozessgestaltung & KI",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502883039",
+   "posted": "2026-12-21",
+   "description": "Trainee Immobilienbewertung - Fachliche Steuerung, Prozessgestaltung & KI (m/w/d)\n  \n  \nDKB AG\n  \n  \nStandort: Berlin\n  \n  \nunbefristet\n  \n  \nTeil- & Vollzeit möglich\n  \n  \nab sofort\n  \n  \nDu möchtest nach dem Studium richtig durchstarten und suchst einen Berufseinstieg, der dir von Anfang an eine feste Zielposition, Entwicklungsmöglichkeiten und echte Verantwortung bietet? Dann ist unser 15-monatiges Traineeprogramm (Link auf Unterseite) genau das Richtige für dich! Bei uns lernst du neben deiner Zielposition bis zu 4 weitere Bereiche kennen, arbeitest an spannenden Aufgaben mit und baust dein Know-how so nach und nach auf. Gemeinsam fördern wir dein Potenzial und unterstützen dich bei deinem Weg in die DKB-Welt.\n  \n  \nDie DKB begleitet Immobilienfinanzierungen und sorgt dafür, dass Immobilien als Kreditsicherheiten zuverlässig bewertet werden. Im Bereich Business Solutions arbeiten wir an der Schnittstelle von Immobilienbewertung, Kreditprozessen und digitalen Lösungen. Wir steuern Bewertungsaufträge und gestalten Abläufe so, dass fachliche Anforderungen, verlässliche Zusammenarbeit und neue technologische Möglichkeiten zusammenkommen.\n  \n  \n**Deine Aufgaben**\nDu willst verstehen, wie Immobilienbewertungen und Kreditprozesse in einer Bank zusammenhängen - und wie man Bewertungsaufträge fachlich fundiert steuert, Abläufe neu gestaltet und KI sinnvoll einsetzt? Dann bist du bei uns genau richtig.\n  \n  \nBei Uns Verbindest Du Dein Interesse An Immobilienbewertung Mit Der Steuerung Von Aufträgen, Der Gestaltung Von Prozessen Und Digitalen Lösungen. Dabei Erwarten Dich Unter Anderem Folgende Aufgaben\n  \n  \n\n* Du wirkst bei der Koordination, Vergabe und Nachverfolgung von Immobilienbewertungsaufträgen mit und arbeitest mit internen Gutachter:innen und externen Dienstleister:innen zusammen.\n* Du lernst fachliche Anforderungen an Immobilienbewertungen und immobilienbesicherte Kredite kennen und bringst sie in die Gestaltung der Abläufe ein.\n* Du betrachtest bestehende Abläufe und Übergaben und entwickelst gemeinsam mit den beteiligten Bereichen Ideen für eine gute Zusammenarbeit.\n* Du prüfst, wo KI oder andere digitale Lösungen die Immobilienbewertung unterstützen können, und stimmst fachliche Anforderungen mit Fachbereich und IT ab.\n* Du arbeitest an der fachlichen Weiterentwicklung bestehender Anwendungen wie LORA mit.\n\n**Dein Profil**\n\n* Abgeschlossenes Studium in Wirtschaft, (Wirtschafts-)Informatik, Immobilienwirtschaft, oder vergleichbar, welches nicht länger als 12 Monate zurückliegt\n* Interesse an Immobilienbewertung, Immobilien als Kreditsicherheit und den Abläufen im Kreditgeschäft\n* Freude daran, fachliche Anforderungen zu verstehen, Abläufe zu hinterfragen und praktikable Lösungen zu entwickeln\n* Interesse an KI und digitalen Technologien sowie daran, ihren sinnvollen Einsatz im fachlichen Umfeld zu beurteilen\n* Kommunikationsstärke, Eigeninitiative und Spaß an der Zusammenarbeit mit unterschiedlichen Fachbereichen\n* Eine strukturierte und sorgfältige Arbeitsweise, besonders bei der Koordination mehrerer Beteiligter und Aufträge\n\n**Was diese Stelle besonders macht**\nDu verbindest fachliche Einblicke in die Immobilienbewertung mit der Steuerung konkreter Aufträge und der Weiterentwicklung von Abläufen. Dabei lernst du, wie interne Gutachter:innen\n*,*\nexterne Dienstleister\n*:*\ninnen und Kreditbereiche zusammenarbeiten – und wie digitale Lösungen und KI diese Arbeit unterstützen können.\n  \n  \nSo entwickelst du ein Profil an der Schnittstelle von Immobilienbewertung, Business Solutions und Technologie. Du lernst, fachliche Anforderungen aufzunehmen und daraus gemeinsam mit den Beteiligten tragfähige Lösungen zu gestalten.\n  \n  \nUnser Ziel ist es, dich nach dem Traineeprogramm als Spezialist:in\n*oder*\nBusiness Solutions Manager:in im Bereich Immobilienbewertung und fachliche Prozesssteuerung einzusetzen. Hier kannst du deine Kenntnisse in der Immobilienbewertung vertiefen, die Steuerung von Aufträgen mitgestalten und Abläufe s",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "f8af4b6a26aa6196"
+  },
+  {
+   "source": "career page (50Hertz)",
+   "title": "Working Student - Grid Analysis and Network Calculations for System Operations Concepts (f/m/d)",
+   "company": "50Hertz",
+   "location": "Berlin",
+   "url": "https://career.50hertz.com/offer-redirect/?offerApiId=MTE4MDgtZW5fR0I=&showApplicationForm=false",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "career page (50Hertz)"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: grid",
+    "priority company"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "1c63b4be5b996ddf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Business Analytics & Produktmanagement – Home & Living",
+   "company": "CHECK24",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504597024",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.7,
+   "raw_score": 2.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "f14b05d725e3721f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Kreditportfoliomanagement - Risk & Analytics",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502883035",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "19599088be697b32"
+  },
+  {
+   "source": "Linkedin",
    "title": "Founder's Associate Intern",
    "company": "Parloa",
    "location": "Berlin, Germany",
@@ -307,6 +474,77 @@
    ],
    "flags": [],
    "key": "ccf1f5ca3f458864"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Studentische Aushilfe (d/m/w) Klima und Klimaanpassung",
+   "company": "Prognos AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502890022",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: klima"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "6244beb4f739c897"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Beschäftigung mit 80 Monatsstunden",
+   "company": "ZUV - Zentrale Universitätsverwaltung, Zentrum Technik und Gesellschaft (ZTG)",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209566",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ml, ai, ki, datenanaly",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "f69db1bbd4d49ed5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Founders Associate: Förderungen & Credits (m/w/d)",
+   "company": "Gridworx",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502881497",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, grid, netzbetreib"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "378a4b703e72aa62"
   },
   {
    "source": "Linkedin",
@@ -331,6 +569,55 @@
   },
   {
    "source": "Linkedin",
+   "title": "Werkstudent CAD/BIM (w/m/d)",
+   "company": "Arcadis",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497626279",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, klima, nachhaltig",
+    "skills asked: python"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "b187405008a05544"
+  },
+  {
+   "source": "Indeed",
+   "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
+   "company": "WeFlow",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/getweflowcom/17058382-working-student-finance-and-operations-m-w-d-remote-in-dach?pid=a13795120131dbe48464",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, forecast",
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "e0a25a9a4e8fc63a"
+  },
+  {
+   "source": "Linkedin",
    "title": "Entrepreneur in Residence Intern (m/w/d) | Praktikum",
    "company": "PALU",
    "location": "Berlin, Germany",
@@ -347,6 +634,438 @@
    "reasons": [],
    "flags": [],
    "key": "b2164d75be774f9b"
+  },
+  {
+   "source": "career page (50Hertz)",
+   "title": "Working Student - Software Engineering in System Operations (f/m/d)",
+   "company": "50Hertz",
+   "location": "Berlin",
+   "url": "https://career.50hertz.com/offer-redirect/?offerApiId=MTE4MDktZW5fR0I=&showApplicationForm=false",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "career page (50Hertz)"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "priority company"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "57c945d3bf2ae16a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Sales Working Student / Sales Intern",
+   "company": "Alectro",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502847989",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: climate, sustainab, carbon, emission"
+   ],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "042d13cb4c8c3677"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Netzanschlussplanung Erneuerbare Energien (m/w/d/x)",
+   "company": "greenwind",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502879232",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, erneuerbar"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "3039d7ec4e6d4382"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Technischer Planer / Fachplaner DC (m/w/d) Photovoltaik",
+   "company": "CUBOS",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502881436",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: photovolta"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planer)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "41260305d8c3aabd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Channel Operations & Video Content Management (all genders) – Commerce & Revenue DBO Channel Operations – Universal Music GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502875630",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (content)",
+    "may require 6+ months"
+   ],
+   "key": "c59dda8eb314e94b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Student Trainee - Financial Accounting",
+   "company": "Scope Ratings",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497403630",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (accounting)"
+   ],
+   "key": "dababc981afd3df9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Business Analyse & Risikovorsorge",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502883034",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "aaa31aa4f03a8a95"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Risikocontrolling - Portfolio Analytics",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502885001",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "may require 6+ months"
+   ],
+   "key": "9d5cb7d52b4d75b6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Studentische Hilfskraft bei der Auswertung von Zerfallstudien im Projekt \"Flausbau\", 20 Std. pro Woche",
+   "company": "Forschungsverbund Berlin e.V.",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502862839",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "working student (part-time) role"
+   ],
+   "key": "f6c2ab2a987690a0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Studentische Hilfskraft (w/m/d) im Auftragsmanagement und Controlling",
+   "company": "German Aerospace Center (DLR)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504570910",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.6,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "2a2bad5e26693189"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) HR Operations",
+   "company": "Circle K",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4302735356",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (hr)",
+    "working student (part-time) role"
+   ],
+   "key": "a5b57f2d3bdd9bb0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Referenz- und Wissensmanagement (m/w/d)",
+   "company": "KODIAK GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502886370",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, nachhaltig"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "fede25d38f934d50"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Digital Event Operations (m/w/d)",
+   "company": "electrive",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502866971",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (event)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "9965e48f0aca5e24"
+  },
+  {
+   "source": "Indeed",
+   "title": "Internship Product Management (m/f/x)",
+   "company": "Scalable",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000168187418-internship-product-management-m-f-x-",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "08c90a27f7db2207"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent*in für das Information Security Management",
+   "company": "Stromnetz Berlin GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://karriere.stromnetz.berlin/job/view/1593",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, stromnetz, strom",
+    "on your watchlist"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "525d26a7d0bd95bc"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Beschäftigung mit 40 Monatsstunden",
+   "company": "Fakultät V - Verkehrs- und Maschinensysteme, Institut für Land- und Seeverkehr - FG Straßenplanung und Straßenbetrieb",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209563",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "957f008a06c3c221"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Hilfskraft (m/w/d) Netto-Null Technologien",
+   "company": "Wirtschaftsförderung",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209560",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c008f21d9498b04e"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent:in im Bereich Digitales Engineering (w/m/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209559",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "fabb039ddc4711f0"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent:in im Bereich BIM-Management und CDE-Administration (w/m/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209558",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6c8f2f0e5b42fc19"
   },
   {
    "source": "Linkedin",
