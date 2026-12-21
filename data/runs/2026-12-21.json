@@ -6,7 +6,8 @@
   "raw": 1239,
   "kept": 287,
   "merged": 184,
-  "new": 9
+  "new": 10,
+  "web_search_added": 1
  },
  "health": [
   {
@@ -230,9 +231,43 @@
    "ok": true,
    "count": 122,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 1,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "Working Student Market Communication & Balancing Group Management (m/f/d)",
+   "company": "Second Foundation",
+   "location": "Berlin",
+   "url": "https://job-boards.eu.greenhouse.io/secondfoundationgermany/jobs/5043152101",
+   "posted": "",
+   "description": "Second Foundation is an international energy trading and asset management firm (HQ Prague, offices in Switzerland, Germany, Japan, US; 500+ staff, trades in 25 power markets, building a battery storage portfolio). In Germany it acts as balance responsible party, supplier and direct marketer. Working student in the Energy Data & Operations team, Berlin, hybrid, flexible hours around studies. Tasks: market communication with grid and metering operators under GPKE and MaBiS; balancing group settlement, reconciling data and resolving discrepancies; master and time series data; researching regulatory changes; automating workflows with Python, SQL and AI tools; supporting direct marketing and integration of new generation and battery assets with a team in Prague. Requirements: Master's student in engineering, quantitative business, mathematics or computer science; strong analytical skills; Python or SQL a big plus; power market knowledge helpful. Fluent German required, good English.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, grid, battery, storage",
+    "energy business role: market",
+    "AI/data: ai, python",
+    "skills asked: python, sql, time series",
+    "link checked: still open"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "ea13ed9a78d93fed"
+  },
   {
    "source": "Linkedin",
    "title": "Founder's Associate Intern",
