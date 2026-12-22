@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:45:40+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1323,
+  "kept": 356,
+  "merged": 219,
+  "new": 31
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 26,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 17,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 36,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 291,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 111,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 336,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 152,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 117,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Visiting Associate - AI Tech Consulting (all genders) - BCG Platinion",
+   "company": "BCG Platinion",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4434644357",
+   "posted": "2026-12-21",
+   "description": "As Visiting Associate (all genders) at BCG Platinion you'll support our consulting team within up to three months. You'll actively support the development of IT strategies, concepts and solutions at the customer site as well as at one of our office locations. Thereby, you will actively take part in the BCG Platinion working life and continuously expand your capabilities.\n  \n  \n**Shape the world of tomorrow**\n\n* You'll provide support for the technical analysis and the review of IT architectures or the IT product evaluation for different industries and technical environments\n* You'll independently prepare IT-related project content such as the analysis and optimization of IT processes and IT value chains\n* You'll be responsible for the preparation and follow-up of meetings and presentations and all project related analysis and data\n\n**This Is How You Make a Difference**\n\n* You are at an successful and advanced stage of your master’s studies in computer science, business informatics or a related discipline\n* You own very good IT skills and have already gained first practical experience via internships or as working student (SW-development, IT project management, IT services processes)\n* You have excellent analytical and conceptual abilities and are a professional in using MS-Office programs (Word, PowerPoint, Excel and Outlook)\n* You feel comfortable in interdisciplinary teams and global contexts\n* You work extremely customer- and results-oriented\n* You are good at understanding and communicating complex topics in both, German and English\n\n**How You Can Grow With Us**\nAt our company, strict hierarchies are a thing of the past – we believe in diversity and an open-minded culture of feedback across all levels. Our working environment reflects this. Inclusive teamwork is of utmost importance to us, in addition to content that lets you grow your abilities every day. Constant learning, appreciation for individual contributions, and trust from day one are our highest priorities, especially in the current situation. Therefore, we provide not only modern and centrally located offices, but also cutting-edge IT equipment for remote work and regular virtual events held by our vibrant and welcoming network. Furthermore, there is the opportunity for a permanent position after your internship.\n  \n  \n**Become a part of our team**\nBCG Platinion is an\n**Equal Opportunity Employer**\nand actively promotes diversity and inclusion. We consider all qualified applicants regardless of ethnic and social background, age, gender, sexual identity, religion, ideology or disability.\n  \n  \nApply over our online portal now, with your CV, all relevant references and transcripts, a cover letter including your salary expectations and earliest possible entry date. If you have any questions, please contact Leonie Kutschera-Groß at +49 221 58958-555.\n  \n  \nFurther information at www.bcgplatinion.com/careers?local=de\n  \n  \n#BCGPlatinion",
+   "job_type": "volunteer",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.2,
+   "raw_score": 9.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "reputable employer",
+    "skills asked: optimization"
+   ],
+   "flags": [],
+   "key": "6c93a2a243873c4e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Associate - AI Tech Architecture (all genders) - BCG Platinion",
+   "company": "BCG Platinion",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4434634747",
+   "posted": "2026-12-21",
+   "description": "As Visiting Associate (all genders) at BCG Platinion you'll support our consulting team within up to three months. You'll actively support the development of IT strategies, concepts and solutions at the customer site as well as at one of our office locations. Thereby, you will actively take part in the BCG Platinion working life and continuously expand your capabilities.\n  \n  \n**Shape the world of tomorrow**\n\n* You will provide support for our teams in strategic IT implementation programs, and the analysis, development and optimization of cutting-edge, customized IT architectures\n* You will develop IT-related project content independently by analyzing relevant data\n* You will prepare and follow-up customer meetings and presentations interacting with different stakeholders\n\n**This Is How You Make a Difference**\n\n* You are at an successful and advanced stage of your master’s studies in computer science, business informatics or a related discipline\n* You own very good IT skills and have already gained first practical experience via internships or as working student (IT Architetures, SW-development, IT project management, IT services processes)\n* You have excellent analytical and conceptual abilities and are a professional in using MS-Office programs (Word, PowerPoint, Excel and Outlook)\n* You feel comfortable in interdisciplinary teams and global contexts\n* You work extremely customer- and results-oriented\n* You are good at understanding and communicating complex topics in both, German and English\n\n**How You Can Grow With Us**\nAt our company, strict hierarchies are a thing of the past – we believe in diversity and an open-minded culture of feedback across all levels. Our working environment reflects this. Inclusive teamwork is of utmost importance to us, in addition to content that lets you grow your abilities every day. Constant learning, appreciation for individual contributions, and trust from day one are our highest priorities, especially in the current situation. Therefore, we provide not only modern and centrally located offices, but also cutting-edge IT equipment for remote work and regular virtual events held by our vibrant and welcoming network. Furthermore, there is the opportunity for a permanent position after your internship.\n  \n  \n**Become a part of our team**\nBCG Platinion is an\n**Equal Opportunity Employer**\nand actively promotes diversity and inclusion. We consider all qualified applicants regardless of ethnic and social background, age, gender, sexual identity, religion, ideology or disability.\n  \n  \nApply over our online portal now, with your CV, all relevant references and transcripts, a cover letter including your salary expectations and earliest possible entry date. If you have any questions, please contact Leonie Kutschera-Groß at +49 221 58958-555.\n  \n  \nFurther information at www.bcgplatinion.com/careers?local=de\n  \n  \n#BCGPlatinion",
+   "job_type": "volunteer",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.2,
+   "raw_score": 9.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai",
+    "reputable employer",
+    "skills asked: optimization"
+   ],
+   "flags": [],
+   "key": "afdfa472260f2dd3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Factory Planning Intelligence - Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
+   "company": "Tesla Automation SE & Co. KG",
+   "location": "Grünheide, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504801381",
+   "posted": "2026-12-21",
+   "description": "**What To Expect**\nTesla was founded in 2003 with the goal of accelerating the transition to sustainable energy and protecting the planet Earth. Through solar energy, batteries, and electric vehicles, we are building a world of amazing abundance.\n  \n  \nAt Gigafactory Berlin-Brandenburg, we manufacture the Model Y, and starting in 2027, we’ll produce everything from battery cells to electric vehicles. This is unique in Europe. Our international team consists of over 12,000 employees from 130 countries. We hire talent at all skill levels - prior experience in the automotive industry is not required. Would you like to help write the next chapter in Tesla’s success story and work at one of Germany’s most modern workplaces? Then this is the right place for you!\n  \n  \n**What You'll Do**\n**Frontend Development**- Develop React components (JavaScript/HTML/CSS) for interactive dashboards and KPI visualization\n- Build user interfaces for data exploration and operational insights\n- Learn modern frontend best practices and component design\n**Database & Data Engineering**- Write SQL queries to extract and analyze operational data\n- Build simple data pipelines in Python to clean and transform data\n- Learn schema design and basic database optimization\n**Operational Research & Optimization**- Build and maintain Linear Programming (LP) and CP-SAT models\n- Build OR models for resource optimization (assignment, scheduling, capacity)\n- Define decision variables, constraints, and objective functions\n- Apply well-known algorithms: simplex, branch-and-bound, Hungarian, shortest-path\n- Support scenario analysis and interpret solver results\n**Version Control & Collaboration**- Use Git/GitHub for code management and collaboration\n- Participate in code reviews and learn development best practices\n- Understand CI/CD principles and automated testing workflows\n**Software Quality & Testing**- Write unit tests and learn testing best practices\n- Understand containerization basics (Docker)\n- Learn debugging and troubleshooting techniques\n**Cross-Functional Collaboration**- Work with operations and engineering teams to understand requirements\n- Present findings and technical work to team members\n- Communicate clearly about progress, blockers, and learnings\n**Required**\n**What You'll Bring**- Familiarity with at least one programming language (Python, JavaScript, Java, C++, or similar)\n- Basic understanding of web development (HTML/CSS) or willingness to learn quickly\n- Experience with version control (Git) or a strong desire to learn\n- Strong problem-solving mindset — ability to break down problems and debug systematically\n- Curiosity and learning agility — you ask questions and learn from feedback\n- Communication skills — you can explain your work and ask for help when stuck\n- Fluent in English (spoken and written)\n**Nice to Have**- Experience with React or other JavaScript frameworks\n- Familiarity with Python or SQL\n- Exposure to databases (relational databases, basic queries)\n- Exposure to Docker or containerization concepts\n- Basic understanding of software testing\n- Previous internship or project work in software engineering\n- Interest in data visualization or operational research topics\n**Education**- Currently enrolled in or recently completed a BS/MS in Computer Science, Software Engineering, or a related field\nNot only do we offer you an attractive compensation package, but also access to a wide range of perks and benefits. For example:\n  \n- Our own medical center, a gym and an in-house barbershop\n- E-bike charging stations in front of the factory, more than 500 free charging stations for electric cars, a bike leasing program, free use of the nextbike bike-sharing fleet, as well as numerous free shuttle bus routes to Grünheide and the surrounding areas\n- You’ll receive subsidized canteen meals, a free S-membership at the Urban Sports Club (discount from M+) and you can sign up for many language courses\n- We also offer all employees a wide range of insu",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.7,
+   "raw_score": 7.7,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, solar, battery, batterie",
+    "AI/data: data engineer, optimi, python, algorithm",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: python, optimization, sql, docker, git"
+   ],
+   "flags": [],
+   "key": "e34be3beffa3175c"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent IT (m/w/d) KI & Automatisierung(20 Std./Woche)",
+   "company": "lindenpartners",
+   "location": "Berlin, BE, Germany",
+   "url": "https://lindenpartners.eu/recruitment/werkstudent-it-m-w-d-ki-automatisierung-20-std-woche/",
+   "posted": "2026-12-22",
+   "description": "Wir sind eine Wirtschaftskanzlei mit ungewöhnlichem Profil: Wir beraten im klassischen Wirtschaftsrecht und begleiten neue Ideen und technische Entwicklungen. Auch intern setzen wir auf moderne Systeme, Cloud-Lösungen und zunehmende Automatisierung. Für unser IT-Team suchen wir jemanden, der Prozesse verstehen und verbessern und KI sinnvoll in den Arbeitsalltag integrieren möchte.\n\nDeine Aufgaben:\n\n* Unsere Systeme kennenlernen und im IT-Support mitwirken (ca. 6 Std./Woche)\n* Schwerpunkt danach: interne Prozesse analysieren, automatisieren und weiterentwickeln\n* Workflows mit n8n entwickeln und Systeme über APIs anbinden\n* KI-Lösungen mit aufbauen, z. B. RAG-Anwendungen, interne Assistenten und KI-gestützte Workflows\n* Neue KI-Modelle und Tools testen und ihren Mehrwert bewerten\n* Lösungen dokumentieren und Wissen für die nachhaltige Nutzung weitergeben\n* Eng mit Anwält\\*innen, Fachbereichen und IT zusammenarbeiten und eigene Ideen einbringen\n\n#### **Was bieten wir?**\n\n* Verantwortungsvolle, abwechslungsreiche Arbeit an IT, KI, Softwareentwicklung und Kanzleiorganisation\n* Echte Projekte mit modernen KI-Modellen, APIs und Automatisierungslösungen\n* Viel Gestaltungsspielraum und früh Verantwortung für eigene Projekte\n* Kurze Entscheidungswege, enge fachliche Begleitung sowie fachliche und persönliche Weiterbildung\n* Flache Hierarchien, offene Feedbackkultur und ein kollegiales, professionelles Umfeld, in dem Vertraulichkeit, Zuverlässigkeit und Präzision selbstverständlich sind\n* Flexible, studienfreundliche Arbeitszeiten\n* Modernes, zentrales Büro, Benefits wie Wellhub und regelmäßige Team- und Firmenevents\n\nWelche Anforderungen stellen wir?\n\n* Immatrikulation an einer Hochschule oder Universität (Fach offen)\n* Gute Kenntnisse in Python und/oder JavaScript, Erfahrung mit REST-APIs und Git\n* Praxiserfahrung mit KI-Anwendungen, LLM-APIs oder Automatisierungstools wie n8n (z. B. Projekt, Praktikum, Werkstudentenjob)\n* Vertrautheit mit gängigen Arbeitsplatzsystemen (macOS-Grundkenntnisse hilfreich, kein Muss)\n* Sehr gutes Deutsch und Freude am Austausch mit Nicht-Tech-Kolleg\\*innen\n* Strukturierte, selbstständige Arbeitsweise und verantwortungsvoller Umgang mit vertraulichen Informationen\n\n**Interesse?**\n  \nDann bewirb Dich bei uns, gern mit einem eigenen Projekt (z. B. auf GitHub). Für uns zählt, was Du schon gebaut hast und wie Du neue Aufgaben angehst.\n\nAnsprechpartner\\*in:\n\nKarolina Müller\n\n‭+49 (0)30 755 424 00 recruitment@lindenpartners.eu",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.7,
+   "raw_score": 7.8,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ki",
+    "skills asked: python, llm, rag, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d310bb8560871f78"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Risikomodellierung & Data Science",
+   "company": "S-Kreditpartner",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504800457",
+   "posted": "2026-12-21",
+   "description": "**S-Kreditpartner – unser Name ist Programm. Und der macht deutlich: Wir gehören zur Sparkassen-Familie. Als spezialisierter Motor der Innovation bündeln wir unsere Expertise in der Auto- und Konsumentenfinanzierung. Gemeinsam mit unseren Vertriebspartnern wollen wir die Position der Sparkassen-Finanzgruppe in diesen Geschäftsfeldern stärken.**\nDu möchtest Dein Studium durch eine spannende Werkstudententätigkeit ergänzen, bei der Du sowohl fachlich als auch persönlich wachsen kannst? Dann bewirb Dich jetzt bei uns als\n  \n  \n**Werkstudent (m/w/d)\n  \n  \nRisikomodellierung & Data Science**\n**Deine Aufgaben**\n\n* Unterstützung bei der statistischen Modellierung von Ratingverfahren, insbesondere bei der Schätzung von PD- und LGD-Parametern\n* Einblicke und aktive Mitarbeit in abwechslungsreichen Themenfeldern rund um Data Science und Risikomodellen (z.B. Machine Learning, Entscheidungsbäume, XGBoost)\n* Unterstützung bei der technischen Automatisierung von Analyse- und Modellierungsworkflows\n* Programmierung mit Python und SQL unter Berücksichtigung agiler Entwicklungsprozesse sowie moderner Standards der Code-Versionierung, z.B. mit Jira, Git, Bitbucket und Confluence\n* Mitwirkung bei der Vorbereitung und Erstellung von Präsentationen für diverse Gremien und Stakeholder (z.B. Geschäftsführung, Bundesbank, Bafin)\n\n**Dein Profil**\n\n* Du befindest Dich in einem (Fach-)Hochschulstudium der Wirtschaftswissenschaften, (Wirtschafts-)Mathematik, Informatik oder einem ähnlichen Studiengang\n* Du hast Interesse an der statistischen Modellierung von Ratingverfahren\n* Du hast Freude am Programmieren mit Python, SQL oder R sowie Interesse an der technischen Automatisierung von Prozessen\n* Du bist msicher im Umgang mit MS Office Anwendungen (Word, PowerPoint, Excel); erste Erfahrungen mit Datenbanken sind von Vorteil\n* Du hast eine schnelle Auffassungsgabe und ausgeprägte analytische Fähigkeiten\n* Du arbeitest gerne strukturiert und sorgfältig und verfügst über ein hohes Maß an Verantwortungsbewusstsein\n* Du bist eine teamorientierte Person (m/w/d) mit klarer Kommunikation und möchtest Dich bei und mit uns weiterentwickeln\n* Sehr gute Deutschkenntnisse in Wort und Schrift\n\n**Deine Benefits**\n\n* Vergütung & Finanzen: Attraktive Vergütung mit einem Stundenlohn von 16 Euro zum Einstieg\n* Work-Life-Balance & Flexibilität: Gute Vereinbarkeit von Beruf, Studium und Privatleben durch z. B. flexible Arbeitszeiten und Home-Office, Förderung Deiner individuellen Entwicklung durch eine umfassende Einarbeitung sowie Weiterentwicklungsmöglichkeiten\n* Gesundheit und Wohlbefinden: Modern ausgestattete Arbeitsplätze in unserem zentral gelegenen Office in der Nähe des U‑Bahnhofes Berliner Straße, Betriebliche Gesundheitsförderung, z. B. Betriebsarzt, Grippeschutzimpfungen, Beratungsangebote\n* Entwicklung & Community: Regelmäßige Firmenevents und Sportangebote, z. B. Sommerfest und Weihnachtsfeier, Tischtennis, Yoga und Firmenlauf etc., Kreativ- und Kollaborationsetage SKPhub inkl. Obstkorb und Getränkeauswahl\n\nNoch mehr Einblicke gewünscht?\n**Hier geht es ins Detail zu unseren Benefits**\n**Dein Job?**\nWir freuen uns auf Deine aussagekräftige, digitale Bewerbung im PDF-Format, idealerweise bestehend aus Anschreiben, Lebenslauf und Zeugnissen. Bitte reiche deine Bewerbung ausschließlich über diesen\n**Link**\nein. Andernfalls kann deine Bewerbung nicht berücksichtigt werden.\n  \n  \nNoch Fragen? Gerne beantwortet melanie.fiedler@s-kreditpartner.de diese per E-Mail.\n  \n  \nDatenschutzhinweise für Bewerberinnen und Bewerber (PDF 95 KB)",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin",
+    "TU Berlin Stellenticket"
+   ],
+   "score": 6.2,
+   "raw_score": 6.8,
+   "tier": "top",
+   "reasons": [
+    "AI/data: data scien",
+    "skills asked: python, sql, git"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "f5647ccc6dd738a0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "AI Growth Intern",
+   "company": "Bella&Bona",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504898189",
+   "posted": "2026-12-21",
+   "description": "Overview\n\nBella&Bona is a venture-capital-backed food-tech company offering a workplace food program that employees enjoy every day. We are building a category-defining company at the intersection of food, operations, and technology.\n\nTo support our growth, we are looking for an AI Growth Intern in Berlin who builds with AI and turns it into measurable business results: more qualified leads at lower cost in every city we open.\n\nThis is not a traditional marketing internship. You will build an AI-powered growth engine with real customers, real budgets and measurable impact, working directly with our CRM & Growth lead and the founders.\n\nInternship duration: 6 months, full-time, on-site in Berlin, with the opportunity to grow into our AI Growth & Automation Manager afterwards.\n\nYour mission\n\nAs AI Growth Intern, your mission is to run growth experiments with AI from idea to result, one at a time, measured in leads, meetings and euros. If it works, we scale it. If it doesn't, we kill it and move on.\n\nThis is a fast-paced, high-growth role with real ownership and direct impact.\n\nYour focus will be on:\n\n* AI creatives at scale - producing dozens of ad variants per campaign with AI tools (images, video, voice), tested on Meta and LinkedIn.\n* Lead magnets - building calculators, guides and checklists for office managers, HR and finance teams, and the campaigns that promote them.\n* AI outbound agents - setting up and testing AI qualification calls, email and LinkedIn sequences.\n* Automated reporting - weekly performance and budget reports pulled straight from our ad and CRM data.\n* SEO and AI-search content - writing content in German and English with AI and tracking what ranks.\n* New city launches - market research, target lists and launch campaigns for new cities and new business lines.\n* Experiment documentation - hypothesis, setup, result and decision for every experiment.\n\nYour profile\n\n* Student, recent graduate or self-taught builder with 0-2 years of professional experience\n* You build things with AI and can show it: an agent, an automation (n8n, Make, Zapier), a tool made with Claude or Cursor, a side project\n* High ownership and execution focus - you don't wait for instructions, you act\n* Curious and hands-on - you test new tools the week they come out\n* You think in numbers and can explain what worked and why\n* Basics of Meta, LinkedIn or Google Ads, HubSpot or SQL are a plus\n* Fluent in English; Italian and/or German is a plus\n* Available for 6 months, full-time, on-site in Berlin\n* Please include one link to something you built with AI in your application\n\nWhy us?\n\n* Direct exposure to how a fast-growing company builds growth with AI\n* Access to the best AI tools on the market, and the budget to test them\n* Steep learning curve and hands-on growth\n* Real ownership and responsibility from day one\n* Clear path to a full-time role as AI Growth & Automation Manager\n* €30,000 gross per year (pro rata for the 6 months)\n\nBella & Bona's Team Culture\n\n* Mission-driven and long-term oriented - we focus on building a sustainable company with real impact\n* Strong sense of ownership - we take responsibility and act like founders\n* Open and proactive communication - clarity, honesty, and solutions matter\n* High execution standards - we move fast and care deeply about results\n* Continuous learning mindset - we constantly improve how we work\n* Customer-centric approach - everything starts with delivering great experiences",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.9,
+   "raw_score": 6.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai",
+    "skills asked: sql"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "f7a04e0407ab0ac9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Paid Growth & Content (m/w/d) – Meta Ads, Creatives & AI",
+   "company": "Bilancor",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503138032",
+   "posted": "2026-12-21",
+   "description": "20 Std./Woche · Berlin, Office am Kudamm · ab sofort\n\n**Kurzfassung**\n\nBei uns kommen die meisten Kunden über Meta Ads. Als Werkstudent:in arbeitest du im Day-to-Day direkt mit den Gründern an unserem wichtigsten Wachstumskanal: Ads, Videos, Landingpages und Reporting. Du denkst AI-first, automatisierst gern und arbeitest mit Claude Code. Und du weißt: Entscheidend ist, was bei der Zielgruppe funktioniert, nicht was dir gefällt.\n\n**Über uns**\n\nBilancor ist ein Berliner KI-Start-up, das Buchhaltung für Selbstständige und KMU automatisiert – mit eigener Software und einem Expert:innen-Team im Hintergrund. Am Markt treten wir mit unseren Marken Contolo (Selbstständige & KMU) und ShopFin (E-Commerce) auf.\n\nBootstrapped – wir wachsen aus eigener Kraft\n\nProduct-Market-Fit erreicht: über 200 Kunden\n\nÜber 1.500 Leads bereits generiert\n\nJetzt geht es in die Skalierung – und Paid Growth ist der Motor\n\n**Deine Aufgaben**\n\n* Meta Ads: Kampagnen mit aufsetzen, Creatives testen, Ergebnisse auswerten und optimieren\n* Creatives: Hooks und Skripte schreiben, Videos drehen und schneiden, UGC-Creator briefen\n* Landingpages: Seiten bauen und per A/B-Test verbessern\n* Neue Kanäle: TikTok, YouTube und Google mit testen\n* Automatisieren: Wiederkehrende Abläufe mit AI und Claude Code automatisieren\n* Reporting: Zahlen aufbereiten und daraus nächste Schritte ableiten\n\n**Das bringst du mit**\n\n* Eingeschriebenes Studium (z. B. Marketing, Medien, BWL, Wirtschaftsinformatik)\n* Erste Erfahrung mit Meta Ads – im Job, Nebenprojekt oder eigenen Shop\n* Du schneidest Videos selbst (z. B. CapCut, Premiere, DaVinci)\n* AI-enabled: Du nutzt AI-Tools täglich, denkst in Automatisierungen und kennst dich mit Claude Code aus\n* Zielgruppe vor Geschmack: Du folgst nicht deiner eigenen Ästhetik, sondern dem, was datenbasiert funktioniert und bei unserer Zielgruppe (deutsche Selbstständige & KMU) ankommt\n* Zahlenaffin, hands-on und neugierig\n* Sehr gutes Deutsch\n* Nice-to-have: Erfahrung mit Landingpage-Tools (Webflow, Framer, WordPress), Zapier/Make/n8n oder KI-Video-Tools.\n\n**Was wir bieten**\n\n* Starke Lernkurve: Du arbeitest im Day-to-Day eng mit den Gründern zusammen – an einem Kanal, der echte Umsatzwirkung hat\n* Klare Aufgaben, viel Freiheit: Klare Ziele, aber viel Spielraum bei Umsetzung und Kreativität\n* Aussicht auf Festanstellung nach dem Studium\n* Office am Kudamm inklusive Barista\n* Wellhub-Mitgliedschaft für Sport und Wellness\n* Marktgerechte Vergütung\n\n**Bewerbung**\n\nSchick uns deinen Lebenslauf und 2–3 Beispiele deiner Arbeit (Ads, Videos oder Landingpages) – gern mit Zahlen dazu, was funktioniert hat.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "27865591a5a621f7"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+   "company": "Firemetrics GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/firemetricshealthcom/17059777-werkstudent-in-data-engineering-medizininformatik-m-w-d-100-remote?pid=a13795120131dbe48464",
+   "posted": "2026-12-21",
+   "description": "**Datenverarbeitung und Medizininformatik**\n-------------------------------------------\n\nDie Firemetrics GmbH entwickelt Softwarelösungen im medizinischen Bereich. Unser Clinical Data Repository speichert Gesundheitsdaten FHIR-nativ und relational. So können Kliniken und Forschende ihre Daten in Echtzeit mit SQL analysieren und für KI-Anwendungen nutzen, und die Datenhoheit bleibt dabei im Krankenhaus. Wir sind ein erfahrenes Team zwischen Medizin, Forschung und Software. Unser Sitz ist in Düsseldorf, gearbeitet wird remote in ganz Deutschland.\n\nIn dieser Position unterstützen Sie unser Team als Werkstudent:in im Bereich Data Engineering und Medizininformatik mit einem Stundenumfang von 20 Stunden pro Woche bei der Verarbeitung und Analyse von Gesundheitsdaten.\n\n**Ihre Aufgaben bei Firemetrics**\n---------------------------------\n\n**Deine Aufgaben**\n\n* Du baust unser virtuelles Krankenhaus mit aus. Das ist eine realistische, synthetische Klinik-IT-Landschaft, an der wir Datenintegration entwickeln, testen und vorführen.\n* Du entwickelst ETL-Strecken mit: von KIS-ähnlichen Quelldatenbanken über Streaming-Pipelines (z. B. Debezium, Kafka, Flink) bis zu validierten FHIR-Ressourcen.\n* Du analysierst Quelldaten: Profiling, Stichproben, Auffälligkeiten finden (z. B. Diagnosen, die nicht dem ICD-10-Schema folgen, oder unplausible Versicherungszeiträume).\n* Du erstellst Mappings und dokumentierst sie nachvollziehbar: Warum wird ein Feld auf Weg A abgebildet und nicht auf Weg B?\n* Du nutzt LLMs gezielt, um die Datenintegration zu beschleunigen, und schreibst die Dokumentation so, dass Kolleg:innen und KI-Agenten damit weiterarbeiten können.\n* Du unterstützt das Team bei Kundenprojekten.\n\n**Das bringst du mit**\n\n* Du bist in einem **Masterstudium** eingeschrieben, idealerweise in Medizininformatik, Informatik, Data Science oder einem vergleichbaren Fach.\n* Du hast solide SQL-Kenntnisse und Erfahrung mit Python.\n* Du hast Interesse an Gesundheitsdaten. Erste Berührung mit FHIR, HL7 oder medizinischen Terminologien (ICD-10, LOINC, SNOMED CT) ist ein Plus.\n* Erfahrung mit Docker, Kubernetes oder Streaming-Technologien ist schön, aber kein Muss.\n* Du arbeitest selbstständig und strukturiert, auch remote.\n* Du nutzt KI-Tools gern und selbstverständlich im Arbeitsalltag.\n* Du sprichst **Deutsch mindestens auf C1-Niveau** und hast gute Englischkenntnisse.\n\n**Was dich erwartet**\n\n* Echte Projekte mit echtem Impact statt Kaffeekochen: Deine Arbeit landet in Krankenhäusern.\n* 100 % remote, egal wo in Deutschland du studierst\n* 20 Urlaubstage pro Jahr sowie flexible Zeiteinteilung, angepasst an dein Studium (bis 20 Std./Woche in der Vorlesungszeit)\n* Enge Zusammenarbeit mit erfahrenen Engineers und Medizininformatiker:innen\n* Kurze Wege, viel Eigenverantwortung und direkter Draht zur Geschäftsführung\n* Gute Perspektive auf eine Übernahme nach dem Studium",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: data engineer",
+    "skills asked: python, llms, sql, docker"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "26d0f20b271c865c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Inhouse Consulting Internship (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4393531445",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.2,
+   "raw_score": 2.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "1b5c3d5cfda1a16d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in (m/w/d) - Projektierung & Umsetzung, Batteriespeicher (BESS)",
+   "company": "FION Energy",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503120123",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "energy: batterie, speicher",
+    "AI/data: ki, generative"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "5f03ed3ab2f7c565"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (w/m/d) - SAP HANA Cloud Infrastructure",
+   "company": "SAP",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503102740",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.7,
+   "raw_score": 2.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, python, agentic",
+    "reputable employer",
+    "skills asked: python, docker"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "cd99e2786c03bef3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Local Field Research Intern（Berlin）",
+   "company": "Halara",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504800423",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: research"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "df5c3661042c8953"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Business & Technology Consulting",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502899772",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.6,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki, künstliche intelligenz, data scien",
+    "skills asked: rag"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "d19bc05e95262581"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Prozessmanagement im Produktionsumfeld (m/w/d)",
+   "company": "Berlin.Industrial.Group. (B.I.G.)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502889792",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "8b3e934d9d7c5e02"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Intern - Serial Founders ($100M+ Exit)",
+   "company": "finperks",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503106076",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, agentic"
+   ],
+   "flags": [],
+   "key": "ec6edfb2739674d6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Strategie- und Transaktionsprojekte im Treasury - FAAS (w/m/d)",
+   "company": "EY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4320309012",
+   "posted": "2026-12-20",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.2,
+   "raw_score": 0.9,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "d0d09a6cc95bf0ce"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Associate Enterprise Solutions – focus SAP (all genders) - BCG Platinion",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4434641397",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "volunteer",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "f37228a285883abf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant/in Performance Marketing m/w/d",
+   "company": "XLETIX GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502881557",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "8db3de9112356e0c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Intern (M&A & VentureDev Focus) @ T1 VC-backed Mobility Stealth Start-up from Sep/Oct '26",
+   "company": "Stealth Startup",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502895697",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "c1ba246148b62ab6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Trainee Compliance & Digital Resilience",
+   "company": "DKB | Deutsche Kreditbank AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4502877349",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, data scien"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "00788fb4bcd22b16"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern/Trainee International Sales/New Business Development (m/w/d) – Berlin",
+   "company": "mc Group",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504846074",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "may require 6+ months"
+   ],
+   "key": "0bcc17589c9eaffd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Datenanalyse im Customer Care Center (m/w/d)",
+   "company": "Otis Elevator Co.",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504028647",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: datenanaly"
+   ],
+   "flags": [
+    "off-target function (customer)",
+    "working student (part-time) role"
+   ],
+   "key": "13da0c6c697f34ba"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in im Bereich Digitales Engineering (w/m/d)",
+   "company": "Berliner Wasserbetriebe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504019728",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin",
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b9d23aba8b8268a2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student - Software Engineering (m/f/d)",
+   "company": "Novanta Inc.",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504058141",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d79c60f8aeabf888"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Partner- und Auftragsmanagement (m/w/d)",
+   "company": "Sprengnetter",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504875807",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ac612f43e3ce4e2e"
+  },
+  {
+   "source": "Indeed",
+   "title": "Sales Development Representative Praktikant - Deutschsprachig (f/m/d)",
+   "company": "Hive Technologies GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.ashbyhq.com/hive.app/69117705-b97e-41ae-89cd-47fa597f0779?utm_source=QglWANqAYw",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "3e5081f16c352e21"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Verkauf (m/w/d)",
+   "company": "MetaFlow",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/ad272649a7c6197585d7e7769df7455e041617f229197edadeae1e4ace1205b5?source=Indeed",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "0882eff627c91514"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent/in Legal & Admin Support (w/m/d)",
+   "company": "Axpo group",
+   "location": "Berlin, BE, Germany",
+   "url": "https://careers.axpo.com/de-inf/jobs/8914315-werkstudent-in-legal-admin-support-w-m-d",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (legal)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "135c3c96e36bdc26"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Fachteam Bau m/w/d",
+   "company": "SPIE Transmission & Distribution GmbH - Geschäftsbereich High Voltage",
+   "location": "Berlin-Mahlsdorf, BE, Germany",
+   "url": "https://spie.dvinci-hr.com/de/jobs/53344/werkstudent-fachteam-bau-mwd-projekte-fur-den-ausbau-der-energieinfrastruktur",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, klima"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "working student (part-time) role"
+   ],
+   "key": "05c544160c1d8579"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Fachteam Bau m/w/d",
+   "company": "SPIE Germany Switzerland Austria GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://spie.de/karriere/stellenangebote/Werkstudent-Fachteam-Bau-m-w-d-2026-2477",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "parttime, contract",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, klima"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (bau)",
+    "working student (part-time) role"
+   ],
+   "key": "595c9bc10f982308"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent Übersetzung & Dokumentation (w/d/m)",
+   "company": "Im Team Produktmanagement",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209574",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d3e9e23ca24ca23f"
+  }
+ ]
+}
