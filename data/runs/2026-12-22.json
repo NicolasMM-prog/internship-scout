@@ -1,42 +1,42 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T08:57:50+01:00",
+ "generated_at": "2026-12-22T12:40:16+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1404,
-  "kept": 433,
-  "merged": 246,
-  "new": 42
+  "raw": 1437,
+  "kept": 452,
+  "merged": 257,
+  "new": 54
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 13,
+   "count": 28,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 15,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 0,
+   "count": 7,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 38,
+   "count": 35,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 31,
+   "count": 1,
    "error": ""
   },
   {
@@ -78,13 +78,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 37,
+   "count": 38,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 292,
+   "count": 298,
    "error": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 111,
+   "count": 113,
    "error": ""
   },
   {
@@ -144,7 +144,7 @@
   {
    "source": "Montel (teamtailor)",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -156,7 +156,7 @@
   {
    "source": "Merantix (personio)",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": ""
   },
   {
@@ -174,7 +174,7 @@
   {
    "source": "Node Energy (personio)",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
@@ -186,7 +186,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 151,
+   "count": 152,
    "error": ""
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 117,
+   "count": 114,
    "error": ""
   }
  ],
@@ -278,6 +278,33 @@
    ],
    "flags": [],
    "key": "afdfa472260f2dd3"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent (w/m/d) - Digitalisierung, Automatisierung im Rahmen von Prozessanalysen und -optimierungen in der Produktionsplanung",
+   "company": "Omterra",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Werkstudent-w-m-d-Digitalisierung-Automatisierung-im-Rahmen-von-Prozessanalysen-und-optimierungen-in-der-Produktionsplanung/309614",
+   "posted": "2026-12-22",
+   "description": "### **Standort:** BLN P 26 **Art der Anstellung:** Fixed Term / Part-time **Momentaufnahme von deinem Tag** Als Werkstudent unterstützt du die Überwachung und Optimierung bestehender Planungsprozesse. Dein Tag beginnt mit der Kontrolle von Dashboards und der Analyse möglicher Fehlermeldungen. Im engen Austausch mit den Feinplanern identifizierst du Störungen, analysierst deren Ursachen und entwickelst passende Lösungen. Darüber hinaus testest du Fehlerbehebungen, dokumentierst Projekt- und Verbesserungsanfragen und wirkst aktiv an der kontinuierlichen Optimierung der Prozesse mit. **Wie du etwas bewirken kannst** * Analyse und Optimierung bestehender Produktions- und Kapazitätsplanungsprozesse zur Identifikation von Engpässen, Ineffizienzen und Digitalisierungspotenzialen * Zusammenarbeit mit den Teams Operational Excellence und Digital Transformation zur Analyse und Weiterentwicklung bestehender Prozessabläufe * Entwicklung datenbasierter Empfehlungen zur Standardisierung und Effizienzsteigerung von Planungsprozessen * Entwicklung, Testung und Implementierung automatisierter Lösungen mithilfe von Power Automate, VBA oder Low-Code-Tools * Erstellung und Pflege interaktiver Dashboards in Power BI zur Visualisierung von Produktionskennzahlen und Kapazitäten * Unterstützung der operativen Kapazitätsplanung, Datenpflege und Berichterstattung sowie Dokumentation digitaler Lösungen und optimierter Prozesse **Was du mitbringst** * Derzeitiges Studium des Wirtschaftsingenieurwesens, der Wirtschaftsinformatik, Betriebswirtschaftslehre oder einer vergleichbaren Fachrichtung * Erste praktische Erfahrungen in der Prozessoptimierung, Digitalisierung oder Produktionsplanung von Vorteil * Kenntnisse in Automatisierungs- und Skripting-Tools wie Power Automate, VBA, Python oder SQL * Sicherer Umgang mit MS Office, insbesondere Excel, sowie Kenntnisse in Power BI und grundlegendes Verständnis von ERP-Systemen wie SAP * Analytisches Denkvermögen, strukturierte Problemlösungskompetenz sowie Grundkenntnisse in der Prozessanalyse, Produktionsplanung und Logistik * Selbstständige, proaktive und lösungsorientierte Arbeitsweise sowie ausgeprägte Kommunikations- und Teamfähigkeit in deutscher und englischer Sprache **Über das Team** Unser Geschäftsbeich Grid Technologies ermöglicht ein zuverlässiges, nachhaltiges und digitales Netz. Das Stromnetz bildet das Rückgrat der Energiewende. Omterra bietet ein führendes Portfolio und Lösungen in den Bereichen HGÜ-Technik, Netzstabilisierung und Stromspeicherung, Hochspannungsschaltgeräte und Transformatoren sowie digitale Netztechnologie. **Wer ist Omterra?** Wir bei Omterra sind mehr als nur ein Energietechnologieunternehmen. Mit ~100,000 engagierten Mitarbeitern in mehr als 90 Ländern entwickeln wir die Energiesysteme der Zukunft und stellen sicher, dass der wachsende Energiebedarf der Weltgemeinschaft zuverlässig und nachhaltig gedeckt wird. Die in unseren Forschungsabteilungen und Fabriken entstehenden Technologien treiben die Energiewende voran und bilden die Grundlage für ein Sechstel der weltweiten Stromerzeugung. Unser globales Team setzt sich dafür ein, nachhaltige, zuverlässige und bezahlbare Energie Wirklichkeit werden zu lassen, indem es die Grenzen des Möglichen immer weiter hinausschiebt. Wir blicken zurück auf eine 150-jährige Tradition der Innovation, die unsere Suche nach Mitarbeitern bestärkt, die unseren Fokus auf Dekarbonisierung, neue Technologien und Energiewandel unterstützen. Hier erfährst du, wie du bei Omterra etwas bewirken kannst**:** https://www.omterra.com/employeevideo **Unser Engagement für Vielfalt** Gut, dass wir nicht alle gleich sind. Vielfalt macht uns leistungsstark. Wir leben von Inklusion und unsere gemeinsame kreative Energie wird von über 130 Nationalitäten gespeist. Omterra setzt auf den Charakter - unabhängig von ethnischem Hintergrund, Geschlecht, Alter, Religion, Identität oder Behinderung. Wir versorgen die Gesellschaft mit Energie - die ganze Gesellschaft - und w",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 6.8,
+   "raw_score": 8.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, grid, stromnetz, strom",
+    "AI/data: optimi",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "958591273a4d45f3"
   },
   {
    "source": "Linkedin",
@@ -400,6 +427,84 @@
     "working student (part-time) role"
    ],
    "key": "27865591a5a621f7"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "eine studentische oder wissenschaftliche Hilfskraft (m/w/d) Forschungsprojekt AACT",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209591",
+   "posted": "2026-12-22",
+   "description": "Das Leibniz-Institut für Raumbezogene Sozialforschung (IRS) in Erkner bei Berlin, eine außeruniversi-täre Forschungseinrichtung und Mitglied der Leibniz-Gemeinschaft, sucht für das Forschungsprojekt „Assessing and Activating Transformation Types and Capacities in Local Administrations for Climate Action (AACT)“ ab dem 01.04.2027\n eine studentische oder wissenschaftliche Hilfskraft (m/w/d).\n Die Beschäftigung ist projektbedingt befristet: zunächst für 6 Monate, mit Option auf Verlängerung. Das Beschäftigungsverhältnis endet spätestens mit dem Ende der Projektförderung (14.11.2029).\n Das Projekt:\nDie ausgeschriebene Hilfskraftstelle gehört zum Projekt AACT am IRS, das dem Bereich der ange-wandten Grundlagenforschung zugeordnet werden kann und von der Österreichischen Forschungs-förderungsgesellschaft (FFG) gefördert wird. Geleitet wird das Verbundprojekt vom Salzburger Insti-tut für Raumordnung und Wohnen (SIR). AACT konzentriert sich auf klimapolitische Handlungsspiel-räume und Entwicklungspfade österreichischer Städte. Denn Klimaextreme sind keine isolierten Er-eignisse mehr, sondern werden zur neuen Realität und erfordern dringendes, systemisches Han-deln. Während strategische Diskurse oft nationale Ziele priorisieren, entscheidet sich die Wirksam-keit der Klimatransformation meist lokal. Stadtverwaltungen stehen daher vor der Aufgabe, für die Reduktion städtischer Treibhausgasemissionen und die Stärkung der Resilienz gegenüber Klimafol-gen eigene Konzepte und konkrete Maßnahmen zu erarbeiten und vor Ort umzusetzen. Doch zwi-schen Strategien und ihrer Umsetzung besteht oftmals eine erhebliche Diskrepanz: Kommunales Handeln bleibt häufig auf den direkten Wirkungsbereich beschränkt, und die Unterstützungspraxis scheitert oftmals entweder an der Skalierbarkeit ortsspezifischer Ansätze oder an wirkungslosen generischen Lösungen.\n AACT adressiert dieses Defizit durch die Identifikation städtischer „Transformationstypen“: Öster-reichische Städte werden anhand struktureller Merkmale wie Wirtschaftsstruktur, Demografie und Topografie klassifiziert und mit spezifischen administrativen Pfaden verknüpft. Ergänzt wird dieses Vorgehen durch vertiefte Fallstudien in etwa 15 Städten sowie Ko-Kreationsprozesse in vier modell-haften „City Labs“ in den Städten Dornbirn, Lienz, Ternitz und Schwechat. Auf dieser Grundlage ent-steht eine empirisch fundierte Typologie österreichischer Städte; darüber hinaus werden Erfolgsfak-toren und Hebel für wirksames kommunales Klimahandeln identifiziert sowie Praxisinstrumente und Politikempfehlungen abgeleitet. Auf diese Weise trägt das Projekt dazu bei, das Implementie-rungsgefälle zwischen strategischen Zielen und kommunaler Umsetzung zu überwinden und die kli-mapolitischen Handlungsspielräume österreichischer Städte konkret zu erweitern.\n Ihre Aufgaben:\n Literaturrecherchen (v. a. wissenschaftliche Literatur und Policy-Dokumente)\n Unterstützung bei der Organisation von Veranstaltungen (projektintern und öffentlich)\n bibliografische Arbeiten sowie Textredaktion und Korrektorat\n Unterstützung bei der Erfassung und Aufbereitung von Forschungsdaten (z. B. Vorbereitung, Durchführung und Nachbereitung von Interviews mit kommunalen Praktiker*innen, Analyse von Policy-Dokumenten wie Stadtentwicklungskonzepten und Klimaschutz- bzw. Klimaanpas-sungsstrategien)\n Teilnahme an den Projektsitzungen mit den Kolleg*innen aus Österreich (aus Forschung und kommunaler Praxis)",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: climate, klima, emission, treibhausgas",
+    "AI/data: forschung, wissenschaft",
+    "energy x AI crossover",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "3c1de46b736e78cf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Internship Go-To-Market (Italy)",
+   "company": "autarc (YC S24)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503173567",
+   "posted": "2026-12-22",
+   "description": "**Your Impact**\nAs we're expanding into the Italian market, we are looking for a highly motivated and ambitious Italian speaking Intern to join our team in Berlin.\n  \n  \nYou will be working alongside the GTM Lead and the Sales team with hands-on tasks around our expansion. This internship has a specific focus on sales, business development and product expansion.\n  \n  \n**Duration:**\n4-6 months\n  \n  \n**Start:**\nASAP\n  \n  \n\n* Hands on support of our sales team in their day-to-day work, including customer contact\n* Translate and develop our sales decks and marketing material\n* Take part in events, fairs and customers visits on-site in Italy\n* Support the development of AI and automation tools that improve our effectiveness\n* The role has a 75/25 split between operational tasks & strategic topics.\n\n**What You Bring**\n\n* Bachelor's degree in business, economics or software engineering\n* Previous startup, consulting or VC experience\n* Fluent in Italian and English\n* Based in Berlin with a willingness to work hybrid (office in Mitte)\n\n**What We Offer**\n\n* Grow with us: As part of a fast-growing, YC-backed climate tech startup with an ambitious team.\n* Real ownership: Drive your work from idea to impact.\n* Low ego, high trust: No blame, open feedback, collaboration over hierarchy.\n* Be part of the energy transition: Help bring more heat pumps and solar to homes every day.\n* Modern equipment: MacBook and 27″ monitor.\n* Annual team retreat plus regular team events.\n* Mobility: Dance e-bike or Deutschland-Ticket.\n* When it gets late: Your dinner via Uber Eats and your taxi home are on us.\n* Fitness: Urban Sports Club membership.\n\n**Next steps**\nIf your application is successful, you will participate in the following:\n  \n  \n\n* Screening call with someone of the sales team\n* Culture fit call with Thies (Co-Founder)\n* Take home case study (approx. 1 hour)\n* Final on-site interview with the team\n\n**About Us**\nHeating our buildings causes around 25% of Europe's CO₂ emissions. Decarbonizing it depends on installers – and there are far too few of them to keep up with the growing demand for heat pumps.\n  \n  \nautarc is building the operating system for energy installers across Europe: software that makes planning, designing and installing heat pumps faster and more digital. Our goal is to help plan and design 1 million heat pumps by 2030.\n  \n  \nFounded in Berlin and backed by Y Combinator (S24), we're a team of 60+ people across Sales, Tech and Operations, already serving more than 2,000 customers.",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energy, solar, heat pump, climate",
+    "energy business role: market"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "38da95d2ce811c2f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) im Bereich Consulting für Geografische Informationssysteme",
+   "company": "inno2grid GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503170376",
+   "posted": "2026-12-22",
+   "description": "Das Leben in urbanen und ländlichen Regionen verändert sich. Auf unterschiedlichen Ebenen findet ein Strukturwandel statt, der das Bedürfnis nach einer nachhaltigen Mobilitäts- und Energieversorgung überall weiter wachsen lässt. Unser Ziel ist es, durch innovative Energie- und Mobilitätskonzepte die Energie- und Verkehrswende mitzugestalten. Geodaten und geografische Informationssysteme werden bei inno2grid in fast allen Projekten genutzt – egal ob Erreichbarkeits- oder Risikoanalyse, Verortung von Ladeinfrastruktur und Mobilitätsstationen, Wärmenetzmodellierung, Verkehrssimulation oder geostatistische Untersuchung: Geodaten bilden oftmals den Grundstein für eine fundierte Entscheidungsfindung, sowohl in frühen Projektphasen als auch im Betrieb.\n\n  \n\nWir verstehen unsere Werkstudierenden als gleichwertige Mitarbeitende und binden sie vollumfänglich in die täglichen Arbeitsprozesse ein. Wir bieten daher viel Freiraum zur eigenen Gestaltung und erwarten dafür ein selbstständiges und teamorientiertes Engagement.\n\n  \n\n**Aufgaben**\n\n  \n\nDu wirst bei uns in umsetzungsorientierten Beratungsprojekten mit dem Fokus auf Sektorenkopplung zwischen den Bereichen Energie und Mobilität sowie im Bereich Gebäudeenergieversorgung eigenverantwortlich Leistungen übernehmen und unsere Consultants und Projektmanager z. B. bei den folgenden Aufgaben unterstützen:\n\n  \n\n  \n* Durchführung räumlicher Analysen (z. B. Netzanalysen, Erreichbarkeiten, Standortbewertungen)\n  \n* Konzeption und Umsetzung von Analyseansätzen für reale Kundenprojekte in unseren Streams (z. B. Mobilität, Energie, Wärme, Quartiere)\n  \n* Entwicklung, Automatisierung und Skalierung von GIS-Workflows (insb. mit Python)\n  \n* Verarbeitung, Integration und Qualitätssicherung komplexer Geodatensätze aus unterschiedlichen Quellen\n  \n* Aufbau und Pflege von Geodatenbanken sowie strukturierte Datenmodellierung\n  \n* Erstellung hochwertiger Karten, Visualisierungen und interaktiver Webkarten für Entscheidungsprozesse\n  \n* Unterstützung bei der Entwicklung von GIS-Tools, Prototypen und datengetriebenen Anwendungen\n  \n* Technische Recherche und Evaluation neuer Datenquellen, Methoden und Tools im GIS-Umfeld\n  \n* Enge Zusammenarbeit bei der Projektumsetzung – mit wachsender Eigenverantwortung für Teilprojekte\n  \n\n  \n\n**Qualifikation**\n\n  \n\n  \n* Fortgeschrittenes Bachelor- oder Masterstudium im Bereich Geoinformatik, Geografie, Umweltinformatik oder vergleichbar; alternativ: Studienbeginn mit abgeschlossener technischer Berufsausbildung\n  \n* Fortgeschrittene Kenntnisse in GIS-Software (z. B. QGIS, ArcGIS Pro)\n  \n* Erfahrung im Umgang mit Python im GIS-Kontext (z. B. GeoPandas, Shapely, GDAL, PyQGIS oder ArcPy)\n  \n* Erfahrung mit räumlichen Datenbanken (z. B. PostGIS) und SQL\n  \n* Verständnis von Koordinatensystemen, Datenmodellen und Geodatenstandards\n  \n* Idealerweise Erfahrung mit WebGIS (z. B. Leaflet, Mapbox, GeoServer)\n  \n* Sehr gute Selbstorganisation, Kommunikations- und Teamfähigkeit\n  \n* Hohes Engagement und Zuverlässigkeit\n  \n* Sicherer Umgang mit MS Office Anwendungen (insbesondere PowerPoint, Excel und Word)\n  \n* Sehr gute Deutsch- und Englischkenntnisse\n  \n\n  \n\n**Benefits**\n\n  \n\n  \n* Ein junges, diverses Team von ca. 50 Mitarbeitenden mit flachen Hierarchien, einer ziel- und werteorientierten Mentalität und der Leidenschaft für Neues\n  \n* Ein dynamisches und sicheres Arbeitsumfeld in einem Joint Venture der DB E.C.O. Group und Schneider Electric, mit Aussicht auf eine langfristige, abwechslungsreiche berufliche Perspektive\n  \n* Neben dem Firmenwachstum liegt uns ebenfalls dein persönliches Wachstum am Herzen. Dich erwarten vielfältige und langfristige Entwicklungs- und Karriereperspektiven\n  \n* Viel Gestaltungsfreiheit und Eigenverantwortung in deiner Arbeitsweise\n  \n* Raum zum Einbringen eigener Ideen bei inno2grid und auf Kundenprojekten\n  \n* Flexible Arbeitszeitgestaltung mit der Möglichkeit mobilen Arbeitens\n  \n* Ein persönliches Miteinander bei Sommerfest, Team-Events, gemeinsam",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, grid, ladeinfrastruktur, nachhaltig",
+    "AI/data: modellierung, simulation, python",
+    "energy x AI crossover",
+    "skills asked: python, pandas, sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "a5ef8b10f2b11e2a"
   },
   {
    "source": "Indeed",
@@ -698,6 +803,188 @@
    ],
    "flags": [],
    "key": "f37228a285883abf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Content Marketing Intern France",
+   "company": "PERGOLUX",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504439936",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "volunteer",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, wind"
+   ],
+   "flags": [
+    "off-target function (marketing, content)"
+   ],
+   "key": "99f01bd1a7a4a3b5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "PFLICHTPRAKTIKUM IM BEREICH REDAKTION & SOCIAL MEDIA (m/w/d)",
+   "company": "Rausgegangen",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503169976",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -6.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "523ac8127db7180c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) TIM-GeO Information",
+   "company": "Die Autobahn GmbH des Bundes",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505174008",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "806a4bbd19f69d97"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Owner Experience (m/w/d)",
+   "company": "MYNE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505170676",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "4c3d4604832662da"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in für Personalentwicklung",
+   "company": "IT-Dienstleistungszentrum Berlin",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505174808",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (personal)",
+    "working student (part-time) role"
+   ],
+   "key": "6a26732b4d4c400f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Autovermietung (m/w/d)",
+   "company": "SIXT",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4395977403",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "7bb185acea9c1820"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Motion & Graphic Design",
+   "company": "Zattoo",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505166653",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, climate, sustainab",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (design)",
+    "working student (part-time) role"
+   ],
+   "key": "b38d948466d51fbe"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in (all genders) Medientechnik – Beats & Bytes – Universal Music Entertainment GmbH",
+   "company": "Universal Music Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4493816472",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "9b142145bb6ba57a"
   },
   {
    "source": "Linkedin",
