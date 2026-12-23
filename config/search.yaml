@@ -100,6 +100,7 @@ companies:
   - {name: "Juna AI", kind: personio, slug: "juna-ai", tier: priority}       # AI agents for industrial decarbonisation
   - {name: "Merantix Momentum", kind: personio, slug: "merantix-momentum", tier: watch}
   - {name: "Agora Think Tanks", kind: personio, slug: "agora-thinktanks", tier: watch}  # Agora Energiewende/Industry, energy policy
+  - {name: "dida", kind: personio, slug: "dida", tier: watch}               # Berlin ML company (CV, NLP)
   - {name: "terralayr", kind: personio, slug: "terralayr", tier: watch}       # battery flexibility, energy finance
   - {name: "Doctolib", kind: ashby, slug: "doctolib", tier: watch}           # AI engineer interns in Berlin
 
