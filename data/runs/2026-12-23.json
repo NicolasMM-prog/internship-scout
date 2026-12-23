@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:46:03+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1326,
+  "kept": 368,
+  "merged": 230,
+  "new": 25
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 17,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 33,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 37,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 299,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 109,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 23,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 337,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 152,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 115,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4483857194",
+   "posted": "2026-12-22",
+   "description": "Für unseren Geschäftsbereich\n**Consulting**\nsuchen wir dich\n**zum nächstmöglichen Zeitpunkt**\nals\n**Praktikant / Werkstudent Financial Services Assurance – Finance, Reporting & Sustainability.**\n\n**Das erwartet dich**\n\n**Wirtschaftsprüfung**\n- Du begleitest Prüfungsteams bei ihrem Einsatz bei unseren Mandanten, um Teile der Jahres- und Konzernabschlüsse bei nationalen und internationalen Banken, Vermögensverwaltern und Versicherungen zu prüfen.\n\n**Expertise**\n- Du beschäftigst dich intensiv und praxisnah mit nationalen und internationalen Standards im Kontext von externen Berichten sowie Regelungen zur Nachhaltigkeitsberichterstattung.\n\n**Weiterentwicklung**\n– Dein erfahrenes Team coacht dich intensiv und unterstützt dich fortlaufend, damit du selbstständig eigene Prüffelder bearbeiten kannst.\n\n**Vielfältigkeit**\n- Im Austausch mit unseren Kunden profitierst du von der digitalen Arbeitswelt und nutzt ein breites Spektrum innovativer Technologien (u.a. AI-Anwendungen) und nimmst so aktiv an der Transformation der Finanzwirtschaft teil.\n\n**Das bringst du mit**\n\n* Studium der Wirtschaftswissenschaften, Naturwissenschaften bzw. vergleichbare Fachrichtung mit Schwerpunkt Wirtschaftsprüfung, Accounting oder Finance.\n* Du studierst mindestens im zweiten Semester oder befindest dich in einem Gap Year zwischen Bachelor und Master.\n* Du interessierst dich für Prüfungs-, Reporting- und Sustainability-Themen und bringst bereits erste praktische Erfahrungen durch Praktika, Werkstudierendentätigkeiten oder Projektarbeit in den Bereichen Wirtschaftsprüfung, Banken, Vermögensverwaltern oder Versicherungen mit.\n* Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift runden dein Profil ab\n\n**Deine Benefits**\n\n**Kultur**\n\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n\n**Flexibilität**\n\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n\n**Masterförderung**\n\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.\n\n**KiT**\n\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten.\n\n**Das ist noch nicht alles**\n– Wir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, smarte Lösungen zu finden, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Als Teil unseres FS Technology & Process Risk Teams (kurz FS TPR) unterstützt du in der Prüfung und Beratung der IT-Systeme und IT-Prozesse unserer Mandanten der Finanz- und Versicherungsbranche. Zu unseren Kernthemen zählen u.a. die Umsetzung regulatorischer Anforderungen an die IT, die Begleitung großer Transformationsprojekte, die Sicherheit von Payment Systemen sowie das Management und die Analyse von Daten. Moderne Technologien rund um Artificial Intelligence oder Process Mining sowie Marktentwicklungen wie Kryptowährungen begleiten dich ebenfalls auf unseren Projekten.\n\n**Kontakt**\n\nDu hast Fragen zu dieser Position oder deiner Bewerbung?\n\nMelde dich gerne bei\n**uns**",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "energy: sustainab",
+    "energy business role: finance, financ",
+    "AI/data: ai, artificial intelligence",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "c584e1c5bb49f56a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant / Werkstudent Financial Services Consulting - Finance, Reporting & Sustainability (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4486592489",
+   "posted": "2026-12-22",
+   "description": "Für unseren Geschäftsbereich\n**Consulting**\n\nsuchen wir dich \n**nächstmöglichen Zeitpunkt**\nals\n**Praktikant / Werkstudent Financial Services Consulting – Finance, Reporting & Sustainability (w/m/d).**\n\n**Das erwartet dich**\n\n**Beratung**\n– Du wirst in spannende Beratungsprojekte für Banken, Versicherungen und Vermögensverwalter eingebunden\n\n**Support**\n- Du unterstützt dein Team bei Beratungsprojekten in den Themengebieten Finance, Reporting und Sustainability. Diese beinhalten: CFO Strategy, Performance Management & Steering, Financial- und Sustainability-Reporting, Sustainability sowie die Beratung von Versicherern zu regulatorischen Themen sowie Risikoaspekten.\n\n**Vielfältigkeit**\n- Im Austausch mit unseren Kunden profitierst du von der digitalen Arbeitswelt und nutzt ein breites Spektrum innovativer Technologien (u.a. AI-Anwendungen) und nimmst so aktiv an der Transformation der Finanzwirtschaft teil.\n\n**Organisation**\n- Unterstützung sowie Planung und Organisation von Kundenterminen und Projekten, Meetings und Workshops.\n**Das bringst du mit**\n\n* Studium der Wirtschaftswissenschaften, Naturwissenschaften bzw. vergleichbare Fachrichtung mit wirtschaftlichem Bezug idealerweise mit dem Schwerpunkt auf den Finanzsektor.\n* Du studierst mindestens im dritten Semester oder befindest dich in einem Gap Year zwischen Bachelor und Master.\n* Du interessierst dich für Transformations-, Reporting- und Sustainability-Themen und bringst bereits erste praktische Erfahrungen durch Praktika, Werkstudierendentätigkeiten oder Projektarbeit in den Bereichen Beratung, Banken, Vermögensverwaltern oder Versicherungen mit.\n* Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift runden dein Profil ab.\n\n**Deine Benefits**\n\n**Kultur**\n– Wir möchten, dass du dich bei uns wohl fühlst. Deshalb pflegen wir eine offene und moderne Unternehmens- sowie Führungskultur, in der wir geleistete Arbeit gemeinsam anerkennen und feiern.\n  \n\n**Flexibilität**\n\n– In Abstimmung mit deinem Team erwartet dich ein Mix aus gemeinsamen Bürotagen und Home Office. Dabei gibt es keine Kernarbeitszeiten – im Rahmen der betrieblichen Anforderungen und arbeitsrechtlichen Vorgaben kannst du deine Arbeitszeit flexibel gestalten. Zusätzlich hast du die Möglichkeit, temporär in über 40 Ländern zu arbeiten.\n\n**Masterförderung**\n– Durch unsere interne Academy, internationale Erfahrungen durch Secondments und kontinuierliches Mentoring entwickelst du dich stetig weiter. Darüber hinaus bieten wir die Möglichkeit einer Masterförderung für Examensmaster und Spezialisierungsmaster an.\n  \n\n**KiT**\n– Mit unserem Programm \"Keep in Touch\" (KiT) bleiben wir auch nach Praktikumsende mit unseren Praktikant:innen und Werkstudierenden in Kontakt und bieten dir viele Vorteile, wie z.B. exklusive Einladungen zu Seminaren und Workshops sowie umfangreiche Informationen zu den Einstiegsmöglichkeiten. \n  \n\n**Das ist noch nicht alles**\n– Wir möchten ein positives Arbeitsumfeld schaffen: Ein Umfeld, in dem flexibles und kreatives Arbeiten möglich ist, in dem Arbeit anerkannt und Leistung honoriert wird und auf das wir stolz sind. Alle Benefits findest du auf unserer Karriereseite.\n\nBei PwC Deutschland arbeiten wir daran, entscheidende Herausforderungen zu lösen, nachhaltige Ergebnisse zu schaffen und das Vertrauen in die Wirtschaft und Gesellschaft auszubauen. Dabei schaffen wir auf Grundlage unserer Werte eine positive Arbeitsatmosphäre, in der individuelle Bedürfnisse und gegenseitige Rücksichtnahme im Vordergrund stehen und Freiraum für deine Entwicklung und Entfaltung geschaffen wird. In unserem weltweiten Netzwerk kannst du als Individuum wachsen, tragfähige Beziehungen aufbauen und wirklich Einfluss nehmen. PwC steht für Vielfalt - überzeuge dich davon, wie viele unterschiedliche Persönlichkeiten bei PwC Deutschland zusammenkommen.\n\n**Kontakt**\n\nDu hast Fragen zu dieser Position oder deiner Bewerbung?\n\nMelde dich gerne bei \n**uns**\nunter \n**+49 69 9585-2222**\n.",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.3,
+   "raw_score": 7.0,
+   "tier": "top",
+   "reasons": [
+    "energy: sustainab",
+    "energy business role: finance, financ",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "4d95b8e759ea11e5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Analysen und Netzberechnung für Konzepte der Systemführung (m/w/d)",
+   "company": "50Hertz Transmission GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504487668",
+   "posted": "2026-12-22",
+   "description": "**Stellen-ID: 11808 / Befristet / Start: Zum nächstmöglichen Zeitpunkt**\n**Entwickle gemeinsam mit uns Lösungen für die Stromversorgung von heute und morgen**\n**Das macht diesen Job für mich interessant:**\n50Hertz treibt die Energiewende voran und sorgt gleichzeitig dafür das einer großer Teil Deutschlands durchgängig mit Strom versorgt wird. Die Transformation unseres Stromnetzes hin zu einer nachhaltigen Energieversorgung sorgt immer wieder zu Herausforderungen. In unserem Team kannst du Hands-On Lösungen für die spannenden Herausforderungen der Energiewende mit uns zusammen lösen. Du bist also nah dabei, wenn es darum geht die Konzepte für die sichere Stromversorgung in die Tat umzusetzen.\n  \n  \n**Deine Aufgaben**\n\n* Du unterstützt bei der Durchführung von Netzberechnungen wie Lastflussberechnung oder der Optimierung von Redispatch,\n* Du fertigst gewissenhaft in enger Abstimmung mit unserem Team Software-Entwicklungen durch, die den täglichen Netzbetrieb sichern,\n* Du analysierst eigenständig energiewirtschaftlicher Daten an und präsentierst diese in ansprechender Art und Weise.\n\n**Wir stellen uns vor, dass Du...**\n\n* Dein fortgeschrittenes Master- oder Bachelorstudium mit technischem, volkswirtschaftlichem oder ähnlichem Schwerpunkt engagiert verfolgst (z.B. Ingenieurswissenschaften, Wirtschaftsingenieurwesen, Naturwissenschaften, Informatik),\n* Gute Kenntnisse in Python und objektorientierter Programmierung von Web-Applikationen vorweisen kannst und Clean Code sowie Git keine Fremdwörter für dich sind,\n* Ein technisches Grundverständnis und Interesse an neuen Technologien mitbringst,\n* Gerne teamorientiert und eigeninitiativ arbeitest und über eine analytische Denk- und strukturierte Arbeitsweise verfügst,\n* Eine starke Kommunikationsfähigkeit mitbringst,\n* Mobiles Arbeiten als flexible Ergänzung nutzt und dennoch regelmäßig im Büro präsent bist,\n* Über gute Deutsch- (mind. C1) und Englischkenntnisse (mind. B2) in Wort und Schrift verfügst.\n\n**Das Macht Deine Bewerbung Besonders Interessant Für Uns**\n\n* Idealerweise hast du bereits Erfahrung mit Netzberechnungen oder energiewirtschaftlicher Modellierung gesammelt,\n* Erste Erfahrungen mit der Analyse von großen Datenmengen und den mit verbundenen Programmen wie databricks lassen deine Bewerbung hervorstechen,\n* Umgang mit KI-Agenten, zur Codeentwicklung und Analyseunterstützung.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, energiewirtschaft, stromnetz, strom",
+    "AI/data: ki, optimi, modellierung, python",
+    "energy x AI crossover",
+    "priority company",
+    "skills asked: python, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "159cd6a31f33f1df"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Founders Associate - Marketing (m/w/d)",
+   "company": "Sunpeak Capital",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503196368",
+   "posted": "2026-12-22",
+   "description": "Rund 74 % aller CO₂-Emissionen in Deutschland entstehen im Zusammenhang mit der Energieproduktion, das sind über 543 Millionen Tonnen pro Jahr.\n\nUm die europäischen Klimaziele zu erreichen, müssen wir dieses Problem dringend und entschlossen angehen, und genau hier setzen wir bei Sunpeak Capital an.\n\nWir machen den Ausbau erneuerbarer Energien investierbar und verwandeln Photovoltaik, Batteriespeicher und Ladeinfrastruktur in renditestarke Investments. Unser Ansatz verbindet Klimaschutz mit finanzieller Intelligenz: ein echtes Win-Win für Umwelt und Investoren.\n\nMit unserer Kombination aus spezialisierten Beratungsprozessen, innovativen Investmentstrukturen und einem breiten Netzwerk aus Projektentwicklern ermöglichen wir privaten und unternehmerischen Investoren, den Energiewandel aktiv mitzugestalten, profitabel und nachhaltig.\n\nWir skalieren unser Modell konsequent innerhalb Deutschlands, dort, wo die Energiewende entschieden wird. Werde Teil unseres Teams und trage dazu bei, dass Kapitalströme dorthin fließen, wo sie größten Klimanutzen und echte Rendite erzeugen.\n\n**Aufgaben**\n\n**Deine Rolle**\n\nUnser Marketing haben die Gründer aufgebaut. Einiges läuft bereits, vieles existiert noch nicht. Du hilfst mit, daraus eine Growth-Maschine zu bauen: Du bekommst eigene Themen und Kanäle, setzt Tests selbst auf und lernst, wie man Lead-Volumen, Lead-Qualität und Akquisitionskosten steuert. Wir suchen keine Person, die Briefings abarbeitet, sondern jemanden mit Performance-Mindset, der Verantwortung übernimmt, sobald die Zahlen es hergeben.\n\n* **Growth-Strategie und Budget:**\n  Du arbeitest mit den Gründern am Marketing-Plan, hilfst bei Zielgruppen, Kanälen, Budgets und KPIs und hältst Soll gegen Ist nach.\n\n* **Performance-Marketing:**\n  Du arbeitest hands-on in unseren bezahlten Kampagnen, setzt neue Kampagnen und Zielgruppen auf, wertest sie aus und optimierst auf Lead-Qualität, nicht nur auf Volumen.\n* **Funnel und Conversion:**\n  Du baust und testest Landingpages und Funnels und sorgst dafür, dass Anzeige, Botschaft und Landingpage zusammenpassen.\n* **SEO und Content:**\n  Du koordinierst Agentur, Freelancer und Gastautoren, planst Themen mit und denkst Longform-Content so, dass daraus Shorts, Reels und Ads entstehen.\n* **Creatives:**\n  Du konzipierst Ads, Hooks und Skripte und drehst einfache Formate mit unseren Gründern. Der Schnitt läuft AI-gestützt.\n* **Newsletter und Lead Nurturing:**\n  Du entwickelst Segmentierung, Automationen und Inhalte entlang der Investor Journey mit weiter.\n* **Daten und Tracking:**\n  Du arbeitest mit HubSpot und unserem Marketing-Dashboard, hältst das Tracking sauber und machst sichtbar, welche Maßnahmen tatsächlich Investoren bringen.\n* **AI-First:**\n  Du arbeitest AI-first, bei Creatives, Schnitt, Artikeln, Reporting und Automatisierung. Das Budget für die passenden Tools stellen wir.\n* **Perspektive:**\n  Du arbeitest direkt mit den Gründern und siehst vom ersten Tag an, was deine Arbeit in den Zahlen bewegt. Wenn es für beide Seiten passt, ist der Einstieg in Vollzeit nach dem Praktikum oder deinem Abschluss das Ziel.\n\n**Qualifikation**\n\n* Du bist im Master (oder kurz davor bzw. gerade fertig) und willst ein Praktikum mit\n  **echter Verantwortung**\n  , mit Interesse, danach in\n  **Vollzeit**\n  einzusteigen\n* Du hast\n  **erste Praktika oder Werkstudentenjobs**\n  in Marketing, Growth, Business Development, Go-to-Market oder Demand Generation gemacht, idealerweise in einem Startup oder Scale-up\n* Du denkst in\n  **Zahlen**\n  : CPL, CTR und Conversion Rate sind für dich keine Buzzwords. Du setzt Tests sauber auf, wertest sie aus und ziehst Konsequenzen\n* Du hast ein\n  **Gespür für Hooks, Creatives und Storytelling**\n  und weißt, was auf Meta, YouTube, LinkedIn und Instagram funktioniert\n* Du arbeitest dich schnell in\n  **Photovoltaik, Batteriespeicher und die steuerliche Logik unserer Investments**\n  ein. Nur wer das Produkt versteht, kann dafür Marketing machen\n* **AI-Tools**\n  sind für dich in Conten",
+   "job_type": "",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, erneuerbar, photovolta, pv",
+    "energy business role: market",
+    "AI/data: ai, optimi",
+    "energy role at an AI company"
+   ],
+   "flags": [
+    "off-target function (marketing)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "facc11776c351ae4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Software-Engineering in der operativen Systemführung (m/w/d)",
+   "company": "50Hertz Transmission GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504482910",
+   "posted": "2026-12-22",
+   "description": "**Stellen-ID: 11810 / Befristet / Start: Zum nächstmöglichen Zeitpunkt**\n**Entwickle gemeinsam mit uns moderne Softwarelösungen, die unsere operativen Teams in der Systemführung täglich nutzen.**\n**Das macht diesen Job für mich interessant:**\n50Hertz treibt die Energiewende voran und hält gleichzeitig die Versorgungssicherheit auf hohem Niveau. In unserem Team arbeitest Du an den Tools, die jeden Tag von den Operatoren im Control Center genutzt werden. Du entwickelst webbasierte Anwendungen und Datenlösungen weiter und bekommst einen Einblick in die Arbeit am Puls der Energiewende.\n  \n  \nWerde Teil der operativen Systemführung und arbeite an der Erstellung von Tool basierten Lösungen für operative Herausforderungen zu aktuellen nationalen und internationalen Fragestellungen im Kontext der Energiewende.\n  \n  \n**Deine Aufgaben**\n\n* Analyse und Verbesserung bestehender operativer Tools und Prozesse im Kontext des europäischen Systembetriebs,\n* Gemeinsame Konzeption von Tool-lösungen zur Verarbeitung, Visualisierung und Koordinierung von Informationen und anderen Prozesswerten aus der operativen Betriebsplanung,\n* Enge Zusammenarbeit mit den Fachexpert\\*innen zur Analyse der Ergebnisse und Ableitung weiterer Schritte,\n* Selbständige Umsetzung der entwickelten Konzepte in einem bestehenden, web-basierten Python Framework und Koordinierung mit anderen Entwickler\\*innen und bestehenden Anwendungen.\n\n**Wir Stellen Uns Vor, Dass Du**\n\n* Dein fortgeschrittenes Master- oder Bachelorstudium mit technischem, volkswirtschaftlichem oder ähnlichem Schwerpunkt (z.B. Ingenieurswissenschaften, Wirtschaftsingenieurwesen, Naturwissenschaften, Informatik) engagiert verfolgst,\n* Gute Kenntnisse in Python und objektorientierter Programmierung von Web-Applikationen vorweisen kannst und Clean Code sowie Git keine Fremdwörter für dich sind,\n* Ein technisches Grundverständnis und Interesse an neuen Technologien mitbringst und gern mit Fachexpert\\*innen und weiteren Werkstudierenden zusammenarbeitest,\n* Mobiles Arbeiten als flexibel Ergänzung nutzt und dennoch häufig im Büro präsent bist,\n* Über gute Deutsch- (mind. B2) und Englischkenntnisse (mind. B2) in Wort und Schrift verfügst.\n\n**Das Macht Deine Bewerbung Besonders Interessant**\n\n* Erfahrung mit VBA(legacy), FastAPI, React, TypeScript, SQL oder der Entwicklung und Nutzung von REST-APIs,\n* Erfahrung mit Pytest, CI/CD, Docker, OpenShift, Airflow, Databricks oder Power BI,\n* Erste Berührungspunkte mit Confluence, Jira oder vergleichbaren Werkzeugen zur technischen Dokumentation und Arbeitsorganisation,\n* Interesse am europäischen Stromsystem, an Prozessdaten oder an den technischen Herausforderungen der Energiewende.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom",
+    "priority company",
+    "skills asked: python, sql, docker, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ef060cdb1b42b0cc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudentin Software Engineering in der Systemführung (m/w/d)",
+   "company": "50Hertz Transmission GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504489663",
+   "posted": "2026-12-22",
+   "description": "**Stellen-ID: 11809 / Befristet / Start: Zum nächstmöglichen Zeitpunkt**\nEntwickle gemeinsam mit uns moderne Softwarelösungen, die Analysen, Daten und operative Prozesse der Systemführung zuverlässig nutzbar machen.\n  \n  \n**Das macht diesen Job für mich interessant:**\n50Hertz treibt die Energiewende voran und hält gleichzeitig die Versorgungssicherheit auf hohem Niveau. In unserem Team arbeitest Du nicht nur an Konzepten, sondern setzt klar abgegrenzte Arbeitspakete selbst um. Du entwickelst webbasierte Anwendungen und Datenlösungen weiter, bringst Verbesserungen strukturiert über Git und Reviews ein und dokumentierst Ergebnisse so, dass sie im Team dauerhaft nutzbar bleiben.\n  \n  \n**Deine Aufgaben**\n\n* Hands-on-Entwicklung und Weiterentwicklung interner Webanwendungen und Analysetools für die Systemführung, mit Schwerpunkt auf Python sowie modernen Frontend-Technologien,\n* Umsetzung klar abgegrenzter Software-Arbeitspakete von der fachlichen Anforderung über Implementierung und Tests bis zur nachvollziehbaren Übergabe,\n* Entwicklung und Pflege von Backend-Funktionen, REST-APIs, Datenverarbeitung und benutzerfreundlichen Oberflächen, insbesondere mit FastAPI und React,\n* Analyse bestehender Anwendungen und Prozesse sowie Umsetzung einfacher, wartbarer Verbesserungen im Austausch mit Fachexpert\\*innen und Entwickler\\*innen,\n* Mitarbeit an Softwarequalität durch automatisierte Tests, Clean Code, Code Reviews, Git-basierte Zusammenarbeit und verständliche technische Dokumentation,\n* Strukturierung und Pflege von Entwicklungswissen, Anleitungen, Entscheidungen und Übergaben in Confluence, sodass Informationen schnell auffindbar und wiederverwendbar sind,\n* Unterstützung bei Organisation und Transparenz der Umsetzung, zum Beispiel durch Aufbereitung von Aufgaben, Statusständen, Testnachweisen und technischen Abhängigkeiten.\n\n**Deine Kompetenzen**\n\n* Du verfolgst ein Bachelor- oder Masterstudium, vorzugsweise in Informatik, Wirtschaftsinformatik, Ingenieurwissenschaften, Wirtschaftsingenieurwesen, Naturwissenschaften oder einer vergleichbaren Fachrichtung,\n* Du verfügst über gute praktische Kenntnisse in Python und hast bereits eigene Software, Webanwendungen oder Datenlösungen umgesetzt,\n* Grundlagen der objektorientierten Programmierung, sauberer Schnittstellen, automatisierter Tests und Versionsverwaltung mit Git sind Dir vertraut,\n* Du arbeitest strukturiert, eigeninitiativ und zuverlässig und kannst ein abgegrenztes Arbeitspaket nach der Einarbeitung selbstständig vorantreiben,\n* Du hast Freude daran, fachliche Anforderungen zu verstehen und sie in einfache, wartbare technische Lösungen zu übersetzen,\n* Du dokumentierst Ergebnisse klar und adressatengerecht und arbeitest gern mit Fachexpert\\*innen, Entwickler\\*innen und weiteren Werkstudierenden zusammen,\n* Du kombinierst Mobiles Arbeiten als flexible Ergänzung und bist dennoch regelmäßig im Büro präsent bist,\n* Du verfügst über gute Deutsch- und Englischkenntnisse in Wort und Schrift, jeweils mindestens B2.\n\n**Kein Muss, aber von Vorteil**\n\n* Erfahrung mit FastAPI, React, TypeScript, SQL oder der Entwicklung und Nutzung von REST-APIs,\n* Erfahrung mit Pytest, CI/CD, Docker, OpenShift, Airflow, Databricks oder Power BI,\n* Erste Berührungspunkte mit Confluence, Jira oder vergleichbaren Werkzeugen zur technischen Dokumentation und Arbeitsorganisation,\n* Interesse am europäischen Stromsystem, an Prozessdaten oder an den technischen Herausforderungen der Energiewende.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom",
+    "priority company",
+    "skills asked: python, sql, docker, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "342578f1de1ec495"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Data Analytics (m/w/d)",
+   "company": "Bundesdruckerei-Gruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4496346358",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.0,
+   "raw_score": 2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data analy, analytics",
+    "skills asked: python"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6b168bce512bd5d2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "EY-Parthenon Praktikant Strategy - Life Science (w/m/d)",
+   "company": "EY-Parthenon",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487901822",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.4,
+   "raw_score": 1.9,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "acb6e64f1d97365b"
+  },
+  {
+   "source": "Indeed",
+   "title": "Internship in Accounts Payable (m/f/d)",
+   "company": "KWS Group",
+   "location": "Berlin, BE, Germany",
+   "url": "https://career012.successfactors.eu/career?company=kwssaatse&career_ns=job_listing&career_job_req_id=17159&lang=en_US&jobPipeline=Indeed",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, data analy, analytics",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "65051bfcbc2632b8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Digital Transformation (m/w/d)",
+   "company": "Deloitte Digital",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505473757",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.2,
+   "raw_score": 0.9,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "e1534c5d7e140f0f"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikant Digital Transformation (m/w/d)",
+   "company": "Deloitte",
+   "location": "Berlin, BE, Germany",
+   "url": "https://job.deloitte.com/job-praktikant-digital-transformation-mwd-_49776?utm_source=indeed&utm_medium=organic&utm_campaign=9&utm_content=ad::1239751__k::9__p::category_d__b::9__j::49776__ex::0__pid::0",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 1.2,
+   "raw_score": 0.9,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "42f22b792f7a8235"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Architecture & Integrated Planning Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
+   "company": "Tesla Automation SE & Co. KG",
+   "location": "Grünheide, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505196493",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "5b9816cda0b71272"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Visiting Founders Associate - Sales (m/w/d)",
+   "company": "Sunpeak Capital",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503504035",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, erneuerbar, photovolta, batterie",
+    "AI/data: ai, optimi",
+    "energy role at an AI company"
+   ],
+   "flags": [
+    "off-target function (sales)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "2e8cf9664f6a0070"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (f/m/d)",
+   "company": "pv magazine Global",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503514181",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, pv, solar, storage"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "cd03d9c644b6eeb4"
+  },
+  {
+   "source": "career page (Doctolib)",
+   "title": "Praktikum Product Marketing (x/f/m)",
+   "company": "Doctolib",
+   "location": "Berlin, remote",
+   "url": "https://jobs.ashbyhq.com/doctolib/fa2db303-a58f-42b6-885f-b36ba6773683",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "Intern",
+   "sources": [
+    "career page (Doctolib)"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "may require 6+ months"
+   ],
+   "key": "e4ecbfaf8ef62342"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Internship Procurement Services with French or Dutch (m/f/d)",
+   "company": "BASF",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4486245865",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -6.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (procurement)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "bca3ef2080867a15"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum: Content Creation & Community Management (Social Media) (m/w/d)",
+   "company": "tara",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505186469",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media, content)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "unpaid"
+   ],
+   "key": "f1f977a792858742"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant*in Business Development (m/w/d)",
+   "company": "Henning Larsen",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504483451",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.2,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "869c838c03a748df"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Technical Sales Intern - Summer Internship - Germany",
+   "company": "Cisco",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505418993",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "e916205e327b6abe"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Sales Intern - Summer Internship - Germany",
+   "company": "Cisco",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505429405",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)"
+   ],
+   "key": "558820a3c92a0fac"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (m/w/d) – M&A & Buy-and-Build",
+   "company": "AEM Unternehmerkapital GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504456795",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b688ed8411599466"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Category Planning Intern Sports (all genders)",
+   "company": "Zalando",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503530010",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "33de94a4ac0893da"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Personal Training & Studio Experience (m/w/d)",
+   "company": "Biting Bit GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=2d73d0ec0fdde890",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (personal)",
+    "working student (part-time) role"
+   ],
+   "key": "16e0882eb16ecb77"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+   "company": "Ramboll",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168581918-werkstudent-in-verkehrsanlagenplanung-m-w-d-",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, klima, nachhaltig"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "working student (part-time) role"
+   ],
+   "key": "ebfb13746f4ac05c"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Studentische Beschäftigung mit 40 Monatsstunden",
+   "company": "Fakultät III - Prozesswissenschaften, Fakultätsservicecenter III - Referat für Studium und Lehre",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209573",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d4bd9a5ec73d3195"
+  }
+ ]
+}
