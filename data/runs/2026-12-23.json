@@ -1,12 +1,12 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T08:52:20+01:00",
+ "generated_at": "2026-12-23T12:31:53+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1449,
-  "kept": 475,
-  "merged": 272,
-  "new": 36
+  "raw": 1425,
+  "kept": 446,
+  "merged": 277,
+  "new": 52
  },
  "health": [
   {
@@ -24,37 +24,37 @@
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 0,
+   "count": 17,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 37,
+   "count": 7,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 32,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 19,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "error": ""
   },
   {
@@ -66,7 +66,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
@@ -78,7 +78,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 1,
+   "count": 31,
    "error": ""
   },
   {
@@ -108,19 +108,19 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 299,
+   "count": 302,
    "error": ""
   },
   {
    "source": "Fraunhofer (career site)",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": ""
   },
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 110,
+   "count": 109,
    "error": ""
   },
   {
@@ -138,7 +138,7 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 337,
+   "count": 338,
    "error": ""
   },
   {
@@ -186,13 +186,13 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 152,
+   "count": 151,
    "error": ""
   },
   {
    "source": "Engelhart (greenhouse)",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -234,11 +234,39 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 115,
+   "count": 116,
    "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Sales Operations – AI & Automation (m/w/d)",
+   "company": "thermondo",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503587874",
+   "posted": "2026-12-23",
+   "description": "**Wir suchen**\n\n…Dich, als\n**Werkstudent Sales Operations – AI & Automation (m/w/d)**\n, um gemeinsam mit uns bei thermondo einen wichtigen Beitrag zur Klimaneutralität zu leisten. Mit Deinem Interesse an erneuerbaren Energien und Deiner Identifikation mit unseren Werten, unser Wort zählt, jeden Tag besser und zusammen stärker, schaffst Du einen echten Mehrwert für uns alle.\n\n**Wenn Du daran Spaß hast**\n\n* das Onboarding neuer Seller einfacher zu machen: Abläufe festhalten (Einladungen, Slot-Planung, Checklisten, Material) und wiederkehrende Schritte mit KI und kleinen Automatisierungen abkürzen\n* Vertriebsprozesse aufzunehmen und zu dokumentieren sowie Auswertungen zu Funnel, Conversion, Storno und Starts neuer Seller mit KI vorzubereiten\n* beim Bauen und Testen von KI-Agenten und Automatisierungen mitzuwirken (Claude, Langdock, n8n), Fehler zu finden, bevor sie beim Vertrieb ankommen, und ein eigenes kleines KI-Projekt pro Halbjahr umzusetzen, dessen Ergebnis vorzeigbar ist\n* Seller und Teamleads auf neue KI-Werkzeuge einzuschulen: kurze Anleitungen schreiben, Fragen beantworten, Feedback einsammeln und Ideen für neue Anwendungsfälle mitbringen\n* im Tagesgeschäft mit anzupacken (Kohorten vorbereiten, Einladungen, Material, manuelle Sales-Ops-Aufgaben) und dabei zu notieren, was sich als Nächstes automatisieren lässt\n\n**Und Dich hier wiedererkennst**\n\n* **Studium:**\n  Eingeschrieben mit Werkstudentenstatus, Fachrichtung offen, zum Beispiel Wirtschaft, Wirtschaftsinformatik, Data Science oder Informatik. Master im 1. bis 2. Semester oder Bachelor mit mindestens 18 Monaten Restzeit.\n* **KI im Alltag:**\n  Du nutzt ChatGPT, Claude oder Gemini regelmäßig, im Studium, im Job oder privat, und hast Lust, mehr daraus zu machen.\n* **Sorgfalt:**\n  Du schaust genau hin und prüfst Ergebnisse, auch die der KI, bevor sie weitergehen. Excel-Profi musst Du nicht sein, die Formeln schreibt die KI mit.\n* **Umsetzung:**\n  Du arbeitest Dich schnell in neue Tools ein, baust gern selbst etwas und arbeitest selbstständig.\n* **Kommunikation:**\n  Du erklärst Dinge verständlich und arbeitest gern mit vielen Menschen zusammen, von Seller bis Teamlead.\n* **Plus:**\n  Erste Erfahrung mit n8n, Make, Zapier oder Apps Script, mit Salesforce, Looker, SQL oder Python, oder Vertriebserfahrung aus einem Nebenjob. Vorkenntnisse in unseren Tools sind nicht nötig, die Einarbeitung machen wir.\n* **Sprachkenntnisse:**\n  Deutsch C1, Englisch B2.\n\n**Was wir Dir bieten**\n\n* Deine Leistung verdient Anerkennung, daher verdienst du bei uns ab\n  **15 Euro pro Stunde.\\***\n* Einen Job mit\n  **Sinn**\n  , einer klaren\n  **Vision**\n  und der seltenen Gelegenheit, mit einem der größten\n  **CleanTechs**\n  Deutschlands\n  **aktiv**\n  mitzugestalten.\n* Eine\n  **Unternehmenskultur**\n  , die Menschen\n  **quer durch die Gesellschaft**\n  zusammenbringt – unabhängig von Geschlecht, Herkunft, Alter oder Hintergrund.\n* Ein modernes Office mitten in Berlin-Kreuzberg mit\n  **Dachterrasse**\n  , in dem auch\n  **Hunde**\n  **willkommen**\n  sind.\n* Arbeite flexibel im\n  **Mobile Office**\n  und\n  **mindestens einen Tag im Büro**\n  .\n* Monatliche Unternehmensevents wie\n  **Lunch & Learn**\n  und\n  **Drinks & Action**\n  .\n* **Bilde Dich weiter!**\n  Regelmäßige Möglichkeiten für\n  **Trainings**\n  und\n  **Fortbildungen**\n  durch unser eigenes Learning & Development Team oder e\n  xterne Coaches.\n* **Corporate Benefits:**\n  Mitarbeiterrabatte bei über 100 Partner:innen.\n\n**Über uns**\n\nJede Bewerbung ist willkommen bei uns - unabhängig von Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion, Weltanschauung, Behinderung, Alter, sexueller Orientierung oder Identität. Wir sind überzeugt, jeder Mensch ist wertvoll und verdient eine faire Chance.\n  \nKein Haus gleicht dem anderen, aber für jeden von uns ist es ein Zuhause. Es steht für das, was uns ausmacht, was uns wichtig ist. Hier wollen wir seit jeher geborgen, sicher und ungestört sein.\n  \nAber wir glauben, beim eigenen Heim geht es künftig u",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.8,
+   "raw_score": 10.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, erneuerbar, photovolta, wärmepumpe",
+    "AI/data: ai",
+    "energy x AI crossover",
+    "on your watchlist",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "6b052a1b2adef9ac"
+  },
   {
    "source": "Web search",
    "title": "Machine Learning Working Student (all genders) - Hybrid, Berlin",
@@ -365,6 +393,55 @@
   },
   {
    "source": "Linkedin",
+   "title": "Working Student, AI Transformation (d/f/m)",
+   "company": "Kleinanzeigen",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505925500",
+   "posted": "2026-12-23",
+   "description": "**Job Description**\nKleinanzeigen is the leading online classifieds market in Germany. Users buy and sell on Germany's No. 1 for classifieds mainly second-hand. In this way they make an active contribution to more sustainability. On average, more than 55 million ads are available in numerous categories – from children's supplies to electronics and real estate. Kleinanzeigen also offers small and medium-sized businesses the opportunity to present their services online. Around 35 million users per month make Kleinanzeigen one of the most widely used websites in Germany. Kleinanzeigen was launched in September 2009 as eBay Kleinanzeigen. Since June 2021, the company has been part of Adevinta, a global provider of online classified ads. In May 2023, the name was changed to Kleinanzeigen.\n  \n  \nOur Verticals Business Unit is a cross-functional team of Business Development, Product & Tech, Marketing, Sales and further functions. We own two of the fastest growing categories across the marketplace end to end: Real Estate and Motors.\n  \n  \nAs our Working Student, AI Transformation, you build the AI agents and workflows that make our business unit faster, sharper and more effective. You own agents end to end: you identify the use case, build it, roll it out to the team, evaluate it and keep improving it. This is a hands-on builder role with real ownership. Your agents are used by the team every week, and you will see what they save and improve.\n  \n  \nThis is a hybrid role, our current office is in Berlin-Charlottenburg and we will be moving to Ostbahnhof area in Q1 2027. Our standard is three days a week in the office, and we have clear arrangements for part-time contracts and individual life situations. You report to the Business Development Owner RE & Motors.\n  \n  \nJob requirements\n  \n  \n\n* You are currently enrolled at a university in Berlin or Brandenburg in business, economics or a related field, with at least one year of studies remaining.\n* You have a genuine builder mindset and hands-on experience building AI agents, workflows and automations. You understand Generative AI, LLMs and modern AI tooling well enough to judge tools, agents and workflows yourself, not just manage them.\n* You have prior work experience in a high-paced tech company or a commercial business function, and you have taken AI use cases from pilot to production.\n* You take ownership, think in solutions and enjoy a fast-scaling environment where every day is different.\n* You communicate and present clearly, respectfully and honestly, and you enjoy working with people from all backgrounds. Business-fluent English is a must; fluent German is a big plus.\n\nJob responsibilities\n  \n  \n\n* Build AI workflows and systems for our cross-functional operating model, move them from pilot to live use that measurably saves time or improves results, and reshape workflows so the team works in an AI-augmented way.\n* Work hand in hand with Business, Product and Marketing on cross-functional projects and, together with your stakeholders, redesign project work and recurring processes in an innovative, AI-native way.\n* Bring a strong outside-in perspective: continuously scan the market for new technologies, tools and practices, test quickly what could create value for Kleinanzeigen, and translate emerging AI capabilities into practical opportunities.\n* Evaluate, select and implement AI tools, and make visible what each team builds and learns so progress compounds.\n* Be the business unit’s main point of contact for AI in cross-functional forums, representing our needs and priorities.\n* Be an active part of the Kleinanzeigen AI Champions community: exchange with other AI Champions and bring learnings and opportunities back into the business unit.\n* Support the Leadership Team with team building and development initiatives such as events and team rituals.\n\nJob benefits\n  \n  \nAt Kleinanzeigen, we care about our people — their wellbeing, growth, and life beyond work. Our benefits are desi",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: flexibilit, sustainab",
+    "AI/data: ai",
+    "skills asked: llms"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "703a87e78c165392"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Python Developer Praktikum / Werkstudent:in (m/w/d)",
+   "company": "IT · Berlin",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209616",
+   "posted": "2026-12-23",
+   "description": "Unterstützung bei der Entwicklung und Pflege von Backend-Services in Python;\n Einblicke in den Aufbau von REST-APIs und die Anbindung an Datenbanken;\n Analyse von bestehendem Code und Ableitung möglicher Verbesserungen gemeinsam mit dem Team;\n Einblicke in Code-Reviews, Testing und Deployment von Anwendungen.",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: python",
+    "skills asked: python"
+   ],
+   "flags": [],
+   "key": "500d83308153ce74"
+  },
+  {
+   "source": "Linkedin",
    "title": "Werkstudentin Software-Engineering in der operativen Systemführung (m/w/d)",
    "company": "50Hertz Transmission GmbH",
    "location": "Berlin, Berlin, Germany",
@@ -484,6 +561,30 @@
     "working student (part-time) role"
    ],
    "key": "6b168bce512bd5d2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent System-Engineering",
+   "company": "BIOTRONIK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4496750432",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.9,
+   "raw_score": 1.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: modellierung, simulation, python",
+    "skills asked: python, matlab"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "d0a358ef1e5dc974"
   },
   {
    "source": "Linkedin",
@@ -653,6 +754,276 @@
    ],
    "flags": [],
    "key": "33de94a4ac0893da"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Betriebspraktikant (m/w/d)",
+   "company": "MAX STREICHER GmbH & Co. KG aA",
+   "location": "Königs Wusterhausen, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503812089",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "a7d42b3f7bb34989"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant CEO Office in der Strategie- und Managementberatung (w/m/d)",
+   "company": "Capgemini Invent",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503800227",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.4,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, analytics"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "55bec7b9ee85091b"
+  },
+  {
+   "source": "career page (Doctolib)",
+   "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+   "company": "Doctolib",
+   "location": "Berlin, remote",
+   "url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+   "posted": "2026-12-18",
+   "description": "",
+   "job_type": "Intern",
+   "sources": [
+    "career page (Doctolib)"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "92d450940eaa7ea8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant/Werkstudent Steuerberatung (m/w/d)",
+   "company": "Grant Thornton Germany",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4494611018",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (steuer)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "743283f155fb6093"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Growth Marketing Intern (m/f/d)",
+   "company": "Consultport",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503801268",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, artificial intelligence, optimi, analytics"
+   ],
+   "flags": [
+    "off-target function (marketing)",
+    "may require 6+ months"
+   ],
+   "key": "0036935799cb849a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum People & Culture (m/w/d)",
+   "company": "Kopfsachen",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503806351",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "37bbf15af26cd570"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent/Praktikant (m/w/d) für die IT- und ISMS-Beratung",
+   "company": "Dr.-Ing. Phillip Käser Consulting GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503801017",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "c8f4cdd072b3e996"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent im Bereich Sales (m/w/d)",
+   "company": "Knorr-Bremse AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4494819929",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "d0660f4b0e27c38f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Supply Planning (all genders), befristet bis 31.03.2028",
+   "company": "Coca-Cola Europacific Partners",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505194537",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "d1135332325869bf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (m/f/d) Corporate Communications",
+   "company": "Trench Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4436783382",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, grid, electricity"
+   ],
+   "flags": [
+    "off-target function (communications)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "d997571b5a20a4e6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) im Einkauf",
+   "company": "DNS:NET Internet Service GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505901896",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (einkauf)",
+    "working student (part-time) role"
+   ],
+   "key": "5c055aec61bedc99"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student – Recruitment & Executive Support (All genders)",
+   "company": "STARK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4496638447",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi",
+    "skills asked: optimization"
+   ],
+   "flags": [
+    "off-target function (recruit)",
+    "working student (part-time) role"
+   ],
+   "key": "7bfdbade38ce6e7c"
   },
   {
    "source": "Linkedin",
