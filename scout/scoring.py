@@ -73,7 +73,7 @@ class Scorer:
         # so they add a little to the energy score but never establish energy context on their own.
         weak = c.get("energy_weak_terms", [])
         e_desc_strong = [h for h in e_desc if h not in weak]
-        e_title_strong = e_title  # titles are not boilerplate: every energy word counts there
+        e_title_strong = [h for h in e_title if h not in weak]  # "Sustainability Reporting" in a title is not energy
         energy_context = bool(e_title_strong) or len(e_desc_strong) >= 2
         biz = _hits(c.get("energy_business_title_terms", []), title) if energy_context else []
         eng_only = _hits(c.get("engineering_only_title_terms", []), title)

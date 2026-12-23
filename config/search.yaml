@@ -150,7 +150,7 @@ energy_terms: ['energy', 'energie', 'energiewirtschaft', 'renewable', 'erneuerba
                'charging', 'ladeinfrastruktur', 'trading', 'energy market', 'strommarkt', '\btso\b', 'utility',
                'decarboni', 'sustainab', 'nachhaltig', '\bwind', 'ppa', 'redispatch', 'ancillary', 'demand response',
                'carbon', 'emission', '\bco2', 'treibhausgas']
-# Energy terms that also show up in generic benefit/CSR boilerplate: they never count as energy context alone (description only; titles count in full).
+# Energy terms that also show up in generic benefit/CSR boilerplate: they never count as energy context alone, in titles or descriptions.
 energy_weak_terms: ['flexibilit', 'sustainab', 'nachhaltig', 'climate', 'klima', 'storage', 'utility', 'trading', 'charging']
 
 ai_data_terms: ['machine learning', '\bml\b', '\bai\b', '\bki\b', 'künstliche intelligenz', 'artificial intelligence',
