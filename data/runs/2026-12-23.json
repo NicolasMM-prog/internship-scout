@@ -6,7 +6,8 @@
   "raw": 1326,
   "kept": 368,
   "merged": 230,
-  "new": 25
+  "new": 26,
+  "web_search_added": 1
  },
  "health": [
   {
@@ -230,6 +231,12 @@
    "ok": true,
    "count": 115,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 1,
+   "error": ""
   }
  ],
  "new": [
@@ -283,6 +290,31 @@
     "asks for C1/fluent German (you have B2)"
    ],
    "key": "4d95b8e759ea11e5"
+  },
+  {
+   "source": "Web search",
+   "title": "Machine Learning Working Student (all genders) - Hybrid, Berlin",
+   "company": "dida",
+   "location": "Berlin",
+   "url": "https://dida.jobs.personio.de/job/239760",
+   "posted": "",
+   "description": "dida is a Berlin machine learning software company (Schoeneberg) working on computer vision and NLP, applying recent deep learning research to customers' real-world problems. Part-time working student, 15-20 hours per week, hybrid. Applicant should plan to stay in Berlin at least 1.5 more years. Tasks: support an interdisciplinary team with a background in mathematics and statistics; machine learning tasks from research projects to industry products; help shape projects and products. Requirements: studying mathematics, physics or computer science with very good grades in math-oriented subjects; applied statistics and programming in Python, Julia or similar; eager to learn deep learning. Page in English, no German requirement mentioned.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: machine learning",
+    "skills asked: python, computer vision",
+    "link checked: still open"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "7cc3737b2dbd62d4"
   },
   {
    "source": "Linkedin",
