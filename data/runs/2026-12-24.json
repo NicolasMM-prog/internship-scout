@@ -1,0 +1,888 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:45:58+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1454,
+  "kept": 467,
+  "merged": 259,
+  "new": 28
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 32,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 31,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 14,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 35,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 32,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 294,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 108,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 24,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 344,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 117,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent (m/w/d) Risikomodellierung & Data Science",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209582",
+   "posted": "2026-12-21",
+   "description": "Deine Aufgaben\n Unterstützung bei der statistischen Modellierung von Ratingverfahren, insbesondere bei der Schätzung von PD- und LGD-Parametern\n Einblicke und aktive Mitarbeit in abwechslungsreichen Themenfeldern rund um Data Science und Risikomodellen (z.B. Machine Learning, Entscheidungsbäume, XGBoost)\n Unterstützung bei der technischen Automatisierung von Analyse- und Modellierungsworkflows\n Programmierung mit Python und SQL unter Berücksichtigung agiler Entwicklungsprozesse sowie moderner Standards der Code-Versionierung, z.B. mit Jira, Git, Bitbucket und Confluence\n Mitwirkung bei der Vorbereitung und Erstellung von Präsentationen für diverse Gremien und Stakeholder (z.B. Geschäftsführung, Bundesbank, Bafin)",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 6.3,
+   "raw_score": 7.0,
+   "tier": "top",
+   "reasons": [
+    "AI/data: data scien",
+    "skills asked: python, sql, git"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6e2d2eab82c59d17"
+  },
+  {
+   "source": "career page (1KOMMA5°)",
+   "title": "Praktikant:in (m/w/d) – Energiewirtschaft / Netzanmeldung - Remote",
+   "company": "1KOMMA5°",
+   "location": "Remote",
+   "url": "https://1komma5grad.jobs.personio.de/job/2949429",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "intern",
+   "sources": [
+    "career page (1KOMMA5°)"
+   ],
+   "score": 5.8,
+   "raw_score": 6.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, energiewirtschaft",
+    "energy business role: energiewirtschaft",
+    "priority company"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (netzanmeldung)"
+   ],
+   "key": "239859f446fe24cc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) IT, Digitalisierung & KI",
+   "company": "Park & Pay Management GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505933528",
+   "posted": "2026-12-23",
+   "description": "Unternehmensbeschreibung\n  \n  \nDie\n**Park & Pay Management GmbH**\nist ein führendes Berliner Unternehmen im Bereich der Parkraumbewirtschaftung. Wir sind Full-Service-Dienstleister für\n**schrankenloses Parken**\n. Neben dem\n**klassischen Parkraummanagement**\nhaben wir uns auf befristete Parkflächen spezialisiert. Für Eigentümer, Betreiber und Kommunen entwickeln wir wirtschaftliche Konzepte für Parkflächen – von der Flächenanalyse über die technische Ausstattung bis zum laufenden Betrieb inklusive Customer Service und Forderungsmanagement.\n  \n  \nUnsere Mission:\n**fairer, effizienter und digitaler Parkraum**\nfür Betreiber, Eigentümer und Nutzer.\n  \n  \nStellenbeschreibung\n  \n  \nDu möchtest nicht nur mit KI arbeiten, sondern herausfinden, wie sie Unternehmensprozesse wirklich verbessern kann? Unterstütze uns als\n**Werkstudent (w/m/d)**\nbei IT-Projekten, Digitalisierung, Automatisierung und der praktischen Einführung neuer KI-Lösungen.\n  \n  \n\n* IT & Systeme: Du unterstützt bei technischen Fragestellungen, analysierst Probleme und koordinierst Lösungen mit internen Fachbereichen und externen Dienstleistern.\n* Digitalisierungsprojekte: Du nimmst Anforderungen auf, erstellst Entwicklungstickets und begleitest deren Umsetzung und Tests.\n* KI & Automatisierung: Du prüfst, wo KI und Automatisierung unsere Arbeitsabläufe sinnvoll verbessern können, testest Lösungen und unterstützt bei deren praktischer Einführung.\n* Schnittstellen & Daten: Du wirkst bei Datenmigrationen, Schnittstellen sowie der Automatisierung von Datenimporten und -exporten mit.\n* Prozesse & Reporting: Du analysierst bestehende Prozesse und hilfst dabei, Abläufe, Auswertungen und betriebliche Kennzahlen effizienter zu gestalten.\n\nQualifikationen\n  \n  \n\n* Deutschkenntnisse auf mindestens C1-Niveau sind Voraussetzung\n* Laufendes Studium, z. B. Wirtschaftsinformatik, Informatik, BWL oder vergleichbar\n* Interesse an Digitalisierung, IT-Projekten und Geschäftsprozessen\n* Großes Interesse an KI und idealerweise erste praktische Erfahrung mit modernen KI-Tools\n* Du probierst neue Technologien gerne selbst aus und kannst einschätzen, wo sie im Arbeitsalltag wirklich einen Mehrwert bringen.\n* Erste Erfahrungen mit Programmierung, Skripten oder Automatisierung sind ein Plus, aber kein Muss\n* Analytische, strukturierte und selbstständige Arbeitsweise\n* Kommunikationsstärke und Freude an der Zusammenarbeit mit verschiedenen Ansprechpartnern\n* Sicherer Umgang mit Microsoft Office, insbesondere Excel\n\nZusätzliche Informationen\n  \n  \n\n* Unbefristeter Arbeitsvertrag\n* Einstellung zum 15.12.2026\n* Arbeitszeit: Teilzeit bis zu 20 Stunden/Woche\n* Arbeitsort: Alt-Marzahn 5, 12685 Berlin\n* Moderne Tools & digitale Prozesse, engagiertes Team und wertschätzende Kultur\n\nHinweis zur Bewerbung: Bitte gib in deiner Bewerbung deinen\n**gewünschten Stundenlohn**\nsowie die\n**voraussichtliche Dauer deines Studiums**\nan.",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "91878320913a5ccd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Growth Intern (on-site) (German-speaking)",
+   "company": "Cloover",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4481223081",
+   "posted": "2026-12-23",
+   "description": "**Deine Rolle**\nCloovers Erfolg im deutschen Markt steht und fällt damit, wie schnell wir neue Installationsbetriebe gewinnen, onboarden und produktiv machen. In dieser Rolle übernimmst du genau diesen Hebel: Du sprichst potenzielle Partner aktiv an, holst sie ins Boot und sorgst dafür, dass sie vom ersten Tag an erfolgreich mit uns verkaufen. Erfolg heißt hier: mehr aktive Partnerbetriebe, ein schnellerer Onboarding-Zyklus und eine saubere, belastbare Pipeline.\n  \n  \n**Deine Aufgaben**\n\n* Erweitere unser Partner-Netzwerk im deutschen Markt durch gezielte Outbound-Ansprache per Telefon, E-Mail und in digitalen Meetings und mach aus Erstkontakten echte, aktive Partnerbetriebe.\n* Verantworte die Onboarding-Kommunikation für neue Partner und verkürze die Time-to-First-Value, damit sie schneller starten und länger bei Cloover bleiben.\n* Übernimm die Post-Sales-Kommunikation zu Verträgen, Prozessen und Rechnungen, schnelle, klare Antworten, die Vertrauen aufbauen statt Tickets zu erzeugen.\n* Halte unsere HubSpot-Datenbank sauber und unsere Vertriebsreports belastbar damit Entscheidungen auf Zahlen basieren, denen das ganze Team vertraut.\n* Schule Vertriebsmitarbeitende aus unseren Partnerorganisationen, damit sie unsere Produkte überzeugend verkaufen und ihre Pipeline schneller schließen.\n* Treibe unsere Kundenzufriedenheitsumfragen voran und übersetze die Insights in konkrete Verbesserungen, nicht in Berichte, die liegen bleiben.\n* Unterstütze die Gründer:innen im Tagesgeschäft und treibe eigene strategische Projekte mit Sichtbarkeit auf C-Level voran.\n\n**Dein Profil**\nWie du denkst und was du aufgebaut hast, zählt mehr als wo du warst. Das sind die Voraussetzungen für deinen Erfolg in dieser Rolle:\n  \n  \n\n* Du bist eingeschriebene:r Student:in oder im Gap Year und für mindestens 3 Monate, idealerweise 6 Monate verfügbar (Startdatum ASAP).\n* Du hast bereits in einem schnell wachsenden Startup, einer Top-Tier-Beratung oder einem Finanzunternehmen gearbeitet und kannst konkret zeigen, was du dort eigenverantwortlich vorangebracht hast.\n* Du sprichst Deutsch und Englisch fließend und führst Verkaufs- sowie Onboarding-Gespräche in beiden Sprachen sicher.\n* Du erkennst selbst, was zu tun ist, und legst los ohne darauf zu warten, dass dir jemand sagt, was als Nächstes kommt.\n* Du bist in Berlin ansässig und gehst mit Energie in den Büroalltag. Wir sind bewusst Office-first Entscheidungen fallen in Echtzeit, Prototypen werden beim Mittagessen getestet, und das Gründerteam ist zehn Meter entfernt. Wenn du so am besten arbeitest, wirst du dich hier sofort wohlfühlen.\n\n**Nice to have (aber kein Muss):**\n\n* Erste Hands-on-Erfahrung mit HubSpot oder einem vergleichbaren CRM-System.\n* Bezug zu ClimateTech, Energie oder Sustainable Finance, durch Studium, Praktikum oder Side-Project.\n\n**Nicht alle Anforderungen erfüllt?**\nBewirb dich trotzdem. Wir stellen nach Potenzial und Perspektive ein, Qualifikationen sind ein Ausgangspunkt, keine Obergrenze.\n  \n  \n**So läuft's bei uns**\nWir halten den Prozess transparent und gehen respektvoll mit deiner Zeit um. Die meisten kommen innerhalb von drei Wochen vom ersten Gespräch zum Angebot.\n  \n  \n\n* Erstes Kennenlernen (30 Min.) — Wir möchten verstehen, was du suchst — nicht nur deinen Lebenslauf prüfen.\n* Interview mit deiner künftigen Führungskraft (30 Min.) — Wir gehen tief: deine Erfahrung, deine Denkweise, wie du an Probleme herangehst.\n* Case Study (1 Std.) — Du bekommst die Aufgabe vorab. Uns interessiert dein Ansatz — nicht ob du auf die eine richtige Antwort kommst.\n* Angebot & unterschriebener Vertrag\n\nBrauchst du zu irgendeinem Zeitpunkt besondere Unterstützung? Meld dich einfach.\n  \n  \n**Warum wir?**\n\n* Faire Vergütung. Eine wettbewerbsfähige Bezahlung für deine Zeit und deinen Beitrag, am Berliner Praktikumsmarkt ausgerichtet.\n* AI-first & ungedrosselt. Unbegrenzte Enterprise-KI — keine Obergrenzen, kein Genehmigungsprozess. Jede Rolle, jedes Team. Die Routinearbeit verschwindet, damit du dich ",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.4,
+   "raw_score": 4.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom, climate, sustainab",
+    "AI/data: ai, ki",
+    "energy role at an AI company"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "4b33d7af515a1eac"
+  },
+  {
+   "source": "Linkedin",
+   "title": "AI & Business Operations Intern (m/f/d)",
+   "company": "Accelerate Tomorrow",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503826248",
+   "posted": "2026-12-23",
+   "description": "**AI & Business Operations Intern (m/f/d)**\n\nAt Accelerate Tomorrow AI Summit (ATS), we don't just bring together the leaders driving AI transformation. We also want to be at the forefront of using AI and technology in our own business. We are looking for a tech-savvy, hands-on individual who wants to take ownership of our digital infrastructure, connect our business systems and make our teams more effective through AI and automation.\n\n**What you will do**\n\n* Manage and optimise our CRM system (HubSpot), including workflows, data quality and reporting.\n* Set up and improve sales and marketing automations.\n* Manage our ticketing systems, registrations and system integrations.\n* Identify, evaluate and implement new AI tools across the business.\n* Build AI agents, automated workflows and internal applications.\n* Help our teams work smarter by simplifying and automating business processes.\n* Take ownership of our digital tools and continuously improve how they work together.\n\n**What you bring**\n\n* Currently studying business informatics, computer science, engineering, business or a related field.\n* Hands-on experience with CRM systems, AI tools or automation platforms such as HubSpot, Make or n8n.\n* Strong analytical and technical problem-solving skills.\n* Curiosity about new technologies and a passion for building practical solutions.\n* Excellent English language skills.\n* Availability for a full-time mandatory internship, ideally for six months, at our Berlin office.\n\n**What you can look forward to**\n\n* Real ownership of the technology stack behind a major international AI summit.\n* Freedom to experiment with the latest AI tools and technologies.\n* Direct collaboration with our leadership and international teams.\n* The opportunity to build solutions that have an immediate business impact.\n* First-hand exposure to the global AI and technology ecosystem.\n\n**Interested? We'd love to hear from you.**",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "042a78396dd260b6"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Regulatory Affairs (m/w/d)",
+   "company": "sefe",
+   "location": "Berlin, BE, Germany",
+   "url": "https://careers.sefe.eu/career?company=sefesecuri&career_ns=job_listing&career_job_req_id=1483&lang=de_DE&jobPipeline=Indeed",
+   "posted": "2026-12-23",
+   "description": "**IN KÜRZE**\n------------\n\n**Du möchtest die Energiewende in Deutschland und Europa hautnah miterleben und mitgestalten?**\n\nDann werde Teil eines Teams, das politische Expertise, wirtschaftliches Verständnis und fundiertes Branchenwissen vereint. Bei uns erhältst du spannende Einblicke in die Entwicklungen und Diskussionen, die Europas Energiezukunft prägen.\n\nDu beschäftigst dich mit den politischen und regulatorischen Rahmenbedingungen für Erdgas, LNG, Wasserstoff und die Energiemärkte von morgen. Dabei arbeitest du an der Schnittstelle zwischen Politik, Regulierung und Wirtschaft, verfolgst aktuelle Entwicklungen in Brüssel und Berlin und leitest daraus Erkenntnisse ab, die für unser Unternehmen relevant sind.\n\n**IHR AUFGABENBEREICH**\n-----------------------\n\n* Du beobachtest und analysierst energiepolitische und regulatorische Entwicklungen in Europa.\n* Du recherchierst aktuelle und neue Themen und bewertest deren Auswirkungen auf unser Geschäft.\n* Du erstellst Briefings, Präsentationen und Updates für das Management.\n* Du unterstützt bei der Vorbereitung und Durchführung von Meetings, Veranstaltungen und dem Austausch mit relevanten Stakeholdern.\n* Du bereitest komplexe Informationen verständlich und praxisnah auf.\n* Du arbeitest eng mit Kolleginnen und Kollegen aus verschiedenen Unternehmensbereichen zusammen.\n\n**IHR PROFIL**\n--------------\n\n* Du bist an einer Hochschule in einem Studiengang wie Wirtschaftswissenschaften, Betriebswirtschaftslehre, Politikwissenschaften, Rechtswissenschaften, Public Policy, Internationale Beziehungen oder einem vergleichbaren Fach eingeschrieben.\n* Du interessierst dich für Energiethemen, Märkte und europäische Politik.\n* Du denkst analytisch, kommunizierst klar und arbeitest gerne mit anderen Menschen zusammen.\n* Du arbeitest selbstständig, zeigst Eigeninitiative und hast Lust, ständig dazuzulernen.\n* Du verfügst über sehr gute Deutsch- und Englischkenntnisse (jeweils mindestens C1-Niveau).\n\n**Darauf kannst du dich freuen**\n\n✅ **Gestalte die Energiezukunft mit:** Beschäftige dich mit Themen, die Europas Energiemärkte von morgen prägen.\n\n✅ **Baue dein Netzwerk aus:** Knüpfe Kontakte in der Energiewirtschaft und im politischen Umfeld.\n\n✅ **Lerne von den Profis:** Profitiere vom Wissen und der Erfahrung unserer Energie- und Politikexpertinnen und -experten.\n\n✅ **Übernimm Verantwortung:** Bringe deine Ideen ein und übernimm von Anfang an eigene Aufgaben.\n\n✅ **Werde zum Energie-Insider:** Sei die Person, die deine Freunde fragen, wenn sie wissen wollen, was in der Energiewelt wirklich los ist.\n\n**Nicht jeder wird zum Gas GOAT. Aber bei SEFE bist du auf dem besten Weg dorthin.**\n\n**ÜBER UNS**\n------------\n\nSEFE ist ein international tätiges, in Europa verankertes Energieunternehmen, das mit seinen Energielösungen eine verlässliche und bezahlbare Versorgung sicherstellt. SEFE ist entlang der gesamten Energie-Wertschöpfungskette aktiv – von Beschaffung und Handel bis hin zu Vertrieb, Transport und Speicherung. Dank jahrzehntelanger Handelserfahrung und dem kontinuierlichen Ausbau des LNG-Angebots zählt SEFE mit einem jährlichen Vertriebsvolumen von mehr als 200 TWh Gas und Strom zu den wichtigsten Lieferanten für Industriekunden in Europa. Wir beliefern über 50.000 Unternehmen, von kleinen Betrieben bis hin zu Stadtwerken und multinationalen Konzernen. Durch Investitionen in saubere Energien unterstützen wir unsere Kunden bei der Dekarbonisierung und tragen aktiv zur Energiewende bei. SEFE beschäftigt weltweit über 2.000 Mitarbeitende und ist ein Unternehmen des Bundes.\n\nEnergie sichern – jetzt und für die Zukunft.\n\n**UNSERE LEISTUNGEN**\n---------------------\n\nWir schaffen ein inklusives Arbeitsumfeld, das Vielfalt fördert und die Weiterentwicklung von Wissen, Fähigkeiten und Erfahrungen unterstützt. Unabhängig von Ihrer Rolle erwartet Sie eine offene und wertschätzende Unternehmenskultur, in der Ihr Beitrag geschätzt wird. Freuen Sie sich auf zahlreiche Benefits, darunter:\n\n  \n\n* Eine spannende ",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, energiewirtschaft, strom, speicher",
+    "energy business role: regulat"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "8c224ede34399748"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Wissenschaftlicher Mitarbeiter (m/w/d) Kartellrecht Berlin",
+   "company": "Luther Rechtsanwaltsgesellschaft mbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505992367",
+   "posted": "2026-12-23",
+   "description": "Jobbeschreibung\n  \n  \nPerspektiven und Orientierung sind Ihnen wichtig. Sie möchten Unterstützung, um Ihre Ziele zu erreichen und die passenden Signale, um die Richtung zu wählen. Bei Luther können Sie Ihre Ambitionen und Potentiale einbringen und verwirklichen. Gemeinsam gestalten wir die Zukunft - die unserer Mandanten und Ihre eigene. Bewerben Sie sich jetzt und nehmen Sie Kurs auf eine erfolgreiche Karriere.\n  \n  \nMit 500+ Rechtsanwälten, Steuerberatern und Notaren sind wir eine der führenden deutschen Wirtschaftskanzleien. In unseren zehn deutschen und zwölf internationalen Büros verstärken regelmäßig Referendare (m/w/d) und wissenschaftliche Mitarbeiter (m/w/d) unsere Teams.\n  \n  \nIhre Aufgaben\n  \n  \n\n* Unterstützung bei der juristischen Recherche und der Aufarbeitung aktueller Rechtsentwicklungen für unsere Mandanten\n* Bearbeitung von verschiedenen juristischen Fragestellungen und frühzeitige Übernahme von eigener Verantwortung in konkreten Mandaten\n* Aktive Teilnahme an der Mandatsarbeit in Meetings, virtuellen Terminen und im Rahmen von Veranstaltungen\n* Mitwirkung bei wissenschaftlichen Veröffentlichungen\n\nIhr Profil\n  \n  \n\n* Ihr erstes Examen haben Sie überdurchschnittlich abgeschlossen (mind. staatlicher Teil) und haben nun große Lust, Ihr juristisches Know-how aktiv in der Praxis anzuwenden\n* Gute Englischkenntnisse zeichnen Sie aus\n* Sie bringen in Ihrer Kommunikation Wesentliches auf den Punkt\n* Sie sind an mindestens 2 Tagen pro Woche oder mehr verfügbar\n\nIhre Vorteile\n  \n  \n\n* Examensvorbereitung: Sie erhalten eine Flatrate für Probeklausuren (Kaiserseminare) sowie die Möglichkeit der Teilnahme an Repetitorien zur Examensvorbereitung inkl. kostenfreier Korrektur (Teilnahme sofort nach Vertragsabschluss möglich, auch nach Stationsende)\n* Trainings: Wir bieten Ihnen die Möglichkeit einer Teilnahme an unserem Luther.academy Programm für Ihre persönliche und fachliche Weiterbildung in Form von Rhetorik-, Präsentations- und BWL-Trainings sowie Englischkursen\n* Learning on the Job: Sie erleben aktive Mandatsarbeit und bauen Ihr praxisrelevantes Fachwissen aus\n* Talentprogramm Luther.perspective: Sie haben die Möglichkeit an Events, Fachvorträgen und Abendveranstaltungen teilzunehmen und Ihre Benefits (z.B. Probeklausuren) auch nach einem Austritt weiter zu nutzen\n* Mobilität: Sie erhalten ein kostenloses Deutschlandticket\n* Gesundheitsmanagement: Wir bieten Ihnen eine Kooperation mit einem Fitness-Anbieter sowie ein ganzheitliches Gesundheitsmanagement (z.B. Online-Yoga usw.)\n\nSie möchten wissen, was unsere Referendare / wissenschaftliche Mitarbeiter bei Luther machen? Dann bekommen Sie hier einen Einblick.\n  \n  \nKontakt\n  \n  \nDana-Marie Dillenius\n  \n  \nRecruiting\n  \n  \n+49 221 9937 25095\n  \n  \nLuther Rechtsanwaltsgesellschaft mbH\n  \n  \nwww.luther-karriere.com\n  \n  \nDiese Stelle ist auch für schwerbehinderte Menschen geeignet.\n  \n  \n**Hinweis**\nDiese Stellenanzeige wurde von Die Lawgentur GmbH im Auftrag der LUTHER Rechtsanwaltsgesellschaft mbH bzw. der LUTHER Public Services GmbH veröffentlicht. Die Lawgentur GmbH verwaltet eingehende Bewerbungen und leitet diese, sofern sie den Anforderungen des Stellenprofils entsprechen, unmittelbar und ausschließlich an LUTHER weiter.\n  \n  \n2024-218",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: wissenschaft"
+   ],
+   "flags": [],
+   "key": "deb5324a947950bb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Growth Intern (w/m/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4403317587",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.2,
+   "raw_score": 2.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "9a8f42b1da823a1e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern - Enterprise Clients (w/m/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4403304762",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.2,
+   "raw_score": 2.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "ee6d1080c937563e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Cyber Security & IT Risk Management (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487925275",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "774c698ca1487238"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum IT-gestützte Geschäftsprozesse Financial Services (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487904642",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "a2a54b185191876a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum / Werkstudent Public Sector Consulting (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487913458",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "4f0106216b1187dd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant / Werkstudent im Bereich IT-Transformation/CIO Advisory (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487921295",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "f8ba22d349637c90"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum eCommerce Marketplace & Shop Manager (m/w/d)",
+   "company": "Epic Brands",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503827715",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi, analytics"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "5a14198a2bf693c6"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) TIM-GeO - GIS/SIB",
+   "company": "Die Autobahn GmbH des Bundes",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505188444",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "contract",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: modellierung, python",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "e8f3f86351aed2f5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in – Fullstack Softwareentwicklung (m/w/d)",
+   "company": "CONTACT Software",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4489462441",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "04f0e72bb9fff75a"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "DevOps Engineer Praktikum / Werkstudent:in (m/w/d)",
+   "company": "IT",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209618",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "skills asked: docker"
+   ],
+   "flags": [],
+   "key": "369ca7b81f8c0b71"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant*in im Katastrophenrisikomanagement",
+   "company": "GIZ Viet Nam",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506108817",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.4,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "27c0ad229a8bb35f"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Werkstudent (w/m/d) PMO und Projektleitungsunterstützung",
+   "company": "Siemens AG",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667205-1-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "db51d77c43b067e0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "PRAKTIKANT ODER WERKSTUDENT (m/w/d) IN DER PLANUNG (AB JANUAR 2027)",
+   "company": "BREMER AG",
+   "location": "Potsdam, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4368387892",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (planung)"
+   ],
+   "key": "b64fb148f351533e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Innovationsprojekte (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4486597353",
+   "posted": "2026-12-22",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "09f558eee490aa72"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Office Ops (Working Student)",
+   "company": "Mello HQ",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503807546",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ai agent"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "c68ee6280f58ea65"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Intern European Affairs & International Communications (all genders)",
+   "company": "Scholz & Friends",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503591903",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (communications)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "2fe4066c5bf09494"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Sales Project Intern (Agency-GBS) - 2027 Start",
+   "company": "TikTok",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504901644",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (sales)",
+    "may require 6+ months"
+   ],
+   "key": "494274bdbf958f4b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Sales Project Intern (Consumer Services-GBS) - 2027 Start",
+   "company": "TikTok",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504916089",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (sales)",
+    "may require 6+ months"
+   ],
+   "key": "2212853c8424a6a8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Ergotherapie in München gesucht",
+   "company": "Palabra Praxisgruppe",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503595541",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b02c03203fc5a957"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Banksteuerung (m/w/d)  Schwerpunkt Risikobestands­prozesse",
+   "company": "S-Kreditpartner",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505997235",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [
+    "skills asked: sql"
+   ],
+   "flags": [
+    "off-target function (steuer)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "3abf1e73d15038df"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Customer Care Opaerations (m/w/d)",
+   "company": "thermondo GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/a76d25effc77e885f2471e450357fc9a074af63327e18815b94123311205fccf?source=Indeed",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, erneuerbar, photovolta, wärmepumpe",
+    "AI/data: ki, optimi",
+    "on your watchlist"
+   ],
+   "flags": [
+    "off-target function (customer)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "cad1f2ea6b8f7f0c"
+  }
+ ]
+}
