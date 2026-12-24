@@ -6,7 +6,8 @@
   "raw": 1454,
   "kept": 467,
   "merged": 259,
-  "new": 28
+  "new": 29,
+  "web_search_added": 1
  },
  "health": [
   {
@@ -236,6 +237,12 @@
    "ok": true,
    "count": 117,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 1,
+   "error": ""
   }
  ],
  "new": [
@@ -449,6 +456,29 @@
    ],
    "flags": [],
    "key": "ee6d1080c937563e"
+  },
+  {
+   "source": "Web search",
+   "title": "Software Engineering Intern (2027 Start) - Berlin",
+   "company": "Databricks",
+   "location": "Berlin, Germany",
+   "url": "https://www.databricks.com/company/careers/university-recruiting---engineering/software-engineering-intern-2027-start---berlin-6866531002",
+   "posted": "",
+   "description": "Software Engineering Intern (2027 Start), Berlin. Summer 2027 start, 12-week internship; co-ops only for students enrolled in a co-op program. Build features for the Databricks data and AI platform with a team, own a project end to end (design, code, feedback), learn to build a platform that scales while staying high-quality and secure. Dedicated mentor, 2027 intern cohort. Requirements: graduating between fall 2027 and summer 2028 with a degree in computer science, engineering or a related field; implementation skills in Python, Java or C++; algorithms, data structures and object-oriented principles; enjoy ambiguous problems in a collaborative team. Apply to one office location only; one application per 30 days. English page, no German requirement stated.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 2.5,
+   "raw_score": 2.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, python, algorithm",
+    "skills asked: python",
+    "link checked: still open"
+   ],
+   "flags": [],
+   "key": "3d4e2e1160c4aca8"
   },
   {
    "source": "Linkedin",
