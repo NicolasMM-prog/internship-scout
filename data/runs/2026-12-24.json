@@ -1,48 +1,48 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T08:53:06+01:00",
+ "generated_at": "2026-12-24T12:31:48+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1442,
-  "kept": 460,
-  "merged": 277,
-  "new": 29
+  "raw": 1405,
+  "kept": 420,
+  "merged": 259,
+  "new": 30
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 2,
+   "count": 32,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 32,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 17,
+   "count": 15,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 38,
+   "count": 37,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 19,
+   "count": 0,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": ""
   },
   {
@@ -66,7 +66,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -78,13 +78,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 31,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 32,
+   "count": 10,
    "error": ""
   },
   {
@@ -381,6 +381,30 @@
    ],
    "flags": [],
    "key": "3d4e2e1160c4aca8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Campaign Analytics | Live Entertainment (m/w/d)",
+   "company": "Seven.One Entertainment Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4496936692",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: analytics"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "2ec2a38a0ccf0b2e"
   },
   {
    "source": "Linkedin",
