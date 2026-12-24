@@ -203,7 +203,7 @@ off_target_title_terms: ['sales', 'vertrieb', 'marketing', 'recruit', 'talent ac
                          'personal', 'accounting', '\bseo\b', 'search engine', 'designer', 'buchhaltung', 'controlling', 'legal', 'jurist', 'design',
                          'customer', 'kundenservice', 'social media', 'content', 'event', 'office management',
                          'community', 'communications', 'kommunikation', 'procurement', 'einkauf', 'logistik',
-                         '\btax\b', 'steuer', 'teamassistenz', 'assistenz']
+                         '\btax\b', 'steuer', 'teamassistenz', 'assistenz', 'recht\b', 'rechtsanw']
 
 flags:
   mandatory_only: ['pflichtpraktikum', 'mandatory internship', 'compulsory internship', 'curricular internship',
