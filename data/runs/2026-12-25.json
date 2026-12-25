@@ -1,0 +1,631 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:46:04+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1384,
+  "kept": 395,
+  "merged": 219,
+  "new": 17
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 24,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 11,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 18,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 24,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 33,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 289,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 107,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 344,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 117,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Indeed",
+   "title": "Praktikum in der Managementberatung - Energiewirtschaft (m/w/d)",
+   "company": "Fichtner GmbH & Co. KG",
+   "location": "Berlin, BE, Germany",
+   "url": "https://careers.fichtnergroup.com/de/offene-stellen/detail/praktikum-in-der-managementberatung-energiewirtschaft/",
+   "posted": "2026-12-24",
+   "description": "**Eintrittsdatum:** sofort\n\n**Karrierelevel:** Studenten\n\n**Stellenart:** Praktikum / Werkstudententätigkeit, Teilzeit möglich\n\n**Berufsfeld:** Management Consulting\n\n**Unternehmen:** Fichtner Management Consulting AG\n\n**Standort:** Berlin, Köln, München, Stuttgart\n\n**Land:** Deutschland\n\n**Kennziffer:** 001054\n\n**Deine Aufgaben**\n------------------\n\nDu arbeitest mit uns für mindestens drei Monate an zentralen Fragestellungen und Projekten der Energiewirtschaft. Du analysierst Informationen, nimmst an Meetings teil und unterstützt dein Team als vollumfängliches Mitglied. Du erfasst und analysierst Informationen, erarbeitest und überprüfst Hypothesen, bereitest Unterlagen und Workshops vor und lernst unsere Kunden kennen.\n\nFür ein Praktikum kannst du dich ganzjährig bewerben.\n\nAn unserem Hauptsitz in Stuttgart findet dein Praktikum hauptsächlich vor Ort statt. An unseren anderen Standorten Berlin, Köln und München arbeiten wir mit einem Hybridmodell aus Präsenzzeit und Homeoffice.\n\nBei FMC arbeitest du an vielfältigen Projekten entlang der energiewirtschaftlichen Wertschöpfung – von Strategy, Economics, Organization und Asset Management bis hin zu Digitalisierung und innovativen Technologien. Du entwickelst ein ganzheitliches Verständnis der Energiewirtschaft.\n\n**Das erwartet dich bei uns**\n-----------------------------\n\n* Wir fördern und motivieren unsere MitarbeiterInnen, sich stetig weiterzubilden. Sei offen für Neues und Feedback und lass dich von der Energiewirtschaft begeistern.\n* Wir bieten den Raum dafür, gemeinsam besser zu werden. Bring dich ein. Deine Meinung und deine Erfahrung zählen bei uns.\n* Wir stellen unseren MitarbeiterInnen MentorInnen zur Seite, die sie dabei unterstützen, sich individuell optimal zu entwickeln.\n* Wir bieten dir ein auf langfristige Zusammenarbeit ausgerichtetes Arbeitsumfeld. Werde Teil unseres nachhaltigen Wachstums.\n* Wir fördern unternehmerisches Denken. Setz Impulse, zeige Eigeninitiative und leiste so einen Beitrag zur positiven Entwicklung unseres Unternehmens.\n* Der Mensch steht bei uns im Mittelpunkt. Wir begegnen uns positionsunabhängig auf Augenhöhe und fördern Begegnungen außerhalb des Projektalltags. Sei ehrlich und geh respektvoll mit deinen TeamkollegInnen um.\n\n**Das solltest du mitbringen**\n------------------------------\n\nMust-have:\n\n* Du befindest dich im Masterstudium.\n* Du kennst dich bestens mit MS-Office (insb. PowerPoint und Excel) aus.\n* ‎Du hast eine ausgeprägte digitale Affinität und Interesse an Daten, Tools und technologischen Entwicklungen.\n* Du hast Lust, dich aktiv in dein Team einzubringen. Teamwork und der gemeinsame Spaß an der Herausforderung sind dir genauso wichtig wie uns.\n* Du entwickelst gerne eigenständig Lösungen, scheust dich aber auch nicht davor, um Hilfe zu fragen.\n* Dein Deutsch und Englisch sind sehr gut.\n\nNice-to-have:\n\n* Du hast bereits erste Erfahrungen in der Energiewirtschaft oder einer Unternehmensberatung gesammelt – im Rahmen deines Studiums oder in der Praxis.\n\n**Ihre Ansprechpartnerin**\n--------------------------\n\nYvonne Otto\n\n+49 711 8995 1533\n\n**Über uns**\n------------\n\nFMC ist auf ganzheitliche Unternehmensberatung in der Energie und Wasserwirtschaft spezialisiert. Mit unserer Expertise für Energie, Wasser und Infrastruktur bieten wir umfassende Beratungsleistungen, wie Strategie- und Organisationsberatung, sowie Transaktionsbegleitung.\n  \nDas tiefgreifende Wissen unserer BeraterInnen in Kombination mit der Kompetenz der Fichtner-Gruppe ist Alleinstellungsmerkmal unseres Unternehmens und deckt alle Bedürfnisfelder unserer KundInnen ab. Unsere Kompetenzen erstrecken sich über die gesamte Wertschöpfungskette, von der Strategie bis zur Umsetzung. Wir unterstützen bei der Konzeption von technischen und ökonomischen Lösungen für eine nachhaltige und erfolgreiche Zukunft. Damit leisten wir auch einen Beitrag für eine sichere, effiziente und nachhaltige Energie- und Wasserversorgung weltweit.",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 5.1,
+   "raw_score": 5.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, energiewirtschaft",
+    "energy business role: energiewirtschaft"
+   ],
+   "flags": [],
+   "key": "039131b9d4b7d1e0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Strategic Projects Internship (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4464362699",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.2,
+   "raw_score": 2.7,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, solar, batterie",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "4309bea2a830284d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "GTM Engineering Working Student",
+   "company": "ARC Intelligence",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504219845",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, llm, ai agent",
+    "skills asked: llms"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "f5b184e4215546d0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student, Professional Services",
+   "company": "Planet",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4464467592",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: machine learning, ai, artificial intelligence, llm",
+    "skills asked: python, llms"
+   ],
+   "flags": [
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "6046eda78fddd0de"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in People, Finance & Compliance",
+   "company": "Caya",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503805300",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.4,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "3595bd90322fcd27"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Controlling Produktion BMW Motorrad (w/m/x)",
+   "company": "BMW Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4495415265",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "bc8a23cd8e2513d3"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Product Taxation (m/f/x)",
+   "company": "Scalable Capital",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497128393",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "working student (part-time) role"
+   ],
+   "key": "6b8ce32b14fe87d4"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Business Development/Sales (m/f/x)",
+   "company": "PlanD",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504245086",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "dba52a0412fa3fbc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent / Sendeleitung (m/w/d)",
+   "company": "WELT",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497806548",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "7e8fdccf1796d0fc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in (m/w/d) im Bereich Siedlungswasserwirtschaft",
+   "company": "AFRY",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4489925901",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.2,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "239bc0ad9d70aa96"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum/Werkstudent Social Media Marketing (m/w/d)",
+   "company": "Epic Brands",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504226166",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, social media)"
+   ],
+   "key": "bd4dffb0a7cebbed"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Personalentwicklung (w/m/div)",
+   "company": "Sparda-Bank Berlin eG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505942155",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (personal)",
+    "working student (part-time) role"
+   ],
+   "key": "1415ed5c2ede3ea0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Podcast & Social Media (m/w/d)",
+   "company": "6-Minuten Verlag GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503581635",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "off-target function (social media)",
+    "working student (part-time) role"
+   ],
+   "key": "04686536faf8b27b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Fuhrparkmanagement (m/w/d)",
+   "company": "SPITZKE SE",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4503860464",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "457ac002a1a10580"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Community Manager – Working Student (all genders)",
+   "company": "HY.AM STUDIOS",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505903462",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (community)",
+    "working student (part-time) role"
+   ],
+   "key": "c182805ba59b2a27"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (all genders) Real Estate Dataroom Services - Berlin",
+   "company": "BNP Paribas Real Estate",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4488217316",
+   "posted": "2026-12-23",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [
+    "energy: nachhaltig, ppa"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "0af01065a7a0cae5"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Digitale Bauanträge neu denken – Dein Praktikum bei AntragHeld.",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209626",
+   "posted": "2026-12-24",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "hands-on engineering/coordination role (bau)"
+   ],
+   "key": "4fa5636ab37e81e3"
+  }
+ ]
+}
