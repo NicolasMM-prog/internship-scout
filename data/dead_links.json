@@ -46,5 +46,11 @@
   "company": "Cloover",
   "reason": "no longer in the company's Personio feed",
   "checked": "2026-12-24"
+ },
+ "https://join.com/companies/berlin-economics/16828234-working-student-m-f-d-for-energy-and-climate-policy-20h-week": {
+  "title": "Working Student (m/f/d) for Energy and Climate Policy (20h/week)",
+  "company": "BE Berlin Economics GmbH",
+  "reason": "page returns 410",
+  "checked": "2026-12-25"
  }
 }
