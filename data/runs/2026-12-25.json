@@ -1,90 +1,90 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T07:46:04+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-25T09:07:24+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1384,
-  "kept": 395,
-  "merged": 219,
+  "raw": 1398,
+  "kept": 425,
+  "merged": 250,
   "new": 17
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 24,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 11,
+   "count": 31,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 8,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 20,
+   "count": 35,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 18,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 7,
+   "count": 18,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 0,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 2,
+   "count": 14,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 24,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 20,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 30,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 33,
+   "count": 36,
    "error": ""
   },
   {
