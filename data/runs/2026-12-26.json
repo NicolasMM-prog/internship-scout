@@ -1,0 +1,530 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:45:58+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1304,
+  "kept": 332,
+  "merged": 200,
+  "new": 13
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 16,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 18,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 13,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 32,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 41,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 286,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 105,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 347,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 153,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 117,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (all genders) in der Managementberatung - Life Sciences",
+   "company": "Porsche Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4378343427",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.5,
+   "raw_score": 1.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, energiewirtschaft, ladeinfrastruktur, nachhaltig",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "4719440b8b707f49"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (m/w/d), Audit & Forensic Accounting Services",
+   "company": "FTI Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4473998403",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: datenanaly, optimi",
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (accounting)"
+   ],
+   "key": "c3ce4348b0d885ec"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant/in (w/m/d) – Investment Controlling Team",
+   "company": "Capiton",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504273153",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -2.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "off-target function (controlling)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "4aa9c805cda5ba33"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Venture Development Intern @ handly - 20VC backed",
+   "company": "handly",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504264857",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "17b3971f3e539e01"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Creative Strategist (m/w/d)",
+   "company": "saint sass",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504263842",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "2b80a1943a6447a1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Management - Berlin",
+   "company": "Enterprise",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4455379306",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "4cbe02ffe01b5848"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Onboarding Customer Success Management (m/w/d)",
+   "company": "Pflegia",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505247004",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (customer)"
+   ],
+   "key": "f1e1867d72e6066e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Summer Sales Intern",
+   "company": "The Social Hub (B Corp™)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498223940",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [
+    "start date matches spring 2027"
+   ],
+   "flags": [
+    "off-target function (sales)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "c224ba2d4d496c32"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Talent Acquisition (m/w/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4426644655",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (talent acquisition)",
+    "working student (part-time) role"
+   ],
+   "key": "ead02ea9ab0dc52f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student Marketing & Communications / Werkstudent:in Marketing & Communications (no internship)",
+   "company": "ASML",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498515574",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.2,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, communications)",
+    "asks for C1/fluent German (you have B2)",
+    "may require 6+ months"
+   ],
+   "key": "86ba0e85b8f85f9c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent für Arbeitsvorbereitung Produktion (m/w/d)",
+   "company": "NextPharma",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504263318",
+   "posted": "2026-12-25",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "57e68aa6bd8711bb"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent:in Supply Chain & Logistics Operations (m/w/d)",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209533",
+   "posted": "2026-12-26",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a8ea883efd8915c9"
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "title": "Werkstudent*in für das Information Security Management",
+   "company": "",
+   "location": "Berlin",
+   "url": "https://stellenticket.tu-berlin.de/en/job-offers/209581",
+   "posted": "2026-12-21",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "TU Berlin Stellenticket"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "7672c4e90038aacd"
+  }
+ ]
+}
