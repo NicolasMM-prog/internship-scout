@@ -1,91 +1,90 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:45:58+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-26T08:50:08+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1304,
-  "kept": 332,
-  "merged": 200,
-  "new": 14,
-  "web_search_added": 1
+  "raw": 1314,
+  "kept": 330,
+  "merged": 210,
+  "new": 15
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 16,
+   "count": 29,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 18,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 9,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 13,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 32,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 20,
+   "count": 3,
    "error": ""
   },
   {
@@ -237,15 +236,32 @@
    "ok": true,
    "count": 117,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 1,
-   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "GTM - Founder's Associate Intern, Vertical AI Startup",
+   "company": "MeisterPfad",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504296326",
+   "posted": "2026-12-26",
+   "description": "**Praktikum als Founder's Associate (m/w/d) mit Option auf Übernahme**\n\nWir bauen das KI-native ERP-System für Sanitär-, Heizungs- und Klimabetriebe (SHK). Unsere Pre-Seed-Runde ist abgeschlossen. Seit dem Go-Live haben wir 10 Kunden für uns gewonnen. Für die nächste Wachstumsphase suchen wir eine Person für die Rolle des Founder's Associate.\n\nDu arbeitest eng mit dem Gründerteam und übernimmst von Beginn an echte Verantwortung in einer Rolle, die du selbst mitgestaltest.\n\n**Aufgaben**\n\n* Du baust KI-Agenten für repetitive Aufgaben. Du identifizierst wiederkehrende Abläufe bei unseren Kunden und automatisierst sie, damit Zeit für das Wesentliche frei wird.\n* Du entwickelst unser Launch- und Go-Live-Playbook und etablierst es als Standard für jeden neuen Kunden. Dazu gehören die Einrichtung des Google-Business-Accounts, das IT-Setup und das Onboarding auf unser KI-Betriebssystem. Dein Ziel ist ein Prozess, der jeden Kunden zuverlässig, schnell und in gleichbleibender Qualität live bringt.\n* Du verantwortest die P&L deiner Kunden und entwickelst sie weiter. Du verstehst das Geschäftsmodell deiner Kunden im Detail, identifizierst die relevanten Wachstumshebel und setzt sie konsequent um.\n* Du integrierst dich tief in die jeweilige Branche. Wir bauen kein generisches SaaS, sondern verzahnen uns eng mit den Abläufen unserer Kunden. Dieselbe Tiefe erwarten wir in deinem Verständnis der Kunden.\n\n**Qualifikation**\n\n* Du hast bereits Praktikumserfahrung in Beratung, Banking oder einem Startup gesammelt. Du denkst strukturiert und lieferst trotzdem schnell.\n* Du verfügst über verhandlungssichere Deutschkenntnisse, da unsere Kunden ausschließlich auf Deutsch arbeiten.\n* Du fühlst dich im direkten Kontakt mit unseren Kunden wohl. Du gehst offen auf Unternehmer zu, triffst ihren Ton und baust schnell ein echtes Vertrauensverhältnis auf.\n* Du verbindest operative Exzellenz mit echtem Customer-Success-Denken. Du baust belastbare Prozesse und lässt gleichzeitig Kunden wachsen. Beide Seiten sind für diese Rolle gleich wichtig.\n* Du suchst Ownership und großen Gestaltungsspielraum statt eng definierter Vorgaben.\n\n**Benefits**\n\n* Die Möglichkeit, nach dem Praktikum in Vollzeit übernommen zu werden.\n* Eine wettbewerbsfähige Vergütung.\n* Wir arbeiten fünf Tage pro Woche gemeinsam im Office in Berlin Mitte.\n* Eine direkte Zusammenarbeit mit den Gründern und die Möglichkeit, den Aufbau eines Unternehmens und Teams aus der ersten Reihe mitzugestalten.\n\nWerde Founder's Associate Intern bei Meisterpfad und gestalte die Zukunft von KI im Handwerk mit uns!",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.9,
+   "raw_score": 6.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "b05ef5ce2b40265b"
+  },
   {
    "source": "Web search",
    "title": "Intern Investment Management (m/f/d)",
