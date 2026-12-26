@@ -52,5 +52,11 @@
   "company": "BE Berlin Economics GmbH",
   "reason": "page returns 410",
   "checked": "2026-12-25"
+ },
+ "https://www.arbeitnow.com/jobs/companies/terra-one-climate-solutions-gmbh/working-student-or-intern-data-engineering-berlin-14444": {
+  "title": "Working Student or Intern - Data Engineering",
+  "company": "Terra One Climate Solutions GmbH",
+  "reason": "page returns 410",
+  "checked": "2026-12-26"
  }
 }
