@@ -1,84 +1,84 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T07:45:47+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-27T08:47:37+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1294,
-  "kept": 319,
-  "merged": 203,
+  "raw": 1395,
+  "kept": 409,
+  "merged": 220,
   "new": 19
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 11,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 10,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 7,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 17,
+   "count": 24,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 4,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 10,
+   "count": 32,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
@@ -121,6 +121,12 @@
    "source": "50Hertz (career site)",
    "ok": true,
    "count": 105,
+   "error": ""
+  },
+  {
+   "source": "Vattenfall (sitemap)",
+   "ok": true,
+   "count": 1,
    "error": ""
   },
   {
