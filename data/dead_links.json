@@ -58,5 +58,11 @@
   "company": "Terra One Climate Solutions GmbH",
   "reason": "page returns 410",
   "checked": "2026-12-26"
+ },
+ "https://join.com/companies/heyamaai/15527841-product-intern-applied-ai": {
+  "title": "Product Intern (Applied AI)",
+  "company": "ama Technology GmbH",
+  "reason": "page returns 410",
+  "checked": "2026-12-27"
  }
 }
