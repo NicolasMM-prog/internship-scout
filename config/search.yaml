@@ -44,6 +44,15 @@ google_jobs:
     - "Praktikum Energiewirtschaft Berlin since yesterday"
     - "Werkstudent Data Science Berlin since yesterday"
 
+# Career sites with a vacancies sitemap: title from the URL slug, date from <lastmod>, then the page is read.
+sitemaps:
+  - name: "Vattenfall"
+    url: "https://careers.vattenfall.com/global/vacanciessitemap.xml"
+    url_pattern: '-in-berlin-jid-\d+'
+    student_pattern: 'student|intern|praktik|werkstudent'
+    max_age_days: 60
+    location: "Berlin"
+
 # Career sites without a feed: links are read from the HTML of a search page.
 # link_pattern keeps only links that look like job postings. The briefing's source table shows if one breaks.
 career_pages:
@@ -57,7 +66,7 @@ career_pages:
     urls: ["https://career.50hertz.com/search", "https://career.50hertz.com/students"]
     link_pattern: 'offer-redirect|/offer/'
     location: "Berlin"
-  # Vattenfall: careers.vattenfall.com timed out from GitHub (Dec 2026). Covered by LinkedIn and the web search.
+  # Vattenfall: read from its vacancies sitemap (see sitemaps above); its search page is JavaScript-only.
 
 arbeitsagentur:            # Bundesagentur für Arbeit Jobbörse (public, official, very complete for Germany)
   enabled: true

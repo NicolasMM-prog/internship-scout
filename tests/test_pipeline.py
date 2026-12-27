@@ -209,3 +209,18 @@ def test_atom_feed():
     l = rss.parse_atom(xml.encode(), "TU Berlin Stellenticket")[0]
     assert l.url.endswith("209302") and l.posted == "2026-12-11" and "Strategie" in l.title
     assert Scorer(CFG).keep(l)[0]
+
+
+def test_sitemap_parse_keeps_recent_berlin_student_jobs():
+    from datetime import datetime, timezone
+    from scout.sources import sitemap
+    xml = """<urlset>
+  <url><loc>https://careers.vattenfall.com/global/job/working-student-data-engineer-f-m-d-in-berlin-jid-52691</loc><lastmod>2026-12-20T10:00:00Z</lastmod></url>
+  <url><loc>https://careers.vattenfall.com/global/job/working-student-it-in-berlin-jid-40000</loc><lastmod>2026-03-01T10:00:00Z</lastmod></url>
+  <url><loc>https://careers.vattenfall.com/global/job/working-student-analysis-f-m-d-in-hamburg-jid-52249</loc><lastmod>2026-12-20T10:00:00Z</lastmod></url>
+  <url><loc>https://careers.vattenfall.com/global/job/senior-sap-architect-in-berlin-jid-48397</loc><lastmod>2026-12-21T10:00:00Z</lastmod></url>
+</urlset>"""
+    cfg = {"name": "Vattenfall", "url_pattern": r"-in-berlin-jid-\d+", "location": "Berlin"}
+    out = sitemap.parse(xml, cfg, now=datetime(2026, 12, 27, tzinfo=timezone.utc))
+    assert [l.title for l in out] == ["Working Student Data Engineer"]
+    assert out[0].posted == "2026-12-20" and out[0].company == "Vattenfall"
