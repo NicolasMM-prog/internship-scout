@@ -1,24 +1,24 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T07:46:13+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-28T09:51:56+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1287,
-  "kept": 320,
-  "merged": 198,
-  "new": 9
+  "raw": 1341,
+  "kept": 356,
+  "merged": 211,
+  "new": 13
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 9,
+   "count": 14,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 15,
+   "count": 10,
    "error": ""
   },
   {
@@ -36,49 +36,49 @@
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 22,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 0,
+   "count": 6,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 24,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": ""
   },
   {
@@ -315,6 +315,29 @@
   },
   {
    "source": "Linkedin",
+   "title": "Werkstudent (w/m/d) im Facility Management",
+   "company": "Apleona Italy",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504795074",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.4,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a2312dee4c3fc2ff"
+  },
+  {
+   "source": "Linkedin",
    "title": "Praktikum Deal Advisory Large Cap (w/m/d)",
    "company": "BDO Germany",
    "location": "Berlin, Berlin, Germany",
@@ -331,6 +354,79 @@
    "reasons": [],
    "flags": [],
    "key": "459c1421bf184f19"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Startup Innovation Management",
+   "company": "Deutsche Bahn",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506676542",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.2,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a5fc4ba43f2b48da"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (w/m/d)",
+   "company": "Apleona Italy",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504776761",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "a9a800c691e6ac58"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Personaleinsatzplanung und -steuerung",
+   "company": "Deutsche Bahn",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506679348",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: forecast, optimi",
+    "reputable employer",
+    "skills asked: forecast"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (planung)",
+    "off-target function (personal, steuer)",
+    "working student (part-time) role"
+   ],
+   "key": "8d91ae40a969e9b7"
   },
   {
    "source": "Linkedin",
