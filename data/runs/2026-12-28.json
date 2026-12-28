@@ -1,24 +1,24 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T09:51:56+01:00",
+ "generated_at": "2026-12-28T14:13:03+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1341,
-  "kept": 356,
-  "merged": 211,
-  "new": 13
+  "raw": 1315,
+  "kept": 336,
+  "merged": 220,
+  "new": 24
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 14,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": ""
   },
   {
@@ -30,19 +30,19 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 8,
+   "count": 0,
    "error": ""
   },
   {
@@ -54,13 +54,13 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 6,
+   "count": 8,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 30,
+   "count": 20,
    "error": ""
   },
   {
@@ -72,7 +72,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 30,
+   "count": 12,
    "error": ""
   },
   {
@@ -84,7 +84,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 10,
+   "count": 20,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 281,
+   "count": 282,
    "error": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "source": "50Hertz (career site)",
    "ok": true,
-   "count": 106,
+   "count": 110,
    "error": ""
   },
   {
@@ -192,7 +192,7 @@
   {
    "source": "Helsing (greenhouse)",
    "ok": true,
-   "count": 153,
+   "count": 150,
    "error": ""
   },
   {
@@ -240,11 +240,109 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 116,
+   "count": 115,
    "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Linkedin",
+   "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506816078",
+   "posted": "2026-12-28",
+   "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One+, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert.\n  \n  \nBist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen.\n  \n  \nDeine Aufgaben\n  \n  \n\n* Analyse und Optimierung bestehender Geschäftsprozesse mit Fokus auf Automatisierungspotenziale\n* Konzeption und Implementierung von Automationslösungen (z. B. mit APIs, No-Code/Low-Code-Tools oder Skripten)\n* Unterstützung bei der Integration von KI-Lösungen in operative und strategische Prozesse\n* Erstellung interaktiver Dashboards und Reports (z. B. Excel, Airtable, Power BI)\n* Durchführung von Datenanalysen zur Identifikation von Trends, Mustern und Optimierungspotenzialen\n* Unterstützung bei Forecasting-Modellen und datenbasierten Prognosen\n* Ableitung konkreter Handlungsempfehlungen für verschiedene Unternehmensbereiche\n* Mitarbeit an bereichsübergreifenden Projekten (z. B. Business Development, Operations, Marketing)\n* Dokumentation und Skalierung von Prozessen und Automationslösungen\n\nDein Profil\n  \n  \n\n* Du befindest dich in einem laufenden Studium im Bereich Wirtschaft, Data Science, Informatik, Ingenieurwesen oder vergleichbar oder hast ein starkes fachliches Interesse an den genannten Themenfeldern\n* Starkes Interesse an Automation, Künstlicher Intelligenz und datengetriebenem Arbeiten\n* Erste Erfahrung mit Datenanalyse (z. B. Excel, Python, SQL oder BI-Tools)\n* Grundverständnis von Machine Learning / AI-Anwendungen von Vorteil\n* Erfahrung mit oder Interesse an Automations-Tools ist ein Plus\n* Analytisches Denkvermögen und Fähigkeit zur datenbasierten Entscheidungsfindung\n* Kenntnisse in KPI-Definition und Performance-Messung\n* Verständnis für Geschäftsprozesse und Skalierungslogiken\n* Strukturierte, eigenständige und lösungsorientierte Arbeitsweise\n* Gute Kommunikations- und Präsentationsfähigkeiten\n* Teamfähigkeit und Interesse an bereichsübergreifender Zusammenarbeit\n\nDu bist interessiert, auch wenn du nicht alle Anforderungen erfüllst? Bewirb dich trotzdem! Wir freuen uns darauf, dein Potenzial zu entdecken - unabhängig davon, ob deine Erfahrung jede einzelne Voraussetzung erfüllt. ☀️\n  \n  \nWas du lernst / mitnimmst\n  \n  \n\n* Praktische Erfahrung in der Integration von AI in reale Business-Prozesse\n* Aufbau von Know-how im Bereich Process Automation & Data Engineering\n* Entwicklung von skalierbaren, datengetriebenen Lösungen\n* Einblicke in strategisches Business Development und Growth-Themen\n* Arbeit an echten Use Cases mit direktem Impact\n\nDarauf kannst Du Dich freuen\n  \n  \n\n* Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit.\n* Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten.\n* Das ideale Setup für deinen Fokus – exzellente Ergebnisse entstehen dort, wo die Bedingungen stimmen. Deshalb arbeitest du bei uns vor Ort in unserem Office in Berlin-Friedrichshain – mit kurzen Wegen, direktem Austausch und allem Setup, das du für konzentriertes Arbeiten brauchst.\n* Grown-up Business & Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt.\n* Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt.\n* Bleib auf dem Laufenden & gestalte mit - Transparente All-Hands, kurze Entscheid",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 8.4,
+   "raw_score": 13.0,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, strom, solar, batterie",
+    "AI/data: ai",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: python, forecast, sql"
+   ],
+   "flags": [],
+   "key": "71c0eca98d0f9d6f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506805407",
+   "posted": "2026-12-28",
+   "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One+, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert.\n  \n  \nBist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen.\n  \n  \n****Deine Aufgaben****\n\n* Analyse und Optimierung bestehender Geschäftsprozesse mit Fokus auf Automatisierungspotenziale\n* Konzeption und Implementierung von Automationslösungen (z. B. mit APIs, No-Code/Low-Code-Tools oder Skripten)\n* Unterstützung bei der Identifikation und Umsetzung von Wachstumsinitiativen in operativen Geschäftsbereichen\n* Erstellung und Weiterentwicklung interaktiver Dashboards sowie Durchführung von Datenanalysen zur Identifikation von Trends, Mustern und Optimierungspotenzialen (z. B. mit Excel, Airtable oder Power BI)\n* Unterstützung bei Forecasting-Modellen sowie Ableitung datenbasierter Handlungsempfehlungen für verschiedene Unternehmensbereiche\n* Mitarbeit bei der Planung, Steuerung und Umsetzung bereichsübergreifender Business-Development-Initiativen\n* Dokumentation und Skalierung von Prozessen und Automationslösungen\n\n****Dein Profil****\n\n* Laufendes Studium im Bereich Wirtschaft, Data Science, Informatik, Ingenieurwesen oder einer vergleichbaren Fachrichtung bzw. großes Interesse an datengetriebenem Arbeiten\n* Starkes Interesse an datengetriebenem Arbeiten\n* Erste Erfahrung in der Datenanalyse (z. B. mit Excel, Python, SQL oder BI-Tools) sowie idealerweise Berührungspunkte mit Automatisierungs-Tools\n* Analytische, strukturierte und lösungsorientierte Arbeitsweise mit einem guten Verständnis für Geschäftsprozesse, KPIs und datenbasierte Entscheidungsfindung\n* Ausgeprägte Kommunikations- und Teamfähigkeit sowie Freude an der bereichsübergreifenden Zusammenarbeit\n\n*Du bist interessiert, auch wenn Du nicht alle Anforderungen erfüllst? Bewirb Dich trotzdem! Wir freuen uns darauf, Dein Potenzial zu entdecken – unabhängig davon, ob Deine Erfahrung jede einzelne Voraussetzung erfüllt.*\n****Deine Lern- und Entwicklungsmöglichkeiten****\n\n* Praxiserfahrung in Business Operations und der Skalierung operativer Geschäftsprozesse\n* Einblicke in strategisches Business Development und Growth-Themen\n* Mitarbeit an bereichsübergreifenden Projekten mit direktem Impact auf Wachstum und Effizienz\n* Entwicklung datenbasierter Entscheidungs- und Analysekompetenzen\n* Arbeiten in einem dynamischen, schnell wachsenden Umfeld mit viel Gestaltungsspielraum und Eigenverantwortung\n\n****Darauf kannst Du Dich freuen****\n\n* Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit.\n* Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten.\n* Das ideale Setup für deinen Fokus - Wir sind überzeugt, dass exzellente Ergebnisse dort entstehen, wo die Bedingungen stimmen. Deshalb setzen wir auf ein hybrides Arbeitskonzept, das dir die Freiheit gibt, immer genau so zu arbeiten, wie es am besten zu deinen Aufgaben passt. Du brauchst neue Impulse auf internationalem Niveau? Mit Workflex bieten wir, abhängig von deiner Verantwortung, die Möglichkeit, deine Tätigkeit bis zu 30 Tage im Jahr ins Ausland zu verlegen.\n* Grown-up Business & Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt.\n* Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklic",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 7.4,
+   "raw_score": 9.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energie, strom, solar, batterie",
+    "AI/data: analytics",
+    "energy x AI crossover",
+    "reputable employer",
+    "skills asked: python, forecast, sql"
+   ],
+   "flags": [],
+   "key": "15a6fb8f6875a153"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern - Strategy & Finance (m/w/d)",
+   "company": "VREY",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4428494301",
+   "posted": "2026-12-28",
+   "description": "**Über uns**\n\nBei\n**VREY**\nbauen wir das\n**EnergyOS für Mehrfamilienhäuser**\n.\n\nIn Deutschland stehen über\n**3,3 Millionen Mehrparteienhäuser**\n– und sie sind das schwarze Loch der Energiewende. <1% Solardurchdringung. <2% Smart Metering. Kaum Flexibilität oder intelligentes Energiemanagement.\n\nGleichzeitig zwingt die Regulierung Eigentümer zu massiven Investitionen: Solar wird zur Pflicht, Smart Meter müssen in den nächsten 5 Jahren flächendeckend ausgerollt werden, Heizung und Mobilität elektrifizieren sich. Das Mehrfamilienhaus wird vom Betongold zum aktiven Teil der dezentralen Energieinfrastruktur.\n\nWas fehlt, ist ein integriertes System, das diesen Wandel wirtschaftlich und operativ beherrschbar macht.\n\n**VREY kombiniert zertifizierten Messstellenbetrieb mit eigener Software**\nund ermöglicht Eigentümern erstmals, ihren selbst erzeugten Solarstrom direkt an ihre Mieter zu verkaufen – einfach und ohne selbst zum Energieversorger zu werden (§42b EnWG).\n\nDamit wird regulatorischer Zwang zu einer profitablen und planbaren Chance:\n\n* **Zweistellige Renditen und Wertsteigerung für Eigentümer,**\n* **~20 % Stromkostenersparnis für Mieter,**\n  und\n* **digitale Infrastruktur für Speicher, Wärmepumpen und Flexibilität.**\n\nBereits heute betreuen wir eine dreistellige Anzahl an Projekten - darunter die größten Bestandshalter und Wohnungsbaugenossenschaften - in allen 16 Bundesländern. Damit gehören wir nach kürzester Zeit zu den führenden Anbietern im Markt.\n\nIm Zuge unserer Seed-Finanzierung haben wir\n**3,3 Mio. € von führenden Impact- und Energy-VCs**\n(u. a. Rubio Impact Ventures, HTGF, Kopa Ventures) eingesammelt. Mit dem frischen Kapital gehen wir in die nächste Wachstumsphase und bauen unser Team gezielt aus.\n\nWir stehen am Anfang eines strukturellen Marktumbruchs. Wer heute die Energieinfrastruktur im Mehrfamilienhaus definiert, prägt sie für Jahrzehnte. Werde Teil von VREY und baue mit uns das führende EnergyOS.\n\n**Dein Profil**\n\n* Du hast bereits erste Erfahrungen im\n  **Consulting (Tier 1/Tier 2)**\n  ,\n  **High-Growth Start-ups**\n  (idealerweise\n  **Operations oder Prozessoptimierung**\n  )\n  **,**\n  oder im\n  **Projektmanagement**\n  in Form von Praktika gesammelt\n* Du studierst aktuell im Bachelor oder Master in einem relevanten Bereich wie z.B. Wirtschaftsingenieurswesen, Energiewiertschaft oder Betriebswirtschaft oder befindest dich in deinem Gap-Year\n* Du denkst unternehmerisch, triffst eigenständig fundierte Entscheidungen und setzt klare Prioritäten mit Blick auf Impact, Skalierbarkeit und langfristigen Unternehmenserfolg\n* Du bringst ein ausgeprägtes Interesse an Start-ups, Energie oder Immobilien mit\n* Du suchst bewusst keinen 9-to-5-Job, sondern willst in einem schnelllebigen, gründer-nahen Umfeld Verantwortung übernehmen, Strukturen aufbauen und das Wachstum aktiv mitgestalten\n* Du strebst danach, die beste Version deiner selbst zu werden und suchst Umgebungen, in denen du dein volles Potenzial entfalten kannst\n* Du bist in\n  **Berlin**\n  (oder bereit umzuziehen) - unser Büro ist unser Homebase\n* Du sprichst\n  **Deutsch und Englisch fließend**\n\n**Deine Aufgaben**\n\n**Mission der Rolle**\n\nDu unterstützt unseren COO Cedric bei Finance-Themen, administrativen & strategischen Aufgaben sowie bei der Weiterentwicklung von Prozessen seines Energy Operations Team.\n\nDein Ziel: Strategische und administrative High-Prio Projekte strukturiert voranbringen, interne Prozesse skalierbarer machen und Cedric datenbasierte Entscheidungen ermöglichen. Dabei wirst du ein tiefes Verständnis für Finance, Operations und Start-Up-Strategie entwickeln.\n\n**1. Unterstützung bei Finanz-, Admin- und Strategiethemen**\n\n* Du arbeitest eng mit Cedric und dem Energy Operations Team zusammen und hilfst, reibungslose Projektabläufe sicherzustellen\n* Du übernimmst eigenständig (Finance-)Teilprojekte und sorgst für eine strukturierte Dokumentation und Umsetzung\n* Du hilfst dabei, Entscheidungsprozesse zu strukturieren und operativ sauber aufzusetzen\n\n**2",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "energy: energy, energie, strom, solar",
+    "energy business role: finance, financ",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "9d752daa3cf520ab"
+  },
+  {
+   "source": "Indeed",
+   "title": "PhD Economics Internship",
+   "company": "Zalando",
+   "location": "Berlin, BE, Germany",
+   "url": "https://jobs.zalando.com/de/jobs/2726770-PhD-Economics-Internship",
+   "posted": "2026-12-28",
+   "description": "Ort\n\nGermany - Berlin\n\nVertrag\n\nFull time\n\nJob-Kategorie\n\nApplied Science & Research\n\n  \n\n**THE ROLE & THE TEAM**\n=======================\n\n  \n  \n\nZalando Marketing Services (ZMS), the retail media business of Zalando, is looking for a PhD Economics intern to help us understand how advertisers on our platform set and change their ad budgets over time. This is a full-time, paid internship in our Applied Science team in Berlin.\n\n  \n  \n\nThe brands and sellers who advertise on Zalando also sell on it. Their future ad budgets depend partly on the return they get today, and that return depends on how we price, rank and report ads. We currently turn short-term test results into future ad revenue with a heuristic. You will replace it with an estimate.\n\n  \n  \n\nThe core questions:\n\n* How much, and after what delay, do advertisers' budgets respond to the return they experience?\n* Do advertisers respond to platform-reported return, to their own net profit, or to incremental return?\n* How do advertisers who set a return target behave differently from those who leave return to the platform?\n* Why did two randomized discount experiments show no short-term change in spending?\n  \n\nYour results will directly shape how we evaluate A/B tests and how we set ad prices and bidding. You will work with partner-level panel data and randomized experiments, and the work can form a dissertation chapter or paper, with the platform anonymized.\n\n**WHAT WE’D LOVE YOU TO DO (AND LOVE DOING)**\n=============================================\n\n* Empirical research on how advertisers make budget decisions, using a large partner-level panel of ad spend, budgets, return targets, reported results and sales on the platform.\n* Causal inference in a marketplace setting, where much of the variation in advertiser return comes from platform decisions on prices and ranking, and where two randomized experiments are available.\n* Measurement questions where attribution meets incrementality: the gap between the return the platform reports and the return ads actually cause, and how advertisers act on each.\n* Close collaboration with economists and data scientists in Applied Science, with your results feeding into how we evaluate A/B tests and set ad prices and bidding.\n* Regular exchange with Product and Commercial leadership, who use the findings to make decisions.\n  \n\n  \n\n**WE’D LOVE TO MEET YOU IF YOU ARE**\n====================================\n\n  \n  \n\n* a PhD student in Economics or a related field, in your third year or later\n* Doing a coursework or research in applied econometrics: panel data, instrumental variables, difference-in-differences or experimental design\n* Working knowledge of Python, R or Stata; SQL or Spark\n  \n\n  \n\nPREFERRED\n\n  \n  \n\n* Research interest in empirical industrial organization, advertising, marketplaces or firm behavior\n* Experience working with large administrative or transaction datasets\n\nNach der Prüfung werden unsere Recruiter\\*innen über eine offizielle Zalando E-Mail-Adresse (@zalando.de) Kontakt aufnehmen.\n\nIn einigen Fällen arbeiten wir auch mit einer Auswahl von Headhunter\\*innen und Agenturen zusammen, um bestimmte Positionen zu besetzen. Bitte beachte, dass weder Zalando noch unsere Rekrutierungspartner\\*innen irgendeine Art von Bezahlung verlangen, um sich für eine Stelle zu bewerben oder an einem Vorstellungsgespräch teilzunehmen.\n\n  \n\n**Über** **Zalando**\n--------------------\n\nZalando wurde 2008 in Berlin gegründet und ist die führende europäische Technologieplattform für Mode und Lifestyle. Wir verbinden 62 Millionen aktive Kund\\*innen mit mehr als 7.000 Marken in 29 Märkten. Unser Geschäft basiert auf einer einzigartigen, KI-gestützten Daten- und Infrastrukturplattform. Für unsere Kund\\*innen bietet unser Multi-App-Ansatz – bestehend aus Zalando, ABOUT YOU und Lounge by Zalando – ein inspirierendes, hochgradig personalisiertes Einkaufserlebnis. Für unsere Partner bauen wir das Betriebssystem für den E-Commerce. Über ZEOS, Tradebyte und ",
+   "job_type": "fulltime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 3.6,
+   "raw_score": 3.2,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki, data scien, python",
+    "reputable employer",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "aimed at PhD students: apply anyway, but expect that bar"
+   ],
+   "key": "8193da4494e711da"
+  },
   {
    "source": "Linkedin",
    "title": "Business Operations Internship (w/m/d)",
@@ -315,6 +413,46 @@
   },
   {
    "source": "Linkedin",
+   "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506818084",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "e5b6fe3229b5fd13"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Organiser Growth Intern (m/f/d)",
+   "company": "GrowEvents",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4504734239",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "b658c6306160557b"
+  },
+  {
+   "source": "Linkedin",
    "title": "Werkstudent (w/m/d) im Facility Management",
    "company": "Apleona Italy",
    "location": "Berlin, Berlin, Germany",
@@ -377,6 +515,124 @@
     "working student (part-time) role"
    ],
    "key": "a5fc4ba43f2b48da"
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "title": "Creative Production Intern, Social Media",
+   "company": "Tandem",
+   "location": "Berlin",
+   "url": "https://berlinstartupjobs.com/internships/creative-production-intern-social-media-tandem/",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Berlin Startup Jobs"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (social media)"
+   ],
+   "key": "3fe8a79b9358981a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Key Account / Partner Management - Deutschsprachig",
+   "company": "tink",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4494312962",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: klima, nachhaltig"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "f5e6c2cef706bd18"
+  },
+  {
+   "source": "Linkedin",
+   "title": "WERKSTUDENT IM BEREICH OFFICE MANAGEMENT UND VERWALTUNG (M/W/D)",
+   "company": "Moore TK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504799430",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.2,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, optimi"
+   ],
+   "flags": [
+    "off-target function (office management)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "0f4d46376e1c0734"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum (m/w/d) Marktplatz-Management & Datenpflege",
+   "company": "Konsolenkost GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=01873347cbb953c0",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, data scien, python",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "a98c573250ee40ce"
+  },
+  {
+   "source": "Indeed",
+   "title": "Praktikum (m/w/d) Social Media, Marketing & PR",
+   "company": "Konsolenkost GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=3b214e8e9d16075c",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -5.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, social media)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "may require 6+ months"
+   ],
+   "key": "5973a698072a3f77"
   },
   {
    "source": "Linkedin",
