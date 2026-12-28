@@ -64,5 +64,11 @@
   "company": "ama Technology GmbH",
   "reason": "page returns 410",
   "checked": "2026-12-27"
+ },
+ "https://www.rolandberger.com/en/Join/All-Jobs/Intern-Data-Science-(all-genders)-REF1567G.html": {
+  "title": "Intern Data Science (all genders)",
+  "company": "Roland Berger",
+  "reason": "page returns 404",
+  "checked": "2026-12-28"
  }
 }
