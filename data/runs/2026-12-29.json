@@ -1,36 +1,36 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T09:50:15+01:00",
+ "generated_at": "2026-12-29T13:37:22+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1312,
-  "kept": 338,
-  "merged": 209,
-  "new": 20
+  "raw": 1348,
+  "kept": 363,
+  "merged": 223,
+  "new": 26
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 18,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 2,
+   "count": 24,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 18,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": ""
   },
   {
@@ -48,7 +48,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -72,25 +72,25 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 3,
+   "count": 33,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 43,
+   "count": 42,
    "error": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "TU Berlin Stellenticket",
    "ok": true,
-   "count": 278,
+   "count": 288,
    "error": ""
   },
   {
@@ -144,7 +144,7 @@
   {
    "source": "1KOMMA5° (personio)",
    "ok": true,
-   "count": 347,
+   "count": 346,
    "error": ""
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "Doctolib (ashby)",
    "ok": true,
-   "count": 116,
+   "count": 117,
    "error": ""
   }
  ],
@@ -289,6 +289,75 @@
    ],
    "flags": [],
    "key": "bb7dee1d548567d1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) für KI & Social Media",
+   "company": "Dassbach Küchen Werksverkauf",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505095111",
+   "posted": "2026-12-29",
+   "description": "**Gestalte mit uns die digitale Zukunft von Dassbach Küchen**\nSeit 1953 steht Dassbach Küchen für Qualität, individuelle Küchenplanung und persönliche Beratung. Jetzt möchten wir unsere digitale Präsenz auf das nächste Level bringen. Dafür suchen wir Dich. Du begeisterst Dich für künstliche Intelligenz, Social Media und kreative Inhalte? Dann bist Du bei uns genau richtig.\n  \n  \n**Deine Aufgaben**\n\n* Aufbau und Pflege unserer Unternehmensprofile auf KI-Plattformen\n* Optimierung unserer Sichtbarkeit in ChatGPT, Gemini und weiteren KI-Systemen\n* Erstellung und Bearbeitung von Videos, Reels und digitalen Werbeanzeigen\n* Gestaltung von Social-Media-Inhalten mithilfe moderner KI-Tools\n* Recherche und Umsetzung neuer digitaler Trends\n\n**Das bringst Du mit**\n\n* Laufendes Studium, idealerweise im Bereich Marketing, Medien oder Informatik\n* Begeisterung für KI, Social Media und digitale Technologien\n* Kreativität und ein gutes Gespür für ansprechende Inhalte\n* Erste Erfahrungen mit ChatGPT, Canva, CapCut oder ähnlichen Tools\n* Eigenständige und strukturierte Arbeitsweise\n* Deutschkenntnisse in Wort und Schrift auf mindestens B2-Niveau (zwingend erforderlich)\n\n**Das bieten wir Dir**\n\n* Flexible Arbeitszeiten mit bis zu 20 Stunden pro Woche\n* Viel kreativen Freiraum für Deine eigenen Ideen\n* Arbeiten mit modernen KI- und Marketing-Tools\n* Kurze Entscheidungswege und flache Hierarchien\n* Aktive Mitgestaltung der digitalen Zukunft eines traditionsreichen Familienunternehmens\n\n**Du hast Lust, mit uns neue Wege zu gehen? Dann bewirb Dich jetzt und werde Teil des Dassbach-Teams.**",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c1a27bf6d33fe2ed"
+  },
+  {
+   "source": "Linkedin",
+   "title": "MERICS Internship - Research Program",
+   "company": "Mercator Institute for China Studies (MERICS)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505083307",
+   "posted": "2026-12-29",
+   "description": "**MERICS Internship**\nMERICS is looking for committed and flexible team players to contribute as full-time interns (40 hours per week) to its research programs.\n**The current round of applications for internships starting in April 2027 is open from January 1 to 15, 2027.**\nOur interns apply and expand the skills acquired during their studies in a dynamic working environment, contributing to independent policy-oriented research on China.\n  \n  \nInternships at MERICS have a duration of\n**three months**\nand are offered at four different times throughout the year, starting either in\n**January, April, July**\nor\n**October**\n. Interns receive a small remuneration.\n  \n  \n**MERICS offers the opportunity for interns**\n\n* to contribute to independent policy-oriented research on China\n* to be part of a dynamic and highly dedicated team\n* to apply and expand the skills you have acquired during your studies, by conducting research based on English and Chinese primary sources, performing data analysis and writing short reports, as well as assisting in preparing events and presentations\n\n**MERICS expects**\n\n* Studies in Political Science, International Relations, Economics, Law, Sociology, Sciences/Technology, Journalism or Area Studies with a relevant focus on Asia and/or China\n* Enrollment at a university in a first BA or MA program during the entire internship.\n* Good knowledge of the political and economic system of the People’s Republic of China\n* Very good command of written and spoken English and good Chinese language skills (for research program Politics and Society: very good knowledge, ability to read fluently and summarize source content concerning a wide range of topics); working knowledge of German would be a bonus\n* Attention to detail and high degree of reliability\n* Proficient with Microsoft Office (especially Word, Excel and PowerPoint)\n\nMERICS does not offer remote internships. All interns are required to live and work in Berlin for the duration of their internship with us.\n  \n  \nMERICS offers internships in different research programs:\n  \n  \n\n* Politics and Society: China’s domestic politics, party state and legal system; social policy; public debates, media and human rights\n* Economy: China's economic development; industrial policy; trade; FDI/ODI; third market competition; foreign business in China\n* Foreign Relations: China's foreign, security and defense policies; China’s global role and geopolitical dynamics; EU-China and Europe-China relations; Indo-Pacific; China’s global initiatives\n* Science, Technology and Innovation: China's tech ambitions in areas such as artificial intelligence, semiconductors, quantum technology and biotech; scientific research collaboration; cybersecurity; data-driven research methodologies\n\nWe do not expect you to have in-depth knowledge of each of these topics but recommend that you apply to the program that best fits with your academic background, interests and past experiences. A lot of overlap exists between each of these programs and you are likely to interact with analysts from all four teams during your time at MERICS. We cannot guarantee to be able to offer you an internship in the desired research program, but we will take your preference very seriously.\n  \n  \n**How To Apply**\nApplications from people with a history of migration, black people/people of color and people with disabilities are expressly welcome. We value diversity and are committed to diversity and equal opportunities - we therefore welcome all applications, regardless of ethnic or social background, nationality, age, gender, disability, religion and sexual orientation.\n  \n  \nPlease send a cover letter and a CV exclusively electronically via our application tool and express your preference order in the cover letter.\n  \n  \nThese documents need to be submitted to us in English.\n  \n  \nBefore you apply, please make sure that you are already legally allowed to work in Germany. MERICS will unfortunately not be able to sponsor",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: research",
+    "start date matches spring 2027"
+   ],
+   "flags": [],
+   "key": "8ef0afc1b1de1a11"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Prozessoptimierung Mechanische Fertigung (w/m/x)",
+   "company": "BMW Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4496488678",
+   "posted": "2026-12-29",
+   "description": "**THEORETISCH DIE BESTE ENTSCHEIDUNG. PRAKTISCH AUCH.**\n**TEILE DEINE LEIDENSCHAFT.**\nNur hochprofessionelle Abläufe in dynamischen Teams produzieren innovative Spitzentechnologie. Aber Fahrfreude wird bei uns von der Entwicklung bis zur Fertigung vor allem auch mit Spaß an der Arbeit und Begeisterung für das gemeinsame Projekt realisiert. Deshalb geben wir Studierenden bei uns nicht nur die Gelegenheit zum Zuhören, sondern auch zum Mitreden und Weiterdenken.\n  \n  \nUnser Team in der Mechanischen Fertigung bei der BMW Group stellt zentrale Antriebskomponenten wie Zylinderköpfe, Kurbelgehäuse, Pleuel, Kurbelwellen und Gelenkwellen her. Im Rahmen deines Praktikums erhältst du vielfältige Einblicke in die Produktionsprozesse und unterstützt bei der Optimierung von Fertigungsabläufen unter Berücksichtigung von Qualitäts- und Kostenzielen.\n  \n  \n**Was erwartet dich?**\n\n* Du unterstützt bei der Optimierung von Fertigungsprozessen für Antriebskomponenten unter Berücksichtigung relevanter Qualitäts- und Kostenziele.\n* Außerdem wirkst du bei der Erstellung von Machbarkeitsstudien mit und begleitest technische Prozessanalysen im Produktionsumfeld.\n* Darüber hinaus unterstützt du bei der Anwendung moderner Planungstools und CAD-Systeme zur Visualisierung und Optimierung von Anlagenlayouts und Prozessabläufen.\n* Zudem erhältst du Einblicke in die bereichsübergreifende Zusammenarbeit und wirkst bei der Abstimmung mit Entwicklung, Qualitätssicherung und Planung mit.\n* Außerdem unterstützt du bei der Dokumentation von Projektergebnissen sowie bei der Erstellung und Aufbereitung von Präsentationen für Entscheidungsgremien.\n\n**Was bringst du mit?**\n\n* Studium des Maschinenbaus, Wirtschaftsingenieurwesens, der Fahrzeugtechnik oder eines vergleichbaren Studiengangs.\n* Umfangreiche Kenntnisse in den Bereichen Fertigungstechnik, Konstruktion oder Produktionslogistik.\n* Sicherer Umgang mit MS Office; Kenntnisse in CAD-Anwendungen sind von Vorteil.\n* Ausgeprägtes technisches Interesse sowie Verständnis für komplexe Zusammenhänge in der Produktentwicklung.\n* Eigeninitiative und Teamfähigkeit sowie eine strukturierte und sorgfältige Vorgehensweise.\n* Gute Deutsch- und Englischkenntnisse.\n\nDu begeisterst dich für innovative Fertigungstechnologien, Prozessoptimierung und die Produktion von Antriebskomponenten und möchtest wertvolle Praxiseinblicke in die Mechanische Fertigung der BMW Group gewinnen? Dann freuen wir uns auf deine Bewerbung.\n  \n  \nHinweis: Bitte reiche deine vollständigen Bewerbungsunterlagen ausschließlich online über unsere Karriereseite ein. Bewerbungen über andere Kanäle, insbesondere per E-Mail, können nicht berücksichtigt werden.\n  \n  \n**Was bieten wir dir?**\n\n* Umfassendes Mentoring & Onboarding.\n* Persönliche & fachliche Weiterentwicklung.\n* Flexible Arbeitszeiten.\n* Mobilarbeit.\n* Attraktive & faire Vergütung.\n* Apartments für Studierende (nach Verfügbarkeit & nur am Standort München).\n* Und vieles mehr siehe jobs/waswirbieten\n\n**Startdatum:**\nfrühestens ab 11.01.2027\n  \n  \n**Dauer:**\n6 Monate\n  \n  \n**Arbeitszeit:**\nVollzeit\n  \n  \nHilfreiche Tipps zu deiner Bewerbung und dem Bewerbungsprozess findest du hier.\n  \n  \nWir bei der BMW Group legen großen Wert auf Gleichbehandlung und Chancengleichheit. Unsere Recruiting-Entscheidungen basieren auf der Persönlichkeit, den Erfahrungen und Fähigkeiten der Bewerber:innen. Mehr dazu hier.\n  \n  \nPraktikant Prozessoptimierung Mechanische Fertigung (w/m/x)",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 4.4,
+   "raw_score": 4.0,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "29d0ceb398e640b3"
   },
   {
    "source": "Linkedin",
@@ -451,6 +520,73 @@
     "may require 6+ months"
    ],
    "key": "90fa3f1cb2afd0c9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) HR / Personalmanagement",
+   "company": "Storck",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505895737",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (hr, personal)",
+    "working student (part-time) role"
+   ],
+   "key": "59faaef8cf2106a2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Unternehmenskommunikation (m/w/d)",
+   "company": "Lucid Labs",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505075345",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (kommunikation)",
+    "working student (part-time) role"
+   ],
+   "key": "d386f9981f063f4e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Finanzplanprüfung und Projektcontrolling (m/w/d)",
+   "company": "aconium GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505083163",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (controlling)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "5d1c873272f612a3"
   },
   {
    "source": "Linkedin",
