@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:46:01+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1368,
+  "kept": 388,
+  "merged": 219,
+  "new": 20
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 22,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 6,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 43,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 278,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 111,
+   "error": ""
+  },
+  {
+   "source": "Vattenfall (sitemap)",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 347,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 150,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 116,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in Data Science (m/w/d) - Intelligente Elektrodenüberwachung bei Implantaten",
+   "company": "BIOTRONIK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4507005418",
+   "posted": "2026-12-29",
+   "description": "BIOTRONIK ist einer der weltweit führenden Hersteller kardio- und endovaskulärer Implantate und Katheter für Herzrhythmusmanagement, Elektrophysiologie und Vaskuläre Intervention. Als weltweit tätiges Unternehmen mit Hauptsitz in Berlin entwickeln, produzieren und vertreiben wir qualitativ höchstwertige Medizinprodukte auf dem neuesten Stand von Forschung und Technologie. Unser Erfolg basiert auf der Kompetenz und der ergebnisorientierten Zusammenarbeit unserer Mitarbeiter.\n  \n  \n**Deine Aufgaben**\n\n* Mitarbeit an der Weiterentwicklung von Machine Learning Algorithmen bzw. statistischen Modellen zur Analyse medizinischer Signale\n* Aufbereitung & Visualisierung von Ergebnissen & Datenzusammenhängen für die entwickelten Algorithmen\n* Mitarbeit an und Weiterentwicklung von in-house Python-Paketen\n* Präsentation und Kommunikation der Ergebnisse in der Gruppe\n\n**Dein Profil**\n\n* Student\\*in der Fachrichtung Informatik, Physik, Mathematik, Elektrotechnik oder einer verwandten Fachrichtung\n* Ausgeprägtes mathematisch-naturwissenschaftliches Interesse\n* Erfahrung in mindestens einer höheren Programmiersprache, idealerweise Python\n* Interesse an Medizinprodukten und Bereitschaft sich in komplexe Aufgabenstellungen einzuarbeiten\n* Erfahrungen mit Machine Learning Methoden & SQL wünschenswert\n* Gute Deutsch- & Englischkenntnisse\n\n**Was wir bieten**\n\n* Internationales Arbeiten im herausfordernden & abwechslungsreichen Umfeld der Medizintechnik\n* Sorgfältiges Onboarding mit Buddy-System und Individuelle Möglichkeiten zur Fort- und Weiterbildung\n* Attraktive Tarif-Gehälter, 15,43 € / Std. (in den ersten 3 Monaten) & 17,69 € / Std. (ab dem 4. Monat)\n* Flexible Arbeitszeiten, 30 Tage Urlaub, Mobiles Arbeiten und vielfältige Gesundheitsangebote\n\nHaben wir dein Interesse geweckt? Dann bewirb dich bitte über unsere Karriereseite! Wir freuen uns auf dich.\n  \n  \nStandort: Berlin | Arbeitszeit: Teilzeit | Vertragsart: Befristet (1 Jahr)\n  \n  \nJetzt bewerben unter: https://www.biotronik.com/de-de/karriere\n  \n  \nKennziffer: 62724 | Ansprechpartnerin: Shirley Reisner\n  \n  \nSchwerbehinderte Menschen werden bei gleicher Eignung bevorzugt berücksichtigt.",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: data scien",
+    "skills asked: python, sql"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "47ade216d13bae29"
+  },
+  {
+   "source": "Linkedin",
+   "title": "AI Marketing Strategist Intern - Berlin (German Speaking)",
+   "company": "Uplane",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505837099",
+   "posted": "2026-12-29",
+   "description": "**About Uplane**\nCompanies waste billions on bad ads, mismatched landing pages, and poor budget allocation. Uplane fixes this by building the AI technology for the marketing agency of the future. Our software supports marketing teams with static ad creation, video ad creation, landing page design, budget allocation, and much more. We are building the AI software for the next generation of AI-native marketers and need ambitious marketing strategists with strong judgment who will use our AI engine to plan, run and scale campaigns for our customers.\n  \n  \n\n* \\\n\nAbout The Role\\*\\*\n  \n  \nWe're seeking a highly skilled and proactive Intern to join our team full-time, on-site in Berlin\n**for at least four months**\n. In this role, you will help tackle the daily business side by side with our fast-moving and ambitious team.\n  \n  \n**Why Join**\n\n* Be an early employee at a well-funded startup\n* Solve a critical problem in a massive market\n* Take ownership and grow quickly\n* Culture: fast-moving, ambitious, fun, humble\n\n**Responsibilities**\n**Creative & Growth Ops:**\nYou use AI to create high-performance ads and landing pages. You manage campaign setups and optimize budgets based on performance.\n  \n  \n**Requirements**\n\n* Bachelor’s or Master’s degree\n* Passion for marketing, you love creative work\n* Strong social skills, you love working with people\n* German Speaking\n* Fast learner, hard-working, and stress-resistant; willing to solve whatever problem you or the customers may face\n\n**Nice to Have**\n\n* Previous touchpoints with marketing or AdTech\n* Prior experience in an early-stage startup or another fast-paced environment",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "bb7dee1d548567d1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in (w/m/d) - für Integration und Deutschsprachlehre",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4466079647",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 2.7,
+   "raw_score": 2.2,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, photovolta, solar",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "b4655b90262835ba"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)!",
+   "company": "TenMedia GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505013581",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.3,
+   "raw_score": 1.0,
+   "tier": "other",
+   "reasons": [
+    "energy: flexibilit, klima",
+    "skills asked: git"
+   ],
+   "flags": [],
+   "key": "43c8539e97d12538"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Master's Internship (Pflichtpraktikum) – Computational Chemistry (m/f/d)",
+   "company": "ecopals",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505032489",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin",
+    "Indeed"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: machine learning, modelling, simulation, python",
+    "skills asked: python, git"
+   ],
+   "flags": [
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "d5424961e84b4e0b"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum im Growth Management (m/w/d)",
+   "company": "Werkia",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4504798055",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 1.0,
+   "raw_score": 0.8,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "39117e978935f2d0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) Commercial Strategy & Execution",
+   "company": "BIOTRONIK",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506895784",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi",
+    "skills asked: optimization"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "9c8c75ea58282c0f"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student (m/f/d) - Warehouse & Logistics / Fulfillment",
+   "company": "SensitHaptics",
+   "location": "Potsdam, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505027176",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.7,
+   "raw_score": 0.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, optimi",
+    "skills asked: optimization"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "6f3c949959dd7f0e"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Build Your Own Internship – m/f/d (min. 6 Months)",
+   "company": "Langdock",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506842751",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.2,
+   "raw_score": 0.2,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "may require 6+ months"
+   ],
+   "key": "90fa3f1cb2afd0c9"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Intern (m/w/d)",
+   "company": "dsb",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505054024",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "a5667207f772557d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant:in Social Media (m/w/d)",
+   "company": "gocomo",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505006376",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, analytics"
+   ],
+   "flags": [
+    "off-target function (social media)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "59f44be77bbeee28"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Graphic Design Intern",
+   "company": "Trade Republic",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505816041",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "off-target function (design)"
+   ],
+   "key": "3c3750ed6bea19bc"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Pflichtpraktikum – Community, Events & Social Media (m/w/d)",
+   "company": "snacked.ai",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505034543",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki"
+   ],
+   "flags": [
+    "off-target function (social media, event)",
+    "mentions mandatory internship (Pflichtpraktikum): ask if voluntary is OK"
+   ],
+   "key": "055fbb31c7f553ec"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Working Student - Influencer Marketing Italy/Germany",
+   "company": "Vanatari",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505007921",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -5.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing)",
+    "may require 6+ months",
+    "working student (part-time) role"
+   ],
+   "key": "6df422617d51e4ae"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent*in (m/w/d) Digitale Infrastrukturen",
+   "company": "inno2grid GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505008816",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ki, data scien"
+   ],
+   "flags": [
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "1c1d8db0f58d78ee"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Buchhaltung (m/w/d)",
+   "company": "Netto Deutschland | Salling Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505800186",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (buchhaltung)",
+    "working student (part-time) role"
+   ],
+   "key": "ac0a466b039ae574"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Sales Support & Founders Projects (m/w/d)",
+   "company": "Thrive GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505011615",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (sales)",
+    "working student (part-time) role"
+   ],
+   "key": "46332ec33789ed3a"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in HR - Talent Attraction & Development (m/w/d)",
+   "company": "doctari group",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506804727",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "temporary",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.5,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, ki"
+   ],
+   "flags": [
+    "off-target function (hr)",
+    "asks for C1/fluent German (you have B2)",
+    "working student (part-time) role"
+   ],
+   "key": "107b08589bac88ef"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d)",
+   "company": "Deutscher BundeswehrVerband e.V.",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506696624",
+   "posted": "2026-12-28",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "bce4d5b92ac5ac60"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Security Consulting (w/m/d)",
+   "company": "HiSolutions AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4055981969",
+   "posted": "2026-12-27",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "24ee03af233f8165"
+  }
+ ]
+}
