@@ -70,5 +70,17 @@
   "company": "Roland Berger",
   "reason": "page returns 404",
   "checked": "2026-12-28"
+ },
+ "https://1komma5grad.jobs.personio.com/job/2789465": {
+  "title": "Working Student – AI Process & Business Excellence (m/f/d)",
+  "company": "1KOMMA5°",
+  "reason": "no longer in the company's Personio feed",
+  "checked": "2026-12-29"
+ },
+ "https://merantix.jobs.personio.de/job/2668419": {
+  "title": "Growth Intern (Merantix AI Campus)",
+  "company": "Merantix",
+  "reason": "no longer in the company's Personio feed",
+  "checked": "2026-12-29"
  }
 }
