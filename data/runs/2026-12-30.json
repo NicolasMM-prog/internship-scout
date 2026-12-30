@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:45:46+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1298,
+  "kept": 316,
+  "merged": 211,
+  "new": 12
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 30,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 18,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 32,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 42,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 286,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 111,
+   "error": ""
+  },
+  {
+   "source": "Vattenfall (sitemap)",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 347,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 150,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 117,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Investment Team Intern (m/w/d) - AI Roll-up",
+   "company": "Actional",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505318120",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [],
+   "key": "5a19162bdfe5879c"
+  },
+  {
+   "source": "Indeed",
+   "title": "MERICS Internship - Research Program",
+   "company": "MERICS gGmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://t.gohiring.com/h/b28da93a8babf1129774bcb21b996acd52295b61e96478a42d61e28cbea43519?source=Indeed",
+   "posted": "2026-12-29",
+   "description": "#### **MERICS Internship**\n\nMERICS is looking for committed and flexible team players to contribute as full-time interns (40 hours per week) to its research programs. **The current round of applications for internships starting in April 2027 is open from January 1 to 15, 2027.**  \nOur interns apply and expand the skills acquired during their studies in a dynamic working environment, contributing to independent policy-oriented research on China.  \nInternships at MERICS have a duration of **three months** and are offered at four different times throughout the year, starting either in **January, April, July** or **October**. Interns receive a small remuneration.\n\n#### **MERICS offers the opportunity for interns**\n\n* to contribute to independent policy-oriented research on China\n* to be part of a dynamic and highly dedicated team\n* to apply and expand the skills you have acquired during your studies, by conducting research based on English and Chinese primary sources, performing data analysis and writing short reports, as well as assisting in preparing events and presentations\n\n#### **MERICS expects**\n\n* Studies in Political Science, International Relations, Economics, Law, Sociology, Sciences/Technology, Journalism or Area Studies with a relevant focus on Asia and/or China\n* Enrollment at a university in a first BA or MA program during the entire internship.\n* Good knowledge of the political and economic system of the People’s Republic of China\n* Very good command of written and spoken English and good Chinese language skills (for research program Politics and Society: very good knowledge, ability to read fluently and summarize source content concerning a wide range of topics); working knowledge of German would be a bonus\n* Attention to detail and high degree of reliability\n* Proficient with Microsoft Office (especially Word, Excel and PowerPoint)\n\nMERICS does not offer remote internships. All interns are required to live and work in Berlin for the duration of their internship with us.  \n  \nMERICS offers internships in different research programs:  \n\n* **Politics and Society:** China’s domestic politics, party state and legal system; social policy; public debates, media and human rights\n* **Economy:** China's economic development; industrial policy; trade; FDI/ODI; third market competition; foreign business in China\n* **Foreign Relations:** China's foreign, security and defense policies; China’s global role and geopolitical dynamics; EU-China and Europe-China relations; Indo-Pacific; China’s global initiatives\n* **Science, Technology and Innovation:** China's tech ambitions in areas such as artificial intelligence, semiconductors, quantum technology and biotech; scientific research collaboration; cybersecurity; data-driven research methodologies\n\nWe do not expect you to have in-depth knowledge of each of these topics but recommend that you apply to the program that best fits with your academic background, interests and past experiences. A lot of overlap exists between each of these programs and you are likely to interact with analysts from all four teams during your time at MERICS. We cannot guarantee to be able to offer you an internship in the desired research program, but we will take your preference very seriously.\n\n#### **How to apply**\n\nApplications from people with a history of migration, black people/people of color and people with disabilities are expressly welcome. We value diversity and are committed to diversity and equal opportunities - we therefore welcome all applications, regardless of ethnic or social background, nationality, age, gender, disability, religion and sexual orientation.  \n  \nPlease send a cover letter and a CV exclusively electronically via our application tool and express your preference order in the cover letter.  \nThese documents need to be submitted to us in English.  \n  \nBefore you apply, please make sure that you are already legally allowed to work in Germany. MERICS will unfortunately not be a",
+   "job_type": "fulltime, internship",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 4.7,
+   "raw_score": 4.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: research",
+    "start date matches spring 2027"
+   ],
+   "flags": [],
+   "key": "9351378d24574028"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Growth Intern (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4475314589",
+   "posted": "2026-12-29",
+   "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One+, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert.\n  \n  \nBist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen.\n  \n  \n****Deine Aufgaben****\n\n* Als Growth Intern bei Enpal spielst du eine entscheidende Rolle bei der Entwicklung und Umsetzung neuer Unternehmensbereiche.\n* Du arbeitest eng mit dem relevanten Stakeholdern zusammen und bist verantwortlich für die Identifizierung und Validierung von Marktopportunitäten, die Gestaltung von Geschäftsmodellen und die Skalierung von neuen Enpal Business Units sowie Enpal Ausgründungen.\n* Du übernimmst eine breite Palette von Aufgaben, darunter Marktanalysen, Geschäftsplanung, Produktentwicklung, Partnerschaftsmanagement, Strategieentwicklung und deren End-to-End Umsetzung - ebenso wie die dahinterstehenden Operations-Aufgaben.\n* Als Teil des Venture Development Teams lernst du nicht nur viel über Enpal und den Energiesektor, sondern bekommst bei uns die Möglichkeit eines erstklassigen Teams, bestehend aus erfahrenen Gründern, Unternehmensberatern und Venture Buildern beizutreten.\n\n****Dein Profil****\n\n* Du hast erfolgreich dein Bachelorstudium in einer wirtschafts- oder naturwissenschaftlichen Disziplin an einer Top-Universität abgeschlossen oder befindest dich in der Übergangsphase zwischen Bachelor und Master und möchtest ein 6-monatiges Praktikum absolvieren.\n* Du bringst erste praktische Erfahrungen, zum Beispiel durch Praktika oder ehrenamtliches Engagement, mit.\n* Du hast ein natürliches Gespür für komplexe Zusammenhänge und verfügst über eine gute Kommunikationsfähigkeit.\n* Du stellst höchste Qualitätsansprüche an dich selbst und bringst ein hohes Verantwortungsbewusstsein mit.\n* Du beherrschst Deutsch und Englisch fließend in Wort und Schrift.\n\nDu bist interessiert, auch wenn du nicht alle Anforderungen erfüllst? Bewirb dich trotzdem! Wir freuen uns darauf, dein Potenzial zu entdecken - unabhängig davon, ob deine Erfahrung jede einzelne Voraussetzung erfüllt. ☀️\n  \n  \n****Darauf kannst Du Dich freuen****\n\n* Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit.\n* Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten.\n* Das ideale Setup für deinen Fokus - Wir sind überzeugt, dass exzellente Ergebnisse dort entstehen, wo die Bedingungen stimmen. Deshalb setzen wir auf ein hybrides Arbeitskonzept, das dir die Freiheit gibt, immer genau so zu arbeiten, wie es am besten zu deinen Aufgaben passt. Du brauchst neue Impulse auf internationalem Niveau? Mit Workflex bieten wir, abhängig von deiner Verantwortung, die Möglichkeit, deine Tätigkeit bis zu 30 Tage im Jahr ins Ausland zu verlegen.\n* Grown-up Business & Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt.\n* Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt.\n* Bleib auf dem Laufenden & gestalte mit - Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es keinen Fortschritt.\n* Energiewende geht nur gemeinsam - Bei Enpal erwartet dich ein legendärer Teamspirit und unvergessliche Team- und Companyevents.\n* Dein Extra-Boost - 29 + 2 Urlaubstage, vergünstigte Mitgliedschaft bei Wellhu",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.6,
+   "raw_score": 3.2,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie, strom, solar, batterie",
+    "AI/data: ki, optimi",
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "5b6d9c9a807b0396"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent / Praktikant Energiesektor (w/m/d)",
+   "company": "Capgemini",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498579142",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.5,
+   "raw_score": 3.0,
+   "tier": "worth",
+   "reasons": [
+    "energy: energie"
+   ],
+   "flags": [],
+   "key": "4bd8fbe2ca7d09bd"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Inbound Transports Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
+   "company": "Tesla Automation SE & Co. KG",
+   "location": "Grünheide, Brandenburg, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4507057647",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "e75d1a58512c13cb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founder's Associate Praktikum, Small-Cap Private Equity / Search Funds (m/w/d)",
+   "company": "Linta Partners",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4507060914",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "4872421b7614ba17"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Elektrisches Engineering",
+   "company": "Stadler",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4506225738",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "99fea24d5ede96e5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "BDR Intern, D/A/CH",
+   "company": "Meridian",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506246434",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "b37a778469bb5c36"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Talent Acquisition Internship (m/w/d)",
+   "company": "AUTO1 Group",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4507039992",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "fulltime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (talent acquisition)",
+    "asks for C1/fluent German (you have B2)"
+   ],
+   "key": "4d52c50a006e75f8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Tax Operations Intern - (m/w/d)",
+   "company": "Actional",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505304792",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (tax)"
+   ],
+   "key": "3b8004ab8d795226"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Real Estate Construction Advisory Services (w/m/d)",
+   "company": "PwC Deutschland",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4487916380",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (construction)"
+   ],
+   "key": "cc650e5e73c6fa1c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Founders Associate Intern (m/w/d)",
+   "company": "Actional",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505301925",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "7a7895228a0871ce"
+  }
+ ]
+}
