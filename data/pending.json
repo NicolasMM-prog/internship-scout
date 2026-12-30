@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "title": "AI Engineering Intern",
+  "company": "QuantCo",
+  "url": "https://jobs.lever.co/quantco-/da68e273-8f7e-47a7-a7d6-bf658a52561b",
+  "location": "Europe (offices incl. Berlin), on-site",
+  "posted": "",
+  "description": "QuantCo helps organisations turn data into decisions with data science, engineering and economics. Founded 2010 by four Harvard and Stanford PhDs, 180+ staff; products include algorithmic pricing, data-driven claims handling and high-dimensional forecasting, mainly for large financial, retail and healthcare companies in the US and Europe. Offices in Berlin, Boston, Cologne, Karlsruhe, London, Munich, San Francisco and Zurich. AI Engineering Intern, full-time, on-site in Europe. Tasks: design, test and deploy AI systems at scale; build data and inference pipelines; integrate LLM components such as retrieval-augmented generation (RAG); weigh technical constraints against business priorities; work from system design to deployment, partly at the client (forward deployment). Requirements: BSc, MSc or PhD in computer science, engineering, physics or related STEM, ideally from a top university; experience with computer vision, NLP or graph neural networks; Python; familiarity with frontier-lab APIs (Gemini, OpenAI, Anthropic) including structured outputs and tool calling; understanding of LLM inference such as input vs output tokens and prompt caching; solid CS fundamentals (data structures, cloud, distributed systems, machine learning, HPC); willingness to work with large messy real-world data. No German requirement stated.",
+  "queued": "2026-12-30"
+ }
+]
