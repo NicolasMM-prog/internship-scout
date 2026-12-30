@@ -1,13 +1,12 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T07:45:46+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-30T09:40:18+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1298,
-  "kept": 316,
-  "merged": 211,
-  "new": 13,
-  "web_search_added": 1
+  "raw": 1311,
+  "kept": 322,
+  "merged": 224,
+  "new": 18
  },
  "health": [
   {
@@ -25,7 +24,7 @@
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 18,
+   "count": 23,
    "error": ""
   },
   {
@@ -37,7 +36,7 @@
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 10,
+   "count": 20,
    "error": ""
   },
   {
@@ -49,13 +48,13 @@
   {
    "source": "JobSpy (linkedin/indeed): energy trading intern",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -67,7 +66,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 32,
+   "count": 2,
    "error": ""
   },
   {
@@ -79,7 +78,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
@@ -243,12 +242,6 @@
    "ok": true,
    "count": 117,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 1,
-   "error": ""
   }
  ],
  "new": [
@@ -295,6 +288,29 @@
    ],
    "flags": [],
    "key": "5a19162bdfe5879c"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Brand Marketing (m/w/d) mit KI-Schwerpunkt",
+   "company": "Grant Thornton Germany",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497621580",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "b7e8094199d5fff7"
   },
   {
    "source": "Indeed",
@@ -382,6 +398,90 @@
    ],
    "flags": [],
    "key": "e75d1a58512c13cb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Marketing – Schwerpunkt Content & Performance Marketing (m/w/d)",
+   "company": "Jameda",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4401487633",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, content)"
+   ],
+   "key": "6b1decbebd0f589d"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent Corporate Reporting (all genders)",
+   "company": "PŸUR | Tele Columbus",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497413370",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "0d33fed388d131b8"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Informationssysteme",
+   "company": "Stadler",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4506237212",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "aa59ff06f13039bf"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in - Systeme & Prozesse",
+   "company": "Stadler",
+   "location": "Berlin Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4506222839",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "4115b5e38bad224f"
   },
   {
    "source": "Linkedin",
