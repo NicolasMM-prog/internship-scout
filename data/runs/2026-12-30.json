@@ -1,36 +1,36 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T09:40:18+01:00",
+ "generated_at": "2026-12-30T12:55:26+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1311,
-  "kept": 322,
-  "merged": 224,
-  "new": 18
+  "raw": 1300,
+  "kept": 318,
+  "merged": 207,
+  "new": 20
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 30,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 3,
+   "count": 13,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 23,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 2,
+   "count": 12,
    "error": ""
   },
   {
@@ -42,7 +42,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -72,25 +72,25 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 3,
+   "count": 23,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 30,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "Arbeitsagentur",
    "ok": true,
-   "count": 42,
+   "count": 43,
    "error": ""
   },
   {
@@ -269,6 +269,27 @@
    "key": "c841190e93f04a1f"
   },
   {
+   "source": "Arbeitsagentur",
+   "title": "KI-gestütztes Online-Marketing Praktikum bei DTC E-Commerce Startup für Schmuck (Remote/Hybrid)",
+   "company": "nonu.Berlin GmbH",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212108-S",
+   "posted": "",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur"
+   ],
+   "score": 6.0,
+   "raw_score": 6.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ki"
+   ],
+   "flags": [],
+   "key": "4b6fa65fe1dee0b4"
+  },
+  {
    "source": "Linkedin",
    "title": "Investment Team Intern (m/w/d) - AI Roll-up",
    "company": "Actional",
@@ -398,6 +419,27 @@
    ],
    "flags": [],
    "key": "e75d1a58512c13cb"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in – Account Management & Kundensupport (m/w/d)",
+   "company": "idealo internet GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506218722",
+   "posted": "2026-12-29",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.2,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "c37cfa4ddebe9e8c"
   },
   {
    "source": "Linkedin",
