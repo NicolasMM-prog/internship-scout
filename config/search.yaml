@@ -105,6 +105,7 @@ companies:
   - {name: "Entrix", kind: personio, slug: "entrix", tier: watch}            
   - {name: "Helsing", kind: greenhouse, slug: "helsing", tier: watch}
   - {name: "Engelhart", kind: greenhouse, slug: "engelhart", tier: watch}    # commodity trading, Berlin power/renewables internship programmes        
+  - {name: "Second Foundation", kind: greenhouse, slug: "secondfoundationgermany", tier: watch}   # power trading + battery storage, Berlin office
   - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      
   - {name: "Juna AI", kind: personio, slug: "juna-ai", tier: priority}       # AI agents for industrial decarbonisation
   - {name: "Merantix Momentum", kind: personio, slug: "merantix-momentum", tier: watch}
