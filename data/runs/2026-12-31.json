@@ -1,36 +1,36 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T09:37:04+01:00",
+ "generated_at": "2026-12-31T13:23:05+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1247,
-  "kept": 263,
+  "raw": 1275,
+  "kept": 284,
   "merged": 198,
-  "new": 8
+  "new": 11
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 21,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 22,
+   "count": 12,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": ""
   },
   {
@@ -42,7 +42,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -72,7 +72,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 3,
+   "count": 31,
    "error": ""
   },
   {
@@ -253,6 +253,50 @@
  "new": [
   {
    "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) – Consulting, AI & Office Management",
+   "company": "DETR Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505367823",
+   "posted": "2026-12-30",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 5.4,
+   "raw_score": 5.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: ai"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "ff72188c05995619"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Associate Consultant (m/w/d)",
+   "company": "Simon-Kucher",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4405115954",
+   "posted": "2026-12-31",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "e2b01dbb2a2283fd"
+  },
+  {
+   "source": "Linkedin",
    "title": "Innovation Quant Developer Intern (DeFi/Corporate Development)",
    "company": "Keyrock",
    "location": "Berlin, Germany",
@@ -271,6 +315,31 @@
    ],
    "flags": [],
    "key": "75874a5a9d53326d"
+  },
+  {
+   "source": "Indeed",
+   "title": "Graphic Design Intern (Unpaid)- SaaS, Branding & Marketing - fully remote",
+   "company": "INDIEKIDZ",
+   "location": "Berlin, BE, Germany",
+   "url": "https://join.com/companies/indiekidzeu/16407605-graphic-design-intern-unpaid-saas-branding-and-marketing-fully-remote?pid=a13795120131dbe48464",
+   "posted": "2026-12-31",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -0.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: ai, artificial intelligence, optimi",
+    "skills asked: optimization"
+   ],
+   "flags": [
+    "off-target function (marketing, design)",
+    "unpaid"
+   ],
+   "key": "2d70eb77f3592902"
   },
   {
    "source": "Linkedin",
