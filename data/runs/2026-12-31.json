@@ -1,36 +1,36 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T07:45:47+01:00",
- "hours_old": 48,
+ "generated_at": "2026-12-31T09:37:04+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1253,
-  "kept": 275,
-  "merged": 199,
+  "raw": 1247,
+  "kept": 263,
+  "merged": 198,
   "new": 8
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 1,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 11,
+   "count": 3,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 1,
+   "count": 22,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 13,
+   "count": 3,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 11,
+   "count": 0,
    "error": ""
   },
   {
@@ -66,13 +66,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 10,
+   "count": 3,
    "error": ""
   },
   {
@@ -84,7 +84,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
@@ -199,6 +199,12 @@
    "source": "Engelhart (greenhouse)",
    "ok": true,
    "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Second Foundation (greenhouse)",
+   "ok": true,
+   "count": 7,
    "error": ""
   },
   {
