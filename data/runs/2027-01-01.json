@@ -1,24 +1,24 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T09:55:05+01:00",
+ "generated_at": "2027-01-01T13:52:07+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1248,
-  "kept": 271,
-  "merged": 188,
-  "new": 0
+  "raw": 1277,
+  "kept": 291,
+  "merged": 202,
+  "new": 3
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 21,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 1,
+   "count": 10,
    "error": ""
   },
   {
@@ -30,13 +30,13 @@
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 14,
+   "count": 4,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
@@ -60,19 +60,19 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
    "ok": true,
-   "count": 10,
+   "count": 30,
    "error": ""
   },
   {
@@ -84,7 +84,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -256,5 +256,65 @@
    "error": ""
   }
  ],
- "new": []
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Internship (m/f/d) Public & Governmental Affairs in Berlin",
+   "company": "Berlin Global Advisors",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4507865170",
+   "posted": "2027-01-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "4109e9c1a8d248c2"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant \"Geopolitik\" - Berliner Zeitung (w/m/d)",
+   "company": "Berliner Verlag",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505380278",
+   "posted": "2026-12-30",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "df7bacb0de7ea9d5"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent (m/w/d) Consumer Care",
+   "company": "Storck",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506533187",
+   "posted": "2026-12-30",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -1.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "7dc2b69574f9cfb0"
+  }
+ ]
 }
