@@ -1,0 +1,254 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:46:04+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1210,
+  "kept": 233,
+  "merged": 170,
+  "new": 0
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 44,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 272,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 109,
+   "error": ""
+  },
+  {
+   "source": "Vattenfall (sitemap)",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 348,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 150,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Second Foundation (greenhouse)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 118,
+   "error": ""
+  }
+ ],
+ "new": []
+}
