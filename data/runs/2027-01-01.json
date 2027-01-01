@@ -1,36 +1,36 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T07:46:04+01:00",
- "hours_old": 48,
+ "generated_at": "2027-01-01T09:55:05+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1210,
-  "kept": 233,
-  "merged": 170,
+  "raw": 1248,
+  "kept": 271,
+  "merged": 188,
   "new": 0
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 8,
+   "count": 21,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): data science internship",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 9,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 2,
+   "count": 14,
    "error": ""
   },
   {
@@ -42,7 +42,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -205,6 +205,12 @@
    "source": "Second Foundation (greenhouse)",
    "ok": true,
    "count": 7,
+   "error": ""
+  },
+  {
+   "source": "Convex Energy (personio)",
+   "ok": true,
+   "count": 0,
    "error": ""
   },
   {
