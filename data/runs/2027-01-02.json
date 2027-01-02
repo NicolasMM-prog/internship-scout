@@ -1,19 +1,18 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T07:45:42+01:00",
- "hours_old": 48,
+ "generated_at": "2027-01-02T09:30:40+01:00",
+ "hours_old": 72,
  "counts": {
-  "raw": 1224,
-  "kept": 246,
-  "merged": 180,
-  "new": 5,
-  "web_search_added": 1
+  "raw": 1262,
+  "kept": 276,
+  "merged": 198,
+  "new": 10
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 0,
+   "count": 11,
    "error": ""
   },
   {
@@ -25,25 +24,25 @@
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): AI internship",
    "ok": true,
-   "count": 21,
+   "count": 2,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 0,
+   "count": 20,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): energy data analyst intern",
    "ok": true,
-   "count": 0,
+   "count": 8,
    "error": ""
   },
   {
@@ -55,7 +54,7 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": ""
   },
   {
@@ -67,7 +66,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "error": ""
   },
   {
@@ -79,13 +78,13 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 2,
+   "count": 12,
    "error": ""
   },
   {
@@ -215,6 +214,12 @@
    "error": ""
   },
   {
+   "source": "QuantCo (lever)",
+   "ok": true,
+   "count": 15,
+   "error": ""
+  },
+  {
    "source": "Aleph Alpha (ashby)",
    "ok": true,
    "count": 0,
@@ -255,12 +260,6 @@
    "ok": true,
    "count": 118,
    "error": ""
-  },
-  {
-   "source": "Web search (Claude)",
-   "ok": true,
-   "count": 1,
-   "error": ""
   }
  ],
  "new": [
@@ -288,6 +287,28 @@
    "key": "bf1b350d1c63245b"
   },
   {
+   "source": "career page (QuantCo)",
+   "title": "Data Science Intern",
+   "company": "QuantCo",
+   "location": "Europe (Berlin office)",
+   "url": "https://jobs.lever.co/quantco-/a9862eb3-bbfa-4cdc-862d-ad614f20b1e4",
+   "posted": "2021-06-11",
+   "description": "Data Science Interns at QuantCo will learn what it takes to create impact from data: identifying the right framework and questions to translate a business challenge into a statistical problem; locating and combining data sources as well as transforming large datasets; running in-depth analyses; building machine learning models that automate large-scale decisions and integrating them into live business processes; and interpreting, visualizing, and communicating results to internal and external stakeholders.\n\nA degree in economics, statistics, mathematics, computer science, engineering, physics, or similar fields at a leading university \n In-depth understanding of mathematical and statistical concepts behind most common machine learning techniques and an interest in causal inference questions\n Experience in coding and working with data (from a previous research or industry internship or extensive course projects)\n Ability to see solutions and opportunities that others do not see\n High level of commitment and reliability, good balance of pragmatism and perfectionism\n Business proficiency in English\nSQL\n Git\n Cloud infrastructure",
+   "job_type": "Full-Time",
+   "sources": [
+    "career page (QuantCo)"
+   ],
+   "score": 6.6,
+   "raw_score": 7.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: data scien",
+    "skills asked: sql, git"
+   ],
+   "flags": [],
+   "key": "23fac8f36ee002e9"
+  },
+  {
    "source": "Linkedin",
    "title": "Product Mandatory Intern (m/f/d): QA and user research",
    "company": "GrowFirma",
@@ -309,6 +330,28 @@
    "key": "885c158c8f0be1e0"
   },
   {
+   "source": "career page (QuantCo)",
+   "title": "Software Engineering Intern",
+   "company": "QuantCo",
+   "location": "Europe (Berlin office)",
+   "url": "https://jobs.lever.co/quantco-/d69096fa-b673-4953-ba63-7deee08bc13c",
+   "posted": "2020-09-11",
+   "description": "",
+   "job_type": "Full-Time",
+   "sources": [
+    "career page (QuantCo)"
+   ],
+   "score": 2.2,
+   "raw_score": 1.8,
+   "tier": "other",
+   "reasons": [
+    "AI/data: data scien, python",
+    "skills asked: python"
+   ],
+   "flags": [],
+   "key": "43ea697e54908707"
+  },
+  {
    "source": "Linkedin",
    "title": "Praktikant (all genders) in der Managementberatung - Konsumgüter",
    "company": "Porsche Consulting",
@@ -328,6 +371,69 @@
    ],
    "flags": [],
    "key": "bd612b128e7d8d76"
+  },
+  {
+   "source": "career page (QuantCo)",
+   "title": "Office Management Working Student",
+   "company": "QuantCo",
+   "location": "Europe (Berlin office)",
+   "url": "https://jobs.lever.co/quantco-/f41c0733-033e-431e-8feb-3b044874308d",
+   "posted": "2022-06-02",
+   "description": "",
+   "job_type": "Working Student",
+   "sources": [
+    "career page (QuantCo)"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (office management)",
+    "working student (part-time) role"
+   ],
+   "key": "c97c13d5fa9555f1"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant Lokalredaktion – Berliner Zeitung (w/m/d)",
+   "company": "Berliner Verlag",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505753130",
+   "posted": "2026-12-31",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "5b3d4b18d5a9c005"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Werkstudent:in Customer Service (m/w/d)",
+   "company": "Remi Health",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4505744126",
+   "posted": "2026-12-31",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -4.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (customer)",
+    "working student (part-time) role"
+   ],
+   "key": "cb012699c2d4269f"
   },
   {
    "source": "Arbeitsagentur",
