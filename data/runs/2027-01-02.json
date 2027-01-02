@@ -1,0 +1,351 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T07:45:42+01:00",
+ "hours_old": 48,
+ "counts": {
+  "raw": 1224,
+  "kept": 246,
+  "merged": 180,
+  "new": 4
+ },
+ "health": [
+  {
+   "source": "JobSpy (linkedin/indeed): energy internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): data science internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): machine learning internship",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): AI internship",
+   "ok": true,
+   "count": 21,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): LLM intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy data analyst intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy trading intern",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): energy system modelling intern",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Energie",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Praktikum Künstliche Intelligenz",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Data Science",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Arbeitsagentur",
+   "ok": true,
+   "count": 45,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Berlin Startup Jobs (engineering)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "TU Berlin Stellenticket",
+   "ok": true,
+   "count": 265,
+   "error": ""
+  },
+  {
+   "source": "Fraunhofer (career site)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "50Hertz (career site)",
+   "ok": true,
+   "count": 109,
+   "error": ""
+  },
+  {
+   "source": "Vattenfall (sitemap)",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "source": "ML6 (teamtailor)",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "source": "Tibber (teamtailor)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "1KOMMA5° (personio)",
+   "ok": true,
+   "count": 348,
+   "error": ""
+  },
+  {
+   "source": "Montel (teamtailor)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Scale Energy (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Merantix (personio)",
+   "ok": true,
+   "count": 10,
+   "error": ""
+  },
+  {
+   "source": "Amperecloud (recruitee)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "Enpal (smartrecruiters)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Node Energy (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Entrix (personio)",
+   "ok": true,
+   "count": 12,
+   "error": ""
+  },
+  {
+   "source": "Helsing (greenhouse)",
+   "ok": true,
+   "count": 150,
+   "error": ""
+  },
+  {
+   "source": "Engelhart (greenhouse)",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "source": "Second Foundation (greenhouse)",
+   "ok": true,
+   "count": 7,
+   "error": ""
+  },
+  {
+   "source": "Convex Energy (personio)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Aleph Alpha (ashby)",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "source": "Juna AI (personio)",
+   "ok": true,
+   "count": 4,
+   "error": ""
+  },
+  {
+   "source": "Merantix Momentum (personio)",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "source": "Agora Think Tanks (personio)",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "source": "dida (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "terralayr (personio)",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "source": "Doctolib (ashby)",
+   "ok": true,
+   "count": 118,
+   "error": ""
+  }
+ ],
+ "new": [
+  {
+   "source": "Linkedin",
+   "title": "Product Mandatory Intern (m/f/d): QA and user research",
+   "company": "GrowFirma",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506000849",
+   "posted": "2027-01-01",
+   "description": "Company:\n\nDatenStrom-3AG Solutions UG (haftungsbeschränkt),\n\nKolonnenstraße 8, 10827 Berlin\n\nLocation: Berlin, on-site\n\nHours: full-time\n\n**Open only to students whose study regulations require an internship.**\n\nAbout Growmedien\n\nGrowmedien is a mobile app that helps founders promote themselves and their startups on LinkedIn and Instagram. We are preparing our launch. You will work directly with the founder.\n\nWhat you will do\n\n* Write test plans and test the app on real phones\n* Log bugs clearly and check the fixes\n* Interview testers and turn feedback into a ranked list of improvements\n* Check the quality of AI-written drafts\n* Answer tester questions and write help articles\n* Translate app and website texts into German\n* Help prepare the App Store and Google Play launch\n\nWhat you bring\n\n* Enrolled in computer science, business informatics, UX/design or a similar programme\n* Very good English and German\n* Careful eye for detail and clear writing\n* Comfortable talking with users\n* An Android phone or iPhone is helpful\n* Nice to have: basic JavaScript or TypeScript\n\nWhat you will learn\n\n* Software testing and release preparation\n* User research and interviewing\n* Evaluating AI features\n* If you study computer science: automated tests and code review",
+   "job_type": "internship",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 3.9,
+   "raw_score": 3.5,
+   "tier": "worth",
+   "reasons": [
+    "AI/data: research"
+   ],
+   "flags": [],
+   "key": "885c158c8f0be1e0"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikant (all genders) in der Managementberatung - Konsumgüter",
+   "company": "Porsche Consulting",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4497645172",
+   "posted": "2027-01-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.9,
+   "raw_score": 0.7,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [],
+   "key": "bd612b128e7d8d76"
+  },
+  {
+   "source": "Arbeitsagentur",
+   "title": "Werkstudent:in IT in der Bereitstellung",
+   "company": "Deutsche Bahn AG",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1668490-1-S",
+   "posted": "2027-01-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Arbeitsagentur",
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -0.3,
+   "tier": "other",
+   "reasons": [
+    "reputable employer"
+   ],
+   "flags": [
+    "working student (part-time) role"
+   ],
+   "key": "fd2cb7f443053dcb"
+  },
+  {
+   "source": "Indeed",
+   "title": "Werkstudent Elektrotechnik für innovatives Aufgabengebiet gesucht!",
+   "company": "WinBat Technology GmbH",
+   "location": "Berlin, BE, Germany",
+   "url": "https://de.indeed.com/viewjob?jk=4ea248bf1a4fad84",
+   "posted": "2027-01-02",
+   "description": "",
+   "job_type": "parttime",
+   "sources": [
+    "Indeed"
+   ],
+   "score": 0.0,
+   "raw_score": -1.5,
+   "tier": "other",
+   "reasons": [
+    "energy: energie, strom, batterie, speicher"
+   ],
+   "flags": [
+    "hands-on engineering/coordination role (elektro)",
+    "working student (part-time) role"
+   ],
+   "key": "7ce85db4cedbc1db"
+  }
+ ]
+}
