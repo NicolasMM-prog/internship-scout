@@ -3,9 +3,9 @@
  "briefing": "briefings/2027-01-02.md",
  "run": "data/runs/2027-01-02.json",
  "counts": {
-  "raw": 1262,
-  "kept": 276,
-  "merged": 198,
-  "new": 10
+  "raw": 1225,
+  "kept": 244,
+  "merged": 179,
+  "new": 12
  }
 }

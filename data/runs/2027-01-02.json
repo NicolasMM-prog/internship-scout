@@ -1,18 +1,18 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T09:30:40+01:00",
+ "generated_at": "2027-01-02T12:31:13+01:00",
  "hours_old": 72,
  "counts": {
-  "raw": 1262,
-  "kept": 276,
-  "merged": 198,
-  "new": 10
+  "raw": 1225,
+  "kept": 244,
+  "merged": 179,
+  "new": 12
  },
  "health": [
   {
    "source": "JobSpy (linkedin/indeed): energy internship",
    "ok": true,
-   "count": 11,
+   "count": 1,
    "error": ""
   },
   {
@@ -24,7 +24,7 @@
   {
    "source": "JobSpy (linkedin/indeed): machine learning internship",
    "ok": true,
-   "count": 1,
+   "count": 11,
    "error": ""
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "JobSpy (linkedin/indeed): LLM intern",
    "ok": true,
-   "count": 20,
+   "count": 0,
    "error": ""
   },
   {
@@ -54,19 +54,19 @@
   {
    "source": "JobSpy (linkedin/indeed): energy system modelling intern",
    "ok": true,
-   "count": 7,
+   "count": 0,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Energie",
    "ok": true,
-   "count": 1,
+   "count": 11,
    "error": ""
   },
   {
    "source": "JobSpy (linkedin/indeed): Praktikum Data Science",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": ""
   },
   {
@@ -84,7 +84,7 @@
   {
    "source": "JobSpy (linkedin/indeed): Werkstudent Energie",
    "ok": true,
-   "count": 12,
+   "count": 2,
    "error": ""
   },
   {
@@ -371,6 +371,46 @@
    ],
    "flags": [],
    "key": "bd612b128e7d8d76"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum Sponsoring ab April/Mai 2027",
+   "company": "XLETIX GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506007161",
+   "posted": "2027-01-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": 0.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [],
+   "key": "a6ef3b74a4831a29"
+  },
+  {
+   "source": "Linkedin",
+   "title": "Praktikum als Social Media Marketing für Filmproduktion (m/w/d)",
+   "company": "AlefCine Pictures",
+   "location": "Berlin, Germany",
+   "url": "https://www.linkedin.com/jobs/view/4506010491",
+   "posted": "2027-01-01",
+   "description": "",
+   "job_type": "",
+   "sources": [
+    "Linkedin"
+   ],
+   "score": 0.0,
+   "raw_score": -3.0,
+   "tier": "other",
+   "reasons": [],
+   "flags": [
+    "off-target function (marketing, social media)"
+   ],
+   "key": "3e95e44fcde4e5d6"
   },
   {
    "source": "career page (QuantCo)",
