@@ -224,3 +224,15 @@ def test_sitemap_parse_keeps_recent_berlin_student_jobs():
     out = sitemap.parse(xml, cfg, now=datetime(2026, 12, 27, tzinfo=timezone.utc))
     assert [l.title for l in out] == ["Working Student Data Engineer"]
     assert out[0].posted == "2026-12-20" and out[0].company == "Vattenfall"
+
+
+def test_lever_location_alias(monkeypatch):
+    from scout.sources import ats
+
+    class R:
+        def json(self):
+            return [{"text": "AI Engineering Intern", "categories": {"allLocations": ["Europe"]},
+                     "hostedUrl": "https://jobs.lever.co/x/1", "createdAt": 1767225600000, "descriptionPlain": "", "lists": []}]
+    monkeypatch.setattr(ats, "get", lambda url: R())
+    out = ats.lever({"name": "QuantCo", "slug": "x", "location_alias": {"Europe": "Europe (Berlin office)"}})
+    assert out[0].location == "Europe (Berlin office)"

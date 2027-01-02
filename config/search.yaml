@@ -107,6 +107,7 @@ companies:
   - {name: "Engelhart", kind: greenhouse, slug: "engelhart", tier: watch}    # commodity trading, Berlin power/renewables internship programmes        
   - {name: "Second Foundation", kind: greenhouse, slug: "secondfoundationgermany", tier: watch}   # power trading + battery storage, Berlin office
   - {name: "Convex Energy", kind: personio, slug: "convex-energy", tier: watch}   # power/gas/CO2 trader, Euref Campus Berlin
+  - {name: "QuantCo", kind: lever, slug: "quantco-", tier: watch, location_alias: {"Europe": "Europe (Berlin office)"}}   # data science/AI consultancy with a Berlin office; posts roles as "Europe"
   - {name: "Aleph Alpha", kind: ashby, slug: "AlephAlpha", tier: watch}      
   - {name: "Juna AI", kind: personio, slug: "juna-ai", tier: priority}       # AI agents for industrial decarbonisation
   - {name: "Merantix Momentum", kind: personio, slug: "merantix-momentum", tier: watch}

@@ -109,13 +109,20 @@ def greenhouse(cfg: dict) -> list[Listing]:
     ) for j in data.get("jobs", [])]
 
 
+def _aliased(location: str, cfg: dict) -> str:
+    """location_alias maps a vague feed location to one the filters understand,
+    e.g. QuantCo posts Berlin-office roles as just "Europe"."""
+    return (cfg.get("location_alias") or {}).get(location, location)
+
+
 def lever(cfg: dict) -> list[Listing]:
     data = get(f"https://api.lever.co/v0/postings/{cfg['slug']}?mode=json").json()
     return [Listing(
         source=f"career page ({cfg['name']})",
         title=j.get("text", ""),
         company=cfg["name"],
-        location=", ".join((j.get("categories") or {}).get("allLocations") or [(j.get("categories") or {}).get("location", "")]),
+        location=_aliased(", ".join((j.get("categories") or {}).get("allLocations")
+                                    or [(j.get("categories") or {}).get("location", "")]), cfg),
         url=j.get("hostedUrl", ""),
         posted=iso_date(j.get("createdAt")),
         description=j.get("descriptionPlain", "") + "\n" + "\n".join(
