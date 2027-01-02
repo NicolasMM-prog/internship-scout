@@ -6,7 +6,8 @@
   "raw": 1224,
   "kept": 246,
   "merged": 180,
-  "new": 4
+  "new": 5,
+  "web_search_added": 1
  },
  "health": [
   {
@@ -254,9 +255,38 @@
    "ok": true,
    "count": 118,
    "error": ""
+  },
+  {
+   "source": "Web search (Claude)",
+   "ok": true,
+   "count": 1,
+   "error": ""
   }
  ],
  "new": [
+  {
+   "source": "Web search",
+   "title": "AI Applied Scientist Intern",
+   "company": "QuantCo",
+   "location": "Europe (Berlin office)",
+   "url": "https://jobs.lever.co/quantco-/6ba386eb-ac9b-451c-877d-b4d3ed493a9c",
+   "posted": "",
+   "description": "QuantCo, data science and AI firm with offices in Berlin, Boston, Cologne, Karlsruhe, London, Munich, San Francisco and Zurich. AI Applied Scientist Intern, full-time, on-site in Europe, data science team. Tasks: identify high-impact problems and turn business goals into technical solutions; combine large multimodal datasets, run statistical analysis and apply deep learning models to automate large-scale decisions in live business processes. Requirements: degree in CS, maths, statistics, physics, economics or similar from a leading university; strong grasp of the statistics behind common ML methods; familiarity with frontier LLM APIs (Gemini, OpenAI, Anthropic) incl. structured outputs and tool calling; understanding of LLM inference costs (input vs output tokens, prompt caching); deep learning experience in NLP or computer vision; Python; comfortable with messy real-world data in client-facing work; cloud and Git a bonus. No German requirement stated.",
+   "job_type": "",
+   "sources": [
+    "Web search"
+   ],
+   "score": 7.0,
+   "raw_score": 8.5,
+   "tier": "top",
+   "reasons": [
+    "AI/data: ai, applied scientist",
+    "skills asked: python, llm, computer vision, git",
+    "link checked: still open"
+   ],
+   "flags": [],
+   "key": "bf1b350d1c63245b"
+  },
   {
    "source": "Linkedin",
    "title": "Product Mandatory Intern (m/f/d): QA and user research",

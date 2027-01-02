@@ -88,5 +88,11 @@
   "company": "Second Foundation",
   "reason": "Greenhouse says the job no longer exists",
   "checked": "2026-12-31"
+ },
+ "https://jobs.lever.co/quantco-/551f745e-eb86-4c06-b4e1-cefa0ca19156": {
+  "title": "Deep Learning Engineering Intern",
+  "company": "QuantCo",
+  "reason": "Lever says the job no longer exists",
+  "checked": "2027-01-02"
  }
 }
